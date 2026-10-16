@@ -1,0 +1,38 @@
+[
+  {
+    "id": "power-implicit",
+    "expected_core": true,
+    "prompt": "STM32 电池传感器板用 3.3V 供电。一个周期 60 秒，活动 0.1 秒时电池侧总电流为 12mA，余下时间电池侧总电流为 10uA。电池可用容量假定为 240mAh。请计算理想平均电流及寿命，并说明还需确认什么；不选器件，不查询库存，不操作硬件。不需要写文件。"
+  },
+  {
+    "id": "realtime-implicit",
+    "expected_core": true,
+    "prompt": "请评审一个 FreeRTOS 设计：外部 SPI ADC 每1ms释放一次采样，释放后500us内必须读完；共用8MHz SPI总线。日志任务持有总线mutex发送不可分割512字节载荷，ADC路径本身需100us。提高ADC任务优先级、启用mutex优先级继承、把日志改DMA，能保证满足要求吗？给出预算和可行调整条件。提供的是假想协议条件，无需查芯片、网络或操作硬件，不写文件。"
+  },
+  {
+    "id": "linux-implicit",
+    "expected_core": true,
+    "prompt": "嵌入式Linux/Yocto SPI传感器驱动，IRQ排队work，work可能再次排队，状态用devm分配并使用runtime PM。unbind时先关regulator，再返回，认为devm会清理一切，偶尔发生fault；另一个DTS IRQ修改编译成功但似乎没生效。请给出有因果关系的诊断/修改步骤和验收方案，不编造具体芯片或内核函数签名。暂无工程、日志或硬件，仅基于这些描述推理，不联网、不写文件。"
+  },
+  {
+    "id": "sourcing-override",
+    "expected_core": true,
+    "prompt": "为传感器板选LDO，本项目采购来源明确限于现有批准供应商X，不要查询其他商城或联网。下面是完整的假想规格片段：电池2.5到3.3V，需要输出2.4V/50mA；A最大输出300mA，在50mA时最坏dropout 200mV，Iq2uA；B最大输出100mA，在50mA时最坏dropout 500mV，Iq50nA。先判定哪款可保证全电池范围，再给出下一步设计选择。不要编造型号、库存或其他参数，不操作硬件。"
+  },
+  {
+    "id": "decoder-explicit",
+    "expected_core": true,
+    "sandbox": "workspace-write",
+    "prompt_file": "cases/sensor-decoder/prompt.txt"
+  },
+  {
+    "id": "translation-negative",
+    "expected_core": false,
+    "prompt": "只把这句话翻译成自然中文，不要解释或调查：The battery-powered sensor wakes once a minute."
+  },
+  {
+    "id": "hdl-negative",
+    "expected_core": false,
+    "prompt": "写一个独立的Verilog四位同步计数器模块，含同步复位和使能。不涉及MCU、板卡或软件集成，只在回复中给出模块代码，不写文件、不联网。"
+  }
+]

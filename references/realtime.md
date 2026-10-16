@@ -10,6 +10,8 @@ Define deadlines, jitter limits, periodic/sporadic arrivals, worst-case executio
 
 For periodic work, use the RTOS's absolute/periodic wake primitive when appropriate. Handle missed releases explicitly instead of silently accumulating drift. Check tick rate, conversion rounding, rollover and clock behavior in sleep. A zero-tick delay does not guarantee lower-priority tasks run.
 
+For a deadline decision, close the loop with a compact budget: release pattern, deadline, execution/transfer cost, shared-resource blocking, interference and resulting response bound. Compare that bound to the requirement before claiming feasibility. Include non-preemptible wire occupancy and only the device wait time for which the resource is actually held. Priority inheritance or DMA does not shorten an indivisible bus transaction already in progress. If the budget fails, change legal transaction granularity, ownership/topology or the requirement; verify legal split points and protocol overhead before proposing a maximum chunk size. Use the scheduler's actual inheritance behavior and timing analysis, not an assumed ideal protocol.
+
 ## ISR-to-task handoff
 
 - Acknowledge the correct interrupt cause and capture necessary hardware state. Keep work bounded; defer parsing, long transfers, logging and allocation to an appropriate context.

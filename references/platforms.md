@@ -26,6 +26,8 @@ For Rust, align target triple, PAC/HAL/runtime and linker/memory layout with the
 
 ## Embedded Linux, BSP and larger SoCs
 
+For this workflow, read [Embedded Linux](embedded-linux.md), which owns source/deployment identity, kernel/DT acceptance and asynchronous teardown. The platform overview here only establishes the boundary with MCU firmware.
+
 Identify boot firmware, kernel, board DTS, rootfs build system and userspace boundary. For Yocto/Buildroot, make changes in the appropriate layer/recipe/configuration and preserve reproducibility, rather than editing generated output. For driver work, use kernel APIs and the kernel's locking, DMA mapping, power and device-resource lifetime rules; bare-metal MMIO/cache recipes do not transfer directly.
 
 Use device bindings, regulators, clocks, pinctrl and reset descriptions consistently. Diagnose boot and probe deferral with logs and actual hardware configuration. Distinguish userspace scheduling needs from hard real-time guarantees; consider PREEMPT_RT, a dedicated MCU or other architecture only when requirements justify them.

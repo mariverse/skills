@@ -1,11 +1,11 @@
 # Component sourcing: LCSC/JLC first
 
-The user's preferred first search source for component/model selection is 嘉立创/立创商城 (LCSC). Apply that preference to MCU, sensor, passive, regulator, transceiver, connector and other BOM choices. This is a procurement preference, not permission to place orders or a reason to accept electrically unsuitable parts.
+For this user's local installation, the standing preference is 嘉立创/立创商城 (LCSC) first for component/model selection, confirmed on 2026-10-16. Current task instructions, approved-vendor lists, region and assembly constraints take precedence. Do not search LCSC first when the project explicitly restricts sourcing to another channel. This preference is not permission to order or a reason to accept unsuitable parts. When reusing this skill for another user, establish their procurement constraints instead of carrying over this personal default.
 
 ## Selection process
 
 1. Define the actual electrical, mechanical, environmental, interface, cost and quantity requirements. Consider the whole circuit/BOM, not just the headline specification or lowest unit price.
-2. Search [立创商城](https://www.szlcsc.com/) first; use [LCSC](https://www.lcsc.com/) when its catalog or region is appropriate. Search exact manufacturer part numbers as well as functional categories. Confirm the manufacturer's full orderable suffix and package.
+2. Search the applicable authorized source first. Under this installation's default, use [立创商城](https://www.szlcsc.com/) or [LCSC](https://www.lcsc.com/) as appropriate to the region. Search full manufacturer part numbers as well as functional categories; confirm the orderable suffix and package.
 3. Verify electrical fit against the original manufacturer's datasheet/reference design and errata. Distributor filters, translations, images and summaries are useful discovery aids, not the final electrical authority. Check that the linked datasheet corresponds to the actual variant.
 4. When live information is available, record the observed stock, relevant price tier/currency, order quantity and minimum/multiple requirements, packaging, and source page with the check date. Stock and prices change; do not call cached knowledge current or guarantee reservation.
 5. If JLCPCB assembly is part of the task, check the selected assembly service's actual availability, library/part category, eligible footprint/package, placement limitations and relevant fees. LCSC retail stock does not by itself establish assembly stock or service eligibility.

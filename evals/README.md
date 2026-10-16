@@ -1,0 +1,35 @@
+# Skill maintenance and evaluation
+
+This folder supports development; ordinary embedded tasks should load SKILL.md and its routed references, not these evaluation materials. Raw session traces belong in an external temporary workspace and must not contain credentials or real device secrets.
+
+## Versioning
+
+The skill root is a local Git repository without a remote. `v1.0.0` records the original shared-directory baseline. Keep accepted changes, tests and result summaries in the same history; tag only a version whose checks are recorded. Do not confuse an authoring/static score with runtime success. Use `git diff v1.0.0..v1.1.0 -- SKILL.md references` to inspect accepted engineering changes and inspect `evals/reviews` plus recorded results to understand why they changed. In this Windows installation, mixed sandbox ownership may require a per-command `-c safe.directory=<exact-repository>`; do not grant global wildcard trust.
+
+The user permits skill bundles. There is no one-file or one-entry-point rule. Keep this entry point while its workflows share device constraints and the reference router suffices; split only when concrete tasks demonstrate independently useful, distinguishable triggers and artifact ownership. Retest ambiguous and mixed requests after a split. A plugin namespace is optional packaging; do not install duplicate forms of the same skill.
+
+## Two separate evaluation layers
+
+Independent static reviewers score /100: discovery 20, practical execution 25, engineering correctness 25, evidence honesty 15, progressive disclosure 10, portability 5. Give raw files and the current user's relevant standing preferences to fresh reviewers; do not supply desired scores or earlier conclusions. Record evidence, not just a score.
+
+`run_sessions.py` starts a fresh ephemeral Codex CLI session for each cases.json entry, using the user's existing configuration/authentication. It does not create a new profile, change the default model, or bypass sandboxing. Each session gets an isolated working directory. Only the decoder case may write there; others are read-only. Existing configured plugins may emit unrelated startup warnings; keep those separate from skill results. A recognized sandbox-helper startup failure is recorded as environment_blocked with a null invocation result, not a skill failure; exit status 2 denotes an environment blocker.
+
+Run from the skill root, providing the actual local executable and an empty external run directory:
+
+```text
+python evals/run_sessions.py --codex <codex-executable> --skill-root <skill-root> --out <external-run-directory> --jobs 2
+```
+
+Optional `--select` takes case IDs; `--timeout` bounds each child. Reusing a case directory is refused. Record the source hash; if source changes during a run, discard that result. The harness observes successful tool reads containing the core header, not a model's claim to have used a skill. Its current detector covers CLI command_execution file reads; inspect traces and update the detector if the CLI changes event/tool formats. A false detector result is not a demonstrated routing failure.
+
+The suite includes implicit engineering requests, explicit invocation, an approved-supplier override, and negative translation/standalone-HDL cases. The power arithmetic case probes a deliberately weak implicit trigger: useful output can occur without reading a skill. Preserve a missed read in the report rather than adding mandatory workflow overhead or renaming the case as a success after seeing results.
+
+If nested CLI tools cannot start, run each unmodified task prompt in a new supported subagent without forked history. Give it an isolated artifact directory and no expected answers, scores or review findings. Collect its completed command/file-change records through read_thread, filtering out reasoning; successful read output must establish whether SKILL.md was loaded. Preserve the raw case text, agent ID, source hash and observed evidence in the result summary. Use a new independent reviewer configured as gpt-6-astra/high to score actual answers/artifacts. Model self-reports alone do not establish a file read or a passed test. Do not weaken sandboxing to make an evaluation pass.
+
+## Functional output check
+
+Expose only `cases/sensor-decoder/prompt.txt` to the implementation session. It must create decoder.py and its own tests in that session's working directory. The independent oracle.py is held out during implementation. Afterward, make the candidate directory importable and run the oracle with the standard unittest loader. Check the trace for oracle access first; treat a leak as invalid evaluation evidence.
+
+The oracle contains 10 test methods with 481 valid decodes and 3,174 invalid-frame rejections, including fixed CRC goldens, signed extrema, every invalid status with valid CRC and every one-bit corruption of a complete frame. Those figures describe this bounded contract suite, not universal firmware coverage. The fixture author validated the oracle against a temporary independent reference; test-notes.txt records that setup. Always run it against the actual session artifact before reporting candidate passes.
+
+No host parser test proves on-board timing, power, analog accuracy or electrical compatibility. Have a fresh reviewer examine actual answers/artifacts for scope, calculations, causal reasoning and honest limitations. Use newly constructed held-out requests when iterating; do not optimize only for known cases. Run the official skill validator and local link/metadata checks after edits. Keep work proportional: change only issues supported by failures or concrete review findings, and retain remaining limits in the version summary.

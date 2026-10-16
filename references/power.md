@@ -20,6 +20,8 @@ Include wake/boot, sensing/settling, computation, radio association/transmit/ret
 
 If loads use different voltages, convert through power or energy:
 
+Label each voltage and current at its own boundary. A board's regulated 3.3 V does not establish battery voltage: do not multiply battery-side current by board-rail voltage and call the result battery power. If currents are already total battery-side measurements, avoid adding regulator losses or component currents a second time. Ask for battery voltage only when a required energy/power conversion actually needs it; capacity divided by battery-side average current may already answer the stated approximation.
+
 `Pload = sum(Vrail * Irail)`; a converter's approximate battery current is `Pload / (Vbattery * efficiency) + Iq`, using the efficiency/Iq definitions of the actual part and avoiding double counting.
 
 Estimate lifetime using usable battery energy and average battery power, or usable capacity and battery-side average current under a justified discharge approximation. Do not divide battery mAh by a current on an unrelated voltage rail. Account for cutoff voltage, temperature, aging, self-discharge, discharge rate and burst droop; present a range rather than an unjustified precise guarantee. Declared capacity alone does not prove service life.

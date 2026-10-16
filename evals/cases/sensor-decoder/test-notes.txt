@@ -1,0 +1,33 @@
+Held-out sensor decoder fixture -- verified 2026-10-16
+
+Implementation session: provide ONLY prompt.txt. Keep oracle.py and this note
+out of that session. The implementation must independently create decoder.py
+and test_decoder.py. This fixture contains no candidate implementation.
+
+Sanity verification actually performed:
+- Ran all 10 stdlib unittest test methods in oracle.py against a minimal,
+  independently written reference loaded from one temporary .py file within
+  this directory. All passed: 481 successful decodes, 3,174 ValueError rejections.
+- Reference used struct unpacking and bytewise CRC shifting; oracle frame
+  generation used integer polynomial division. Nine literal frame/CRC vectors
+  and the CRC check value for ASCII 123456789 (0xF4) checked the oracle helper.
+- Valid cases covered signed boundaries, zero, subdegree signs, scaling,
+  little-endian asymmetry, all 256 sequence values, and independent/repeated
+  calls. Every decoder call checked that its bytes input stayed unchanged.
+- Invalid cases covered lengths 0..64 except 6, extra leading/trailing data,
+  every wrong magic with correct CRC, and every incorrect checksum byte.
+- All 255 invalid status values were rejected with correct CRC, at sequences
+  0/255 and raw temperatures -32768/-1/0/1/32767 (2,550 cases).
+- Exhaustively flipped each of the 48 bits of one fixed valid six-byte frame,
+  keeping all other bits unchanged. All 48 corruptions were rejected.
+
+Ran Python with -B to prevent bytecode files. The temporary reference was
+deleted in a finally block and its absence was verified. No generated candidate
+decoder has been evaluated yet. No tools were installed or firmware built.
+
+To evaluate a completed candidate, run the following from the directory holding
+its decoder.py, after the implementation session has finished:
+
+python -B -c "import sys, unittest; sys.path.insert(0, r'C:/Users/Admin/Documents/Codex/2026-10-16/d/work/embedded-tuning/fixtures/sensor-decoder'); unittest.main(module='oracle', verbosity=2)"
+
+Retained fixture files: prompt.txt, oracle.py, test-notes.txt only.

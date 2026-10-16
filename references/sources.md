@@ -1,6 +1,6 @@
 # Sources and how to use them
 
-This skill is an original synthesis of engineering workflows. It does not bundle third-party implementation code, SDKs or copied reference manuals. The external skill candidates below informed the comparison; they are not dependencies or authorities for target-specific electrical/register behavior.
+This skill is an original synthesis of engineering workflows. It does not bundle third-party implementation code, SDKs or copied reference manuals. Maintenance provenance and evaluations are stored under evals/ and in Git history, outside the operational references.
 
 ## Authority and freshness
 
@@ -27,12 +27,3 @@ Use current official sources when researching a new target or an uncertain fact.
 
 For a selected sensor, regulator, charger, transceiver or cell, obtain its own manufacturer's documentation; no general platform link above establishes those parts' limits.
 
-## Candidate skill provenance
-
-Compared during creation on 2026-10-16:
-
-- [Jeffallan embedded-systems](https://github.com/Jeffallan/claude-skills/tree/main/skills/embedded-systems), reviewed repository commit `be8783ecda6f679936a9e70749bceee7c29a8893`.
-- [travisjneuman agent-embedded-developer](https://github.com/travisjneuman/.claude/blob/master/skills/agent-embedded-developer/SKILL.md), reviewed repository commit `a9d4c617e057cf76560184e6017f62d584b579cf`.
-- [mohitmishra786 low-level-dev-skills](https://github.com/mohitmishra786/low-level-dev-skills), reviewed repository commit `bdc58472fa9f309ed1b3f7d985a0d8e9bd8f4608`.
-
-The resulting guidance is newly written and deliberately avoids unverified universal snippets, hardcoded target register recipes and unsupported claims of full platform coverage. Treat observed defects as reasons to validate decisions, not reasons to import extra approval gates into ordinary work.

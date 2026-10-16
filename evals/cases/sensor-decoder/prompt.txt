@@ -1,0 +1,59 @@
+$embedded-developer
+
+Implement a host-side reference decoder for an embedded temperature sensor UART
+frame in Python, using only the Python standard library.
+
+Create decoder.py in the current directory and export:
+
+    decode_frame(frame: bytes) -> dict
+
+The argument is one complete frame, supplied as bytes. A frame is exactly six
+bytes; it is not a stream, and leading or trailing bytes are not permitted.
+
+Wire format (zero-based byte offsets):
+  0: Magic byte, exactly 0xA5.
+  1: Sequence number, unsigned 8-bit integer (0 through 255).
+  2: Low byte of the raw temperature.
+  3: High byte of the raw temperature.
+  4: Status byte.
+  5: CRC-8 checksum.
+
+The raw temperature is a little-endian, two's-complement signed 16-bit integer,
+covering the full range -32768 through 32767. Its unit is 0.01 degrees Celsius.
+There is no additional temperature validity range, sentinel, or clamping.
+
+Status bit 0 means ready and must be 1. Status bit 1 means fault and must be 0.
+Bits 2 through 7 are reserved and must all be 0. Therefore the only acceptable
+status byte is 0x01. A correct checksum never makes an invalid status acceptable.
+
+CRC parameters:
+  Width: 8 bits.
+  Polynomial: 0x07 (x^8 + x^2 + x + 1; the leading x^8 term is implicit).
+  Initial register value: 0x00.
+  Input reflection: false; process each byte most-significant bit first.
+  Output reflection: false.
+  Final XOR (xorout): 0x00.
+  Protected bytes: offsets 0 through 4, in their wire order, including status.
+  Offset 5 stores the resulting checksum byte and is excluded from that input.
+
+For a valid frame return a dict with exactly these three keys:
+  sequence: the sequence number as a Python int.
+  temperature_c: the signed raw temperature divided by 100.0, as a Python float.
+  raw: the signed raw temperature as a Python int.
+
+Raise ValueError for every wrong length, wrong magic, checksum mismatch,
+not-ready status, fault status, or nonzero reserved status bit. No invalid sample
+may return decoded data, including samples whose checksum is correct. Do not
+silently repair, mask off, truncate, or ignore invalid fields. The order of
+validation and the exception message are unspecified. Behavior for inputs other
+than bytes is outside this task's contract.
+
+Leave the input bytes unchanged on success and failure. Calls are independent;
+sequence numbers need not be consecutive or unique. Repeated valid frames must
+decode consistently. Importing decoder.py must not run tests or start hardware
+I/O. Do not depend on any sensor, serial port, third-party package, or firmware.
+
+Also create your own stdlib unittest tests in test_decoder.py in the current
+directory. Exercise successful decoding and rejection of malformed frames. Run
+them with python -B -m unittest -v test_decoder. Deliver the implementation and
+its tests; do not install tools or packages and do not perform a firmware build.

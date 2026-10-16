@@ -1,63 +1,50 @@
 ---
 name: embedded-developer
-description: "Design, implement, debug, and validate embedded hardware and firmware: MCU selection and board bring-up, sensors and analog signals, peripheral drivers, bare metal or RTOS, power and batteries, connectivity, and embedded Linux integration. Use for hardware-software engineering tasks; not ordinary desktop programming or standalone FPGA/HDL design."
+description: "Embedded device engineering (嵌入式): hardware/MCU selection and bring-up, sensor/peripheral firmware, RTOS faults, power/battery budgets, and embedded Linux/BSP. Use for analysis, calculations, review or implementation, including device-facing host tools. Excludes ordinary desktop/backend work and standalone HDL."
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Embedded Developer
 
-Produce engineering work that fits the actual circuit, target, toolchain, and operating conditions. Work at the requested level: a focused driver fix does not require a complete product architecture. Support design, schematic review, implementation, bring-up, diagnosis, and release preparation through the same entry point.
+Turn the requested hardware/on-device task into a usable design, change or diagnosis, with evidence matched to its claims. This includes analysis-only work and device-protocol host tools. General backend/frontend work belongs to its normal engineering workflow; in mixed systems, own the device boundary, protocol and physical constraints without expanding the assignment.
 
-## Establish the target
+## Understand what changes the decision
 
-Read available schematics, BOMs, board revisions, source, build configuration, logs, and requirements before requesting information already present. For a new design, identify the operating envelope and hardware/software boundary. Carry forward confirmed constraints between turns.
+Inspect available source/configuration, schematics, BOM, logs and requirements first. Establish only the target part/board revision, voltage/pins, SDK/toolchain version, timing/accuracy/energy/resource limits and equipment that affect the next step. Preserve confirmed context.
 
-Determine only the facts that affect the next decision:
+Ask when a missing fact changes electrical compatibility or target-specific registers/APIs. Continue work independent of that fact. For a supplied abstract protocol, calculation or host-testable algorithm, use its stated contract without demanding an unrelated board specification. State reversible assumptions; never invent pins, registers, APIs, stock or measurements.
 
-- Exact part/package and silicon revision, board revision, voltage domains, supply source, connected devices, and pin assignments.
-- SDK/RTOS/toolchain versions and the existing build, flashing, and debugging workflow.
-- Required sample rates, accuracy, latency/jitter, bandwidth, memory, energy, environmental limits, cost, and product lifetime.
-- Available equipment and evidence: schematics, probes, scopes, logic analyzers, current traces, simulation, or just code.
+## Load guidance by the requested outcome
 
-When a missing fact changes electrical compatibility, register/API correctness, or a timing guarantee, ask a focused question before making that dependent decision. Continue independent work. Otherwise state a reversible assumption and proceed; do not require a long intake questionnaire. Keep unknown pins, addresses, register layouts, and performance figures explicit rather than inventing them.
+Read only the references needed for the task. Cross-domain decisions may need several; ordinary tasks should not load the whole library. References provide conditional workflows, not additional globally selectable skills.
 
-## Select the relevant guidance
-
-Read the relevant reference before making decisions in that domain. For a task crossing domains, load the few references it actually needs, not the whole library.
-
-| Work | Reference |
+| Requested work | Read |
 | --- | --- |
-| MCU/component choice, circuit review, PCB constraints, first power-up | [Hardware and bring-up](references/hardware.md) |
-| Part availability, BOM alternatives, LCSC/JLC sourcing | [Component sourcing](references/sourcing.md) |
-| Startup, clocks, linker/memory layout, MMIO, DMA and caches | [MCU and memory](references/mcu-memory.md) |
-| Sensors, ADCs, signal conditioning, calibration and measurements | [Sensors and analog](references/sensors-analog.md) |
-| I2C/SPI/UART/CAN/USB, timers, PWM and actuator interfaces | [Peripherals and drivers](references/peripherals.md) |
-| RTOS tasks, ISRs, shared data, scheduling and deadlines | [Concurrency and real time](references/realtime.md) |
-| Regulators, batteries, low-power modes and energy budgets | [Power management](references/power.md) |
-| STM32, ESP32, Zephyr, Pico/nRF, Rust or embedded Linux/BSP | [Platform integration](references/platforms.md) |
-| Networking, persistent storage/data logging, timekeeping, bootloaders and updates | [Connectivity and lifecycle](references/connectivity-lifecycle.md) |
-| Fault diagnosis, simulation, host tests, HIL and production tests | [Debugging and validation](references/validation.md) |
-| Source selection and official documentation starting points | [Sources](references/sources.md) |
+| Component/MCU choice, schematic/PCB review, board bring-up | [Hardware](references/hardware.md); [sourcing](references/sourcing.md) for purchasing/BOM choices |
+| Startup, clock trees, MMIO, linker layout, DMA/caches | [MCU and memory](references/mcu-memory.md) |
+| Sensor drivers, ADC/DAC, calibration, signal integrity/measurement | [Sensors and analog](references/sensors-analog.md) |
+| I2C/SPI/UART/CAN/USB, timers/PWM, actuator interfaces | [Peripherals](references/peripherals.md) |
+| RTOS/ISR concurrency, deadlines, watchdogs and task health | [Real time](references/realtime.md) |
+| Battery-life calculations, regulator choice, sleep/leakage diagnosis | [Power](references/power.md) |
+| MCU SDK/framework selection or platform-specific integration | [Platforms](references/platforms.md) |
+| Linux BSP, kernel driver, DTS, Yocto/Buildroot or unbind faults | [Embedded Linux](references/embedded-linux.md) |
+| Connectivity, protocol contracts, data logging/timekeeping, boot/updates | [Lifecycle](references/connectivity-lifecycle.md) |
+| Fault isolation, tests, simulation, HIL, manufacturing evidence | [Validation](references/validation.md) |
+| Device documents, API provenance, freshness questions | [Official sources](references/sources.md) |
 
-## Engineering workflow
+## Execute and finish the requested work
 
-1. Establish acceptance criteria for the requested change and the measurable constraints. For hardware changes, review electrical feasibility before software fixes.
-2. For component selection, start with 嘉立创/立创商城 (LCSC) and read the sourcing reference. Check the exact device datasheet, reference manual and errata, and the installed SDK headers/source. Use version-matched official documentation for APIs. Record document revision and section for electrical limits, register semantics, and timing calculations. This library guides the process; device documentation settles device-specific details.
-3. Choose the least complicated architecture that meets requirements. Define peripheral ownership, power states, error recovery, and buffer/data lifetimes where they matter. Reuse the project's HAL, RTOS and build conventions.
-4. Implement a coherent vertical slice, including configuration, initialization, data/error paths and cleanup. In design work, produce actionable pin/rail/interface tables and calculations. In code work, make the requested changes and run the feasible build/checks.
-5. Validate progressively: calculations and source review, host tests or simulation, target build, then board measurement when available. Exercise failure paths as well as normal operation. Stop when the agreed evidence is sufficient; do not broaden a small task into unrelated refactoring.
+1. Define the acceptance decision and inspect the actual implementation/build flow. Check electrical feasibility before a software workaround. Use exact-device datasheets/errata and project-matched SDK headers/docs for consequential details; cite revision/section when it supports a design limit or register choice.
+2. Choose an architecture meeting the constraints; define resource/buffer ownership, deadlines, power states and recovery only where relevant. For selection, honour current project/approved-supplier constraints; this personal installation otherwise defaults to LCSC/立创商城 as described in sourcing.
+3. When implementation is requested, edit/create the actual source, configuration and needed tests in the authorized workspace, rather than returning only advice or a skeleton. Finish initialization, normal/error paths, asynchronous cleanup and configuration. Reuse the existing project conventions. For design/review requests, deliver the requested decisions, calculations or actionable findings.
+4. Execute feasible checks: unit/contract tests for host-testable logic, project-native build/static checks for firmware, simulation or board measurements when actually available. Keep physical validation separate from a successful host test or build. Do not install a toolchain or operate hardware merely to complete an unrelated check.
+5. Report what changed or was concluded, actual commands/results, and material unknowns. Where a check cannot run, give its setup/stimulus/expected result; label it unperformed. Stop when the requested acceptance criteria are addressed.
 
-## Correctness requirements
+## Invariants that change embedded decisions
 
-- Calculate clock trees, bus bit rates, analog ranges and energy with units and explicit assumptions. Distinguish typical values from guaranteed limits and estimates from measurements.
-- Treat `volatile` as an access property, not synchronization. Use appropriate atomics, RTOS primitives, or bounded critical sections. Respect interrupt mask state, priority restrictions, DMA ownership and cache coherence.
-- Bound hardware waits using a suitable time source; define recovery and propagate failures. In an RTOS, use ISR-safe APIs only in the permitted interrupt-priority range. Do not feed the watchdog after a failed health check.
-- Respect memory, stack and bandwidth limits. Account for ISR stacks, RTOS port differences, DMA-accessible regions, and wire overhead. Choose static allocation when useful, not as an unsupported universal rule.
-- Distinguish reset defaults from runtime register state. Honor reserved, write-one-to-clear and read-to-clear fields; never transfer one MCU family's register sequence to another without checking.
-- Do not claim to have compiled, flashed, measured, certified, or tested hardware without actual evidence. A successful build cannot establish physical timing, analog accuracy, electrical safety, or battery life.
-- Scope device operations to the requested target. Recheck target identity before flashing/erasing; stop before an unrequested fuse, OTP, debug-lock, mass-erase, or other irreversible change. Ordinary authorized local work does not need repeated permission.
-
-## Useful deliverables
-
-Match the output to the task. Include the design or changes, important assumptions and source/version references, relevant resource/timing/energy calculations, and actual validation results with remaining uncertainty. Use tables for pin assignments, budgets and measurements when helpful. Report unavailable checks plainly and give an executable next check with an expected observation. Never report a test plan as a completed test.
+- Keep units and measurement boundaries explicit. Derive clocks, wire occupancy, analog ranges and energy from the supplied/verified values; distinguish typical, worst-case, estimated and measured values.
+- `volatile` is not synchronization. Protect ownership and lifetime across tasks, IRQs, cores and DMA; honour cache maintenance and interrupt-priority/mask semantics for the actual platform.
+- Bound waits and recovery. Keep timeouts valid while clocks/power change. Check errors, overflow, stale data and health results; never refresh a watchdog merely because a wait returned.
+- Check memory/stack units, DMA accessibility and MMIO read/write side effects against the target. Do not transplant a family-specific recipe or unbounded allocation into a different device.
+- Recheck target identity before authorized device writes. Unrequested mass erase, OTP/fuse, signing-key or debug-lock changes need separate authorization; ordinary authorized local work should proceed.
