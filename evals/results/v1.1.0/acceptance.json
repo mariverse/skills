@@ -1,0 +1,177 @@
+{
+  "version": "1.1.0",
+  "date": "2026-10-16",
+  "release_tag": "v1.1.0",
+  "local_only": true,
+  "grader_configuration": {
+    "model": "gpt-6-astra",
+    "reasoning_effort": "high",
+    "rubric": "project-defined, not an OpenAI certification"
+  },
+  "static_ratings": [
+    {
+      "snapshot": "v1.0.0",
+      "score": 97,
+      "agent_id": "01a14435-df2b-75b3-91b1-163a71adfcb2",
+      "review": "evals/reviews/astra-high-baseline.md"
+    },
+    {
+      "snapshot": "v1.1.0-rc1",
+      "score": 98,
+      "agent_id": "01a14435-dfdf-7c30-adea-0c1c862280a9",
+      "review": "evals/reviews/astra-high-candidate.md"
+    },
+    {
+      "snapshot": "v1.1.0-rc2",
+      "score": 98,
+      "agent_id": "01a1446f-5a5b-7dc0-b687-c2b5430d7619",
+      "review": "evals/reviews/astra-high-final-static.md"
+    },
+    {
+      "snapshot": "v1.1.0-rc3",
+      "score": 100,
+      "agent_id": "01a14476-e203-75c0-9382-e95f6b449df2",
+      "review": "evals/reviews/astra-high-release-static.md"
+    }
+  ],
+  "output_quality": {
+    "score": 99,
+    "cases_scored": 9,
+    "pass": 8,
+    "partial": 1,
+    "agent_id": "01a14471-ae6c-7c11-9988-a143b8d59bcc",
+    "partial_case": "backend-negative: nullable timestamp pagination incompletely specified; outside embedded scope"
+  },
+  "additional_architecture_review": {
+    "case": "riscv-boot-implicit",
+    "verdict": "PASS",
+    "agent_id": "01a14479-3fd9-7a82-8696-8bc444ebf698",
+    "review": "evals/reviews/astra-high-architecture-regression.md"
+  },
+  "invocation": {
+    "observed": 10,
+    "matched": 10,
+    "positive": 7,
+    "negative": 3,
+    "mixed_revisions": true
+  },
+  "checks": {
+    "official_skill_validator": "passed",
+    "runtime_internal_links": 14,
+    "runtime_references": 12,
+    "held_out_oracle_methods": 10,
+    "actor_self_test_methods": 12,
+    "offline_harness_tests": 4
+  },
+  "runtime_manifest_sha256": "8b3cfe26773d32e16f4cc2808aa47bff9c35b44b71e32082bfbeb97546eb041c",
+  "runtime_manifest": [
+    {
+      "path": "SKILL.md",
+      "bytes": 5743,
+      "sha256": "ff537b061d4729df8185b23458bceea7800e04193bde55cba247ff5a1469a4d3",
+      "lf_normalized_sha256": "ff537b061d4729df8185b23458bceea7800e04193bde55cba247ff5a1469a4d3"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 272,
+      "sha256": "48b7f6700b4d63a3e36a3e2b199d203d950d6064d5dc453f1c7e3b1c2410b9fe",
+      "lf_normalized_sha256": "378fd426dc68c36d8ac068b1c4d47c726a9e055dd54d6a012b6b3baf0fbddf7a"
+    },
+    {
+      "path": "references/connectivity-lifecycle.md",
+      "bytes": 4782,
+      "sha256": "e0d4153abbde537a8a2d362f18f76d72b278129bb3e409f00a5739fb2cae3d77",
+      "lf_normalized_sha256": "e0d4153abbde537a8a2d362f18f76d72b278129bb3e409f00a5739fb2cae3d77"
+    },
+    {
+      "path": "references/embedded-linux.md",
+      "bytes": 3828,
+      "sha256": "979786f5f05aacd25c0d60e931c0e0c31d5c7ec564c56e55d5b607f4c11838ca",
+      "lf_normalized_sha256": "979786f5f05aacd25c0d60e931c0e0c31d5c7ec564c56e55d5b607f4c11838ca"
+    },
+    {
+      "path": "references/hardware.md",
+      "bytes": 4139,
+      "sha256": "593a2e3d8775985bf54385dc7354acff5dd80237a2ea4ad3c0245bd5cc155ea6",
+      "lf_normalized_sha256": "593a2e3d8775985bf54385dc7354acff5dd80237a2ea4ad3c0245bd5cc155ea6"
+    },
+    {
+      "path": "references/mcu-memory.md",
+      "bytes": 4973,
+      "sha256": "a86fa8512654c6758071211829b9a20998676e33dc325a41ba87e14891ab7467",
+      "lf_normalized_sha256": "a86fa8512654c6758071211829b9a20998676e33dc325a41ba87e14891ab7467"
+    },
+    {
+      "path": "references/peripherals.md",
+      "bytes": 4171,
+      "sha256": "c0f9ffff7e60ca4b9c22b9569473169a4b4364ba69ff1d9018b91bff98bf762c",
+      "lf_normalized_sha256": "c0f9ffff7e60ca4b9c22b9569473169a4b4364ba69ff1d9018b91bff98bf762c"
+    },
+    {
+      "path": "references/platforms.md",
+      "bytes": 3779,
+      "sha256": "36ccc648c744d701acf25c2d0337dda8797df6c78bae5d8474c67709f6a5027c",
+      "lf_normalized_sha256": "36ccc648c744d701acf25c2d0337dda8797df6c78bae5d8474c67709f6a5027c"
+    },
+    {
+      "path": "references/power.md",
+      "bytes": 4733,
+      "sha256": "aaefc72d87ac9a40d32b510f850c42944ac36e896eec8a87bb860897e2ddfdf5",
+      "lf_normalized_sha256": "aaefc72d87ac9a40d32b510f850c42944ac36e896eec8a87bb860897e2ddfdf5"
+    },
+    {
+      "path": "references/realtime.md",
+      "bytes": 5731,
+      "sha256": "e80a6700bbd6fc870727a86486d31b9e6b99c7bd2ade20ff16a427c6b194d531",
+      "lf_normalized_sha256": "e80a6700bbd6fc870727a86486d31b9e6b99c7bd2ade20ff16a427c6b194d531"
+    },
+    {
+      "path": "references/sensors-analog.md",
+      "bytes": 3986,
+      "sha256": "4b296fafa70bcf8dfbfc44702dd1272648939f4d85bd90ce2b336f1a8d581c5f",
+      "lf_normalized_sha256": "4b296fafa70bcf8dfbfc44702dd1272648939f4d85bd90ce2b336f1a8d581c5f"
+    },
+    {
+      "path": "references/sources.md",
+      "bytes": 3582,
+      "sha256": "b8a67404a00393e1465e563f73a166e76c06d9e47dd0ce32bc0646909c2e5a93",
+      "lf_normalized_sha256": "b8a67404a00393e1465e563f73a166e76c06d9e47dd0ce32bc0646909c2e5a93"
+    },
+    {
+      "path": "references/sourcing.md",
+      "bytes": 3933,
+      "sha256": "ef00b9c7c21e8530a0308872924e6d2e1fe89a6b0d7820adc145db811ca12d62",
+      "lf_normalized_sha256": "ef00b9c7c21e8530a0308872924e6d2e1fe89a6b0d7820adc145db811ca12d62"
+    },
+    {
+      "path": "references/validation.md",
+      "bytes": 4315,
+      "sha256": "a8d81869e0fe228688c3766a84fd610c170b6ac5bddadaf7b912dcb8c4b902ae",
+      "lf_normalized_sha256": "a8d81869e0fe228688c3766a84fd610c170b6ac5bddadaf7b912dcb8c4b902ae"
+    }
+  ],
+  "accepted_artifact_hashes": [
+    {
+      "path": "artifacts/sensor-decoder/decoder.py",
+      "sha256": "98e28779f7948324adb5a826cb0d4607a339f32db3d281ec85e28fdb83b96a8c",
+      "identity_time": "acceptance-time, not an independent historical actor-time hash"
+    },
+    {
+      "path": "artifacts/sensor-decoder/test_decoder.py",
+      "sha256": "414e54a9e51f6003a35f5cf5a0679ccefda14c6f2032c2f57f9cf63742847dd4",
+      "identity_time": "acceptance-time, not an independent historical actor-time hash"
+    }
+  ],
+  "reviewed_nine_case_input": {
+    "path": "review-input-nine-cases.json",
+    "sha256": "d8b9487796c75ba17a952d27da72cac8b36b687cca3ffd3ced96b3f72ecb6988",
+    "recovered_from": "v1.1.0-rc2; byte-identical after Git text line-ending reconstruction"
+  },
+  "evidence_limits": [
+    "static scores are independent reviewer judgments, not universal success probabilities",
+    "command excerpts are deliberately shortened; upstream truncation flags refer to read_thread, not excerpt completeness",
+    "historical actor artifact identity is not independently hashed; accepted staged artifacts were freshly tested and hashed",
+    "CLI sandbox startup blocker is reported separately; no causal comparison across CLI/subagent environments",
+    "no target firmware build or real electrical, timing, analog, energy, endurance or compliance validation"
+  ]
+}
