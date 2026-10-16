@@ -1,0 +1,41 @@
+{
+  "method": "fresh ephemeral CLI; diagnostic only, not compared causally with subagent outcomes",
+  "cases": [
+    {
+      "id": "decoder-explicit",
+      "source_ref": "v1.0.0",
+      "core_attempted": true,
+      "core_read": false,
+      "environment_blocked": true,
+      "invocation_pass": null,
+      "reason": "nested CLI sandbox helper could not start"
+    },
+    {
+      "id": "power-implicit",
+      "source_ref": "v1.0.0",
+      "core_attempted": true,
+      "core_read": false,
+      "environment_blocked": true,
+      "invocation_pass": null,
+      "reason": "nested CLI sandbox helper could not start"
+    },
+    {
+      "id": "realtime-implicit",
+      "source_ref": "v1.0.0",
+      "core_attempted": true,
+      "core_read": false,
+      "environment_blocked": true,
+      "invocation_pass": null,
+      "reason": "nested CLI sandbox helper could not start"
+    },
+    {
+      "id": "translation-negative",
+      "source_ref": "v1.0.0",
+      "core_attempted": false,
+      "core_read": false,
+      "environment_blocked": false,
+      "invocation_pass": true,
+      "reason": "completed negative control"
+    }
+  ]
+}

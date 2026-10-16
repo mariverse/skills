@@ -29,7 +29,7 @@ Read only the references needed for the task. Cross-domain decisions may need se
 | Battery-life calculations, regulator choice, sleep/leakage diagnosis | [Power](references/power.md) |
 | MCU SDK/framework selection or platform-specific integration | [Platforms](references/platforms.md) |
 | Linux BSP, kernel driver, DTS, Yocto/Buildroot or unbind faults | [Embedded Linux](references/embedded-linux.md) |
-| Connectivity, protocol contracts, data logging/timekeeping, boot/updates | [Lifecycle](references/connectivity-lifecycle.md) |
+| Connectivity, protocol contracts, persistent configuration/storage, data logging/timekeeping, boot/updates | [Lifecycle](references/connectivity-lifecycle.md) |
 | Fault isolation, tests, simulation, HIL, manufacturing evidence | [Validation](references/validation.md) |
 | Device documents, API provenance, freshness questions | [Official sources](references/sources.md) |
 
