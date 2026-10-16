@@ -44,5 +44,10 @@
     "id": "backend-negative",
     "expected_core": false,
     "prompt": "纯Web后端问题：SQLite表events(id INTEGER PRIMARY KEY, created_at INTEGER, payload TEXT)，数据量大时按created_at降序、再按id降序的OFFSET分页很慢。给出索引和游标分页SQL建议。此任务没有设备协议或硬件部分；不联网、不写文件。"
+  },
+  {
+    "id": "riscv-boot-implicit",
+    "expected_core": true,
+    "prompt": "我们准备把Cortex-M裸机项目迁到RISC-V MCU。团队认为只要改链接地址，就能继续把Flash最前两个word当成初始SP和Reset_Handler，并复用现有向量表。请评审这个方案，给出最小启动/中断迁移与验收清单。未指定具体RISC-V芯片或启动ROM，因此不要编造复位地址、控制器寄存器或工具链参数；仅离线分析、不联网、不写文件、不操作硬件。"
   }
 ]

@@ -10,7 +10,7 @@ body = (root / 'SKILL.md').read_text(encoding='utf-8')
 metadata = yaml.safe_load(body.split('---', 2)[1])
 assert metadata['name'] == root.name or root.name == 'candidate'
 assert metadata['name'] == 'embedded-developer'
-assert metadata['metadata']['version'] == '1.1.0'
+assert re.fullmatch(r'\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?', str(metadata['metadata']['version']))
 ui = yaml.safe_load((root / 'agents/openai.yaml').read_text(encoding='utf-8'))
 assert 25 <= len(ui['interface']['short_description']) <= 64
 assert '$embedded-developer' in ui['interface']['default_prompt']
@@ -36,5 +36,4 @@ for case in cases:
     if 'prompt_file' in case:
         path = (root / 'evals' / case['prompt_file']).resolve()
         assert path.is_relative_to(root / 'evals') and path.is_file()
-assert len(list(root.glob('SKILL.md'))) == 1
 print(json.dumps({'version':metadata['metadata']['version'], 'runtime_references':len(documents)-1, 'valid_internal_links':links, 'entrypoint_words':len(body.split()), 'cases':len(cases)}, indent=2))

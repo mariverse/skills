@@ -1,7 +1,5 @@
 # Sources and how to use them
 
-This skill is an original synthesis of engineering workflows. It does not bundle third-party implementation code, SDKs or copied reference manuals. Maintenance provenance and evaluations are stored under evals/ and in Git history, outside the operational references.
-
 ## Authority and freshness
 
 Start with the exact manufacturer's part/package/revision datasheet, reference manual, errata and reference circuit. For software, prefer the project's pinned SDK/RTOS documentation, installed headers/source and maintained upstream examples. Check API/version and document revision before carrying a recommendation into a design. Distributor information answers procurement questions; manufacturer documentation answers electrical ones.

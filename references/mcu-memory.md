@@ -4,7 +4,7 @@ Use for low-level firmware, boot failures, linker errors, memory pressure, clock
 
 ## Startup and clocks
 
-Check the reset vector, initial stack pointer, vector-table location/alignment, reset handler and boot mode. Establish who copies `.data`, zeros `.bss`, runs C/C++ initialization and configures clocks before application code. Retained or `.noinit` regions need explicit validity checks after reset. Do not assume a bootloader leaves the same state as a power-on reset.
+Check the actual architecture/SoC's reset and entry convention, boot mode and startup responsibilities. Where hardware supplies a vector table and initial stack pointer, such as Cortex-M, verify their location/alignment and reset-handler entry. Where startup software establishes the stack and trap/interrupt entry, verify those paths instead; do not transplant the Cortex-M first-two-vector-word convention to RISC-V or assume one reset convention across all RISC-V SoCs. Establish who copies `.data`, zeros `.bss`, runs C/C++ initialization and configures clocks before application code. Retained or `.noinit` regions need explicit validity checks after reset. Do not assume a bootloader leaves the same state as a power-on reset.
 
 Derive peripheral kernel clocks from their actual selected sources, prescalers and any device-specific timer multipliers. Verify PLL lock, flash wait states, voltage/performance range and oscillator failure behavior for the transition. Keep timeout time bases valid while changing clocks; distinguish core, bus and peripheral clocks.
 

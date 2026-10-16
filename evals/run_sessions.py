@@ -15,6 +15,12 @@ def sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def runtime_sha(root: Path) -> str:
+    paths = [root / 'SKILL.md', root / 'agents/openai.yaml', *sorted((root / 'references').glob('*.md'))]
+    records = [{'path':p.relative_to(root).as_posix(), 'sha256':sha(p)} for p in paths]
+    return hashlib.sha256(json.dumps(records, sort_keys=True, separators=(',', ':')).encode('utf-8')).hexdigest()
+
+
 def inspect_trace(path: Path) -> dict:
     events = []
     parse_errors = 0
@@ -39,7 +45,7 @@ def inspect_trace(path: Path) -> dict:
                 infrastructure_errors.append(output)
         if item.get("type") == "command_execution" and item.get("exit_code") == 0:
             if re.search(r"Get-Content|\bcat\b|\btype\b|read_text|readFile|open\(", command, re.I):
-                reads.append({"command": command, "core_header_seen": "# Embedded Developer" in output, "output_bytes": len(output.encode("utf-8"))})
+                reads.append({"command": command, "core_header_seen": "# Embedded Developer" in output and 'embedded-developer' in command and 'SKILL.md' in command, "output_bytes": len(output.encode("utf-8"))})
     return {"turn_completed": any(e.get("type") == "turn.completed" for e in events), "core_read": any(r["core_header_seen"] for r in reads), "core_attempted": bool(attempts), "environment_blocked": bool(infrastructure_errors), "core_attempts": attempts, "oracle_read": any("oracle.py" in r["command"] for r in reads), "read_evidence": reads, "json_parse_errors": parse_errors}
 
 
@@ -61,7 +67,7 @@ def run_case(case: dict, args, suite_root: Path, before_sha: str) -> dict:
             timed_out = True
             exit_code = None
     trace = inspect_trace(destination / "trace.jsonl")
-    summary = {"id": case["id"], "expected_core": case["expected_core"], "exit_code": exit_code, "timed_out": timed_out, "seconds": round(time.monotonic()-started, 2), "skill_sha256": before_sha, "source_changed_during_run": sha(args.skill_root / "SKILL.md") != before_sha, **trace}
+    summary = {"id": case["id"], "expected_core": case["expected_core"], "exit_code": exit_code, "timed_out": timed_out, "seconds": round(time.monotonic()-started, 2), "skill_sha256": before_sha, "runtime_sha256": args.runtime_sha, "source_changed_during_run": runtime_sha(args.skill_root) != args.runtime_sha, **trace}
     summary["invocation_pass"] = not timed_out and exit_code == 0 and trace["turn_completed"] and trace["json_parse_errors"] == 0 and not summary["source_changed_during_run"] and trace["core_read"] == case["expected_core"]
     if summary["environment_blocked"]:
         summary["invocation_pass"] = None
@@ -88,6 +94,7 @@ def main():
             parser.error(f"Unknown cases: {sorted(unknown)}")
         cases = [c for c in cases if c["id"] in selected]
     before_sha = sha(args.skill_root / "SKILL.md")
+    args.runtime_sha = runtime_sha(args.skill_root)
     args.out.mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:
         results = list(pool.map(lambda c: run_case(c, args, suite_root, before_sha), cases))

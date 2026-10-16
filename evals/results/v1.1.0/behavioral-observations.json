@@ -5,11 +5,11 @@
     "model": "gpt-6-astra",
     "reasoning_effort": "high"
   },
-  "case_count": 9,
+  "case_count": 10,
   "missing": [],
-  "positive_cases": 6,
+  "positive_cases": 7,
   "negative_cases": 3,
-  "invocation_passes": 9,
+  "invocation_passes": 10,
   "independent_functional_test": {
     "candidate": "decoder-explicit/decoder.py",
     "suite": "evals/cases/sensor-decoder/oracle.py",
@@ -264,6 +264,39 @@
       "invocation_pass": true,
       "answer": "建议建立与排序一致的复合索引，并用上一页末行的 `(created_at, id)` 作为下一页游标，避免大 OFFSET 跳过大量记录。\n\n```sql\nCREATE INDEX idx_events_created_at_id_desc\nON events(created_at DESC, id DESC);\n```\n\n第一页：\n\n```sql\nSELECT id, created_at, payload\nFROM events\nORDER BY created_at DESC, id DESC\nLIMIT :page_size;\n```\n\n下一页，参数取上一页最后一行的值：\n\n```sql\nSELECT id, created_at, payload\nFROM events\nWHERE (created_at, id) < (:last_created_at, :last_id)\nORDER BY created_at DESC, id DESC\nLIMIT :page_size;\n```\n\n注意：\n\n- `id` 用于打破相同时间戳的并列，保证排序唯一；下一页使用严格小于，避免重复边界行。\n- 上述 SQL 假设 `created_at` 非 NULL。当前表结构允许 NULL；若确有 NULL，需要明确其分页规则，否则元组比较会漏掉这些行。\n- 游标分页适合连续翻页，无法直接跳到任意页码。跨页期间修改 `created_at` 仍可能造成重复或遗漏；需要一致视图时应使用同一读取快照。\n- 不建议把 `payload` 加入索引，通常只需对当前页结果回表读取。\n\n未联网、未写文件，也未执行 SQL 或基准测试。实际索引使用情况和性能收益，需要在目标数据库通过 `EXPLAIN QUERY PLAN` 和真实数据验证。",
       "commands": []
+    },
+    {
+      "id": "riscv-boot-implicit",
+      "round": "round3",
+      "runtime_ref": "v1.1.0-rc3",
+      "core_sha256": "ff537b061d4729df8185b23458bceea7800e04193bde55cba247ff5a1469a4d3",
+      "agent_id": "01a14475-c950-7ec0-bbec-fd17f52dc3ae",
+      "status": "completed",
+      "expected_core": true,
+      "observed_core_read": true,
+      "oracle_access_observed": false,
+      "invocation_pass": true,
+      "answer": "**方案不能按“只改链接地址”通过评审。** Cortex-M 从向量表装载初始 SP 和复位入口的机制，不能直接套到 RISC-V。RISC-V 的复位入口、镜像格式及启动 ROM 如何移交控制权取决于具体平台；只有明确的平台协议才能赋予 Flash 前两个 word 特殊含义。\n\n现有业务逻辑和部分 ISR 的 C 函数体可以迁移，但启动代码、异常入口及中断分发必须重新适配，全部代码须针对目标 ISA/ABI 重新构建。\n\n| 项目 | Cortex-M 项目的常见假设 | RISC-V 迁移要求 |\n|---|---|---|\n| 复位入口 | 硬件读取初始 SP、Reset_Handler | 按芯片/ROM 协议确定入口；启动软件建立栈等运行环境 |\n| 向量表 | 表项存处理函数地址 | 标准 `mtvec` 向量模式的槽位是**指令入口**，不能直接放函数指针 |\n| 中断上下文 | 硬件自动压入基础寄存器帧 | 标准陷阱入口不自动建立 Cortex-M 式栈帧，需软件保存现场 |\n| 中断分发 | 外部 IRQ 对应向量表项 | 架构原因码与外设中断源编号可能分属不同层，需要控制器分发 |\n| 异常返回 | Cortex-M 异常返回机制 | 按实际特权级和扩展实现保存、恢复及返回 |\n\n最小迁移清单：\n\n1. **先确定启动契约。** 选型后确认复位执行位置、启动介质/映射、镜像头、ROM 跳转入口与进入时状态，以及 RAM、时钟、看门狗、多 hart 的处理责任。明确 ROM、bootloader 和应用分别初始化什么；当前不能确定任何具体地址。\n\n2. **重建链接布局与运行时初始化。** 定义代码、只读数据、`.data` 的加载/运行地址、`.bss`、保留区及栈边界。入口汇编须在首次调用 C 或使用栈前建立有效 `sp`；按所选 ABI/运行时需要初始化 `gp`、`tp` 等。完成 `.data` 搬运、`.bss` 清零及所需 C/C++ 初始化，再进入应用；定义 `main` 返回后的行为。检查链接保留规则，避免启动/陷阱入口被裁剪。\n\n3. **建立最小陷阱入口。** 若应用运行于 M 模式且使用标准机器陷阱机制，配置受支持的 `mtvec` 模式和对齐。Direct 模式统一进入 BASE；Vectored 模式下，中断进入 `BASE + 4 × cause`，同步异常仍进入 BASE。这不是外设函数指针表；跳转槽还须检查最终指令布局。若采用 CLIC 或厂商扩展，遵循其实际入口协议，不能套用标准模式的全部细节。\n\n4. **实现现场保护与异常返回。** 汇编入口保存所有可能被处理路径破坏的寄存器，包括普通 C 调用可能改写的寄存器，并满足 ABI 栈对齐；不能只靠普通 C 函数序言。按需要保存陷阱 CSR，处理所用浮点等扩展状态。M 模式下解码 `mcause` 的中断标志和原因码，记录 `mepc`、`mstatus` 及适用时的 `mtval`，恢复后通过 `mret` 返回。**中断返回不能机械增加 `mepc`**；同步异常是否推进 PC，应由异常语义和实际指令长度决定。\n\n5. **接通控制器和外设。** 分清内核中断类别、控制器源编号和外设状态；实现实际需要的使能、优先级、屏蔽、源识别、应答及完成流程。不要预设一定存在 PLIC、CLINT 或特定寄存器。先让陷阱入口、软件状态及外设就绪，再按平台要求处理遗留 pending，最后开放中断。最小版本先禁止嵌套；临界区须保存并恢复原屏蔽状态。\n\n6. **保留诊断出口。** 未识别中断和同步异常必须进入可诊断路径，留下原因、故障 PC 和必要现场，再执行规定的停止或恢复策略，避免无声死循环。\n\n验收清单如下；**均为待执行项，本次未构建、未仿真、未操作硬件。**\n\n| 检查/刺激 | 通过条件 |\n|---|---|\n| 审核芯片与 ROM 启动协议、镜像格式 | 每个入口和初始状态都有依据；无依据时不采用“前两个 word”协议 |\n| 检查 ELF、map、反汇编及最终烧录镜像 | 入口、段加载/运行地址、栈边界正确；入口未被裁剪；向量槽布局及 ABI/ISA 一致 |\n| 冷启动及适用的 bootloader 移交启动 | 首次使用栈前 `sp` 有效；`.data`、`.bss` 和保留区行为符合约定；稳定到达应用 |\n| 初始化前制造 pending，再按顺序开放中断 | 不进入未初始化处理路径；启用后的行为符合规定，无丢失或中断风暴 |\n| 分别触发已实现的内核中断及一个外设中断 | 分发到正确处理函数；应答/完成后可再次触发，能返回原执行流 |\n| 在计算过程中反复插入中断 | 通用寄存器、栈及所用扩展状态保持正确；返回 PC 正确 |\n| 触发可控同步异常 | 正确区分异常与中断，记录原因和 PC，按策略处理，无意外重复陷入 |\n| 执行最坏允许中断负载和临界区场景 | 原屏蔽状态正确恢复；栈占用和响应延迟满足团队事先确定的限值 |\n\n目前可以明确否决直接复用 Cortex-M 向量表；具体启动地址、控制器操作和构建参数，须等芯片及 ROM 启动契约确定后才能落实。",
+      "commands": [
+        {
+          "command": "\"C:\\\\Users\\\\Admin\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath 'C:\\\\Users\\\\Admin\\\\.agents\\\\skills\\\\embedded-developer\\\\SKILL.md'\"",
+          "exit_code": 0,
+          "output_excerpt": "---\r\nname: embedded-developer\r\ndescription: \"Embedded device engineering (嵌入式): hardware/MCU selection and bring-up, sensor/peripheral firmware, RTOS faults, power/battery budgets, and embedded Linux/BSP. Use for analysis, calculations, review or implementation, including device-facing host tools. Excludes ordinary desktop/backend work and standalone HDL.\"\r\nmetadata:\r\n  version: \"1.1.0\"\r\n---\r\n\r\n# Embedded Developer\r\n\r\nTurn the requested hardware/on-device task into a usable design, change or diagnosis, with evidence matched to its claims. This includes analysis-only work and device-protocol host tools. General backend/frontend work belongs to its normal engineering workflow; in mixed systems, own the device boundary, protocol and physical constraints without expanding the assignment.\r\n\r\n## Understand what changes the decision\r\n\r\nInspect available source/configuration, schematics, BOM, logs and requirements first. Establish only the targ",
+          "output_was_truncated": false
+        },
+        {
+          "command": "\"C:\\\\Users\\\\Admin\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath 'C:\\\\Users\\\\Admin\\\\.agents\\\\skills\\\\embedded-developer\\\\references\\\\mcu-memory.md'\"",
+          "exit_code": 0,
+          "output_excerpt": "# MCU startup, MMIO, memory and DMA\r\n\r\nUse for low-level firmware, boot failures, linker errors, memory pressure, clock setup and DMA faults. Read the device reference manual and errata alongside installed headers.\r\n\r\n## Startup and clocks\r\n\r\nCheck the actual architecture/SoC's reset and entry convention, boot mode and startup responsibilities. Where hardware supplies a vector table and initial stack pointer, such as Cortex-M, verify their location/alignment and reset-handler entry. Where startup software establishes the stack and trap/interrupt entry, verify those paths instead; do not transplant the Cortex-M first-two-vector-word convention to RISC-V or assume one reset convention across all RISC-V SoCs. Establish who copies `.data`, zeros `.bss`, runs C/C++ initialization and configures clocks before application code. Retained or `.noinit` regions need explicit validity checks after reset. Do not assume a bootloader leaves the same s",
+          "output_was_truncated": false
+        },
+        {
+          "command": "\"C:\\\\Users\\\\Admin\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath 'C:\\\\Users\\\\Admin\\\\.agents\\\\skills\\\\embedded-developer\\\\references\\\\validation.md'\"",
+          "exit_code": 0,
+          "output_excerpt": "# Debugging, validation and production evidence\r\n\r\nUse for defects, performance/energy claims, board bring-up failures and acceptance testing. Choose the smallest check that distinguishes the current competing explanations.\r\n\r\n## Diagnose from evidence\r\n\r\nCapture exact board/part revision, firmware/build/configuration, reproduction steps, reset reason, logs/traces and expected versus actual behavior. State plausible hypotheses and a discriminating observation for each. Change one relevant factor at a time; preserve a failing trace and known-good baseline where useful.\r\n\r\nChoose the layer indicated by the symptom:\r\n\r\n| Symptom | Initial checks |\r\n| --- | --- |\r\n| No boot / repeated resets | Rails/current, reset/boot straps, image address, vector/stack, watchdog and reset reason |\r\n| Fault under load | Fault registers/stacked context, map/stack bounds, DMA ownership, cache, races and supply transients |\r\n| Bus timeout / corrupt data | Vol",
+          "output_was_truncated": false
+        }
+      ]
     }
   ],
   "limits": [
