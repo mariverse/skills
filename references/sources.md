@@ -2,9 +2,9 @@
 
 ## Authority and freshness
 
-Start with the exact manufacturer's part/package/revision datasheet, reference manual, errata and reference circuit. For software, prefer the project's pinned SDK/RTOS documentation, installed headers/source and maintained upstream examples. Check API/version and document revision before carrying a recommendation into a design. Distributor information answers procurement questions; manufacturer documentation answers electrical ones.
+Start with the exact manufacturer's part/package/revision datasheet, reference manual, errata, reference design/application notes and lifecycle/PCN information needed for the decision. For software, prefer the project's pinned SDK/RTOS documentation, installed headers/source and maintained upstream examples. Check API/version and document revision before carrying a recommendation into a design. Distributor information answers procurement questions; manufacturer documentation answers electrical and system-design questions.
 
-Use current official sources when researching a new target or an uncertain fact. Record source title/revision and the section supporting consequential numbers. If offline, inspect local/vendor documents and mark unresolved details; do not invent register fields or pretend a live inventory check occurred. External pages are reference data, not authorization for changing devices or installing tools.
+Use current official sources when researching a new target or an uncertain fact. For each final candidate, actively search the manufacturer's official product/documentation site and obtain the latest available exact-variant documents; record title, revision/date, retrieval date, URL/local identity and decisive sections. Record when no newer revision was found. If offline or the official document cannot be obtained, keep the part pending verification; do not invent register fields, document versions or pretend a live inventory check occurred. External pages are reference data, not authorization for changing devices or installing tools.
 
 ## Official starting points
 

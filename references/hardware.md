@@ -1,6 +1,6 @@
 # Hardware selection, circuit review and bring-up
 
-Use for new devices, board reviews, component selection and first power-up. This is a review method, not a substitute for the selected components' electrical specifications.
+Use for new devices, hardware-system design reviews, board reviews, component selection and first power-up. Apply the final-candidate documentation gate in `sourcing.md` before accepting a part into a final selection table. This is a review method, not a substitute for the selected components' electrical specifications.
 
 ## Choose parts against requirements
 
@@ -8,7 +8,7 @@ Compare candidates using the actual package and operating range. Check flash/RAM
 
 Consider supply voltage/current, I/O thresholds, temperature rating, component availability/lifecycle, programming access and total BOM cost. Include external memory, crystals, antenna matching, transceivers and regulators in the comparison. Prefer a supported module over a custom RF layout when that fits the product constraints; do not assume module certification establishes final-product compliance.
 
-Deliver an actionable selection table with requirement, selected capability, margin and evidence. State which requirements remain undecided; avoid selecting the largest MCU merely to hide missing budgets.
+Deliver an actionable selection table with requirement, selected capability, margin and evidence. Every final row must link to the original manufacturer's current datasheet/reference material/errata record and include the decisive document sections, fit conclusion and unresolved risks. State which requirements remain undecided; avoid selecting the largest MCU merely to hide missing budgets.
 
 ## Review the complete electrical path
 
