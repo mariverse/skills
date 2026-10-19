@@ -1,0 +1,11 @@
+{
+  "version": "1.4.0",
+  "date": "2026-10-19",
+  "direct_domestic_helper": "scripts/szlcsc-search.mjs",
+  "live_test_families": 5,
+  "minimum_candidates": 5,
+  "observed_candidates": "12+",
+  "mcp_required_for_domestic_discovery": false,
+  "previous": "v1.3.2",
+  "remote_pushed": false
+}

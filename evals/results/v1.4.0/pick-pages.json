@@ -1,0 +1,110 @@
+{
+  "C88136": {
+    "productId": "89314",
+    "status": 200,
+    "bytes": 132785,
+    "title": "0603B104J500NT中文资料_最新报价_数据手册下载_FH(风华)-贴片电容(MLCC)-立创商城",
+    "signals": {
+      "name": "100nF ±5% 50V",
+      "hasX5R": true,
+      "hasX7R": true,
+      "hasVehicle": false,
+      "hasAec": false,
+      "has4channel": false,
+      "has94": false,
+      "hasI2C": false,
+      "hasSPI": false
+    },
+    "pdfs": []
+  },
+  "C7471239": {
+    "productId": "8524391",
+    "status": 200,
+    "bytes": 135314,
+    "title": "FRQ0402J102 TS中文资料_最新报价_数据手册下载_FOJAN(富捷)-贴片电阻-立创商城",
+    "signals": {
+      "name": "厚膜电阻 1kΩ ±5% 62.5mW",
+      "hasX5R": false,
+      "hasX7R": true,
+      "hasVehicle": true,
+      "hasAec": true,
+      "has4channel": false,
+      "has94": false,
+      "hasI2C": false,
+      "hasSPI": false
+    },
+    "pdfs": []
+  },
+  "C78777": {
+    "productId": "79914",
+    "status": 200,
+    "bytes": 143163,
+    "title": "CJT1117B-3.3中文资料_最新报价_数据手册下载_CJ(江苏长电/长晶)-线性稳压器(LDO)-立创商城",
+    "signals": {
+      "name": "3.3V 1A 15V",
+      "hasX5R": false,
+      "hasX7R": true,
+      "hasVehicle": false,
+      "hasAec": false,
+      "has4channel": false,
+      "has94": false,
+      "hasI2C": false,
+      "hasSPI": false
+    },
+    "pdfs": []
+  },
+  "C71121": {
+    "productId": "72220",
+    "status": 200,
+    "bytes": 148629,
+    "title": "LD1117AG-33-AA3-A-R中文资料_最新报价_数据手册下载_UTC(友顺)-线性稳压器(LDO)-立创商城",
+    "signals": {
+      "name": "3.3V 1A 15V",
+      "hasX5R": false,
+      "hasX7R": true,
+      "hasVehicle": false,
+      "hasAec": false,
+      "has4channel": false,
+      "has94": false,
+      "hasI2C": false,
+      "hasSPI": false
+    },
+    "pdfs": []
+  },
+  "C2669914": {
+    "productId": "2761828",
+    "status": 200,
+    "bytes": 140571,
+    "title": "MAX11612EUA+T中文资料_最新报价_数据手册下载_ADI(亚德诺)/MAXIM(美信)-模数转换芯片ADC-立创商城",
+    "signals": {
+      "name": "MAX11612EUA+T",
+      "hasX5R": false,
+      "hasX7R": true,
+      "hasVehicle": false,
+      "hasAec": false,
+      "has4channel": false,
+      "has94": true,
+      "hasI2C": true,
+      "hasSPI": false
+    },
+    "pdfs": []
+  },
+  "C15903": {
+    "productId": "16585",
+    "status": 200,
+    "bytes": 144204,
+    "title": "CJ3407中文资料_最新报价_数据手册下载_CJ(江苏长电/长晶)-场效应管(MOSFET)-立创商城",
+    "signals": {
+      "name": "1个P沟道 耐压:30V 电流:4.1A",
+      "hasX5R": false,
+      "hasX7R": true,
+      "hasVehicle": false,
+      "hasAec": false,
+      "has4channel": false,
+      "has94": false,
+      "hasI2C": false,
+      "hasSPI": false
+    },
+    "pdfs": []
+  }
+}
