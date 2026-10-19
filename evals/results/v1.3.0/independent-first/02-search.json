@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "action": "search",
+  "started_at_utc": "2026-10-19T04:57:03.904Z",
+  "source": {
+    "server_root": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-mcp-server-node",
+    "package_version": "0.1.0",
+    "sdk_version": "1.29.0",
+    "node_version": "v24.22.0",
+    "entrypoint_sha256": "5000101622180ab2efe155b3f2a4fababf52c7692c6da0806d814e518eb7a49e",
+    "package_lock_sha256": "9280466713f7be8c219d602e2b8886b79c8dac2f73b6c392790b564c89c0c740"
+  },
+  "execution": {
+    "transport": "stdio",
+    "serialized": true,
+    "request_timeout_ms": 15000,
+    "max_retries": 1,
+    "min_interval_ms": 3000,
+    "tool_timeout_ms": 90000
+  },
+  "limits": {
+    "source_region": "overseas JLCPCB search / international LCSC detail; not domestic szlcsc procurement data",
+    "domestic_or_mainland_filter_applied": false,
+    "currency": "raw adapter display only; search hardcodes $ and detail may default to $; not verified CNY or ISO currency",
+    "stock": "reported only; upstream adapter can coerce missing stock to zero",
+    "minimum_order": "raw 最小起订 uses minPacketNumber; verify MOQ and order multiple separately on domestic storefront",
+    "freshness": "observation timestamp is not upstream fetched-at; adapter has an unlabelled one-hour in-process cache",
+    "manufacturer_gate": "not performed; retrieved links and marketplace parameters do not validate electrical fit or latest documents",
+    "upstream_contract": "community adapter uses undocumented endpoints and text output; format checks do not verify upstream business status or completeness"
+  },
+  "calls": [
+    {
+      "request": {
+        "name": "lcsc_search",
+        "arguments": {
+          "keyword": "1117 3.3",
+          "page": 1,
+          "page_size": 5
+        }
+      },
+      "observed_at_utc": "2026-10-19T04:57:04.120Z",
+      "raw_result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "共找到 336 个结果，当前显示 5 个：\n\n1. [C6186]  [Basic]\n   型号: AMS1117-3.3 | 厂商: Advanced Monolithic Systems | 分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n   库存: 1081858 | 价格: 1+: $0.2086 | 50+: $0.1627 | 150+: $0.1401 | 500+: $0.1201\n   数据手册: https://www.lcsc.com/datasheet/lcsc_datasheet_2410121508_Advanced-Monolithic-Systems-AMS1117-3-3_C6186.pdf\n2. [C9662]  [Extended]\n   型号: LM1117MPX-3.3/NOPB | 厂商: Texas Instruments | 分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n   库存: 62246 | 价格: 1+: $0.2528 | 50+: $0.1952 | 150+: $0.1669 | 500+: $0.1392\n   数据手册: https://www.lcsc.com/datasheet/lcsc_datasheet_2410010400_Texas-Instruments-LM1117MPX-3-3-NOPB_C9662.pdf\n3. [C23984]  [Extended]\n   型号: LM1117IMPX-3.3/NOPB | 厂商: Texas Instruments | 分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n   库存: 62975 | 价格: 1+: $0.2479 | 50+: $0.1896 | 150+: $0.161 | 500+: $0.1357\n   数据手册: https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Texas-Instruments-LM1117IMPX-3-3-NOPB_C23984.pdf\n4. [C24253]  [Extended]\n   型号: CJA1117B-3.3 | 厂商: Jiangsu Changjing Electronics Technology Co., Ltd. | 分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n   库存: 115447 | 价格: 1+: $0.067 | 100+: $0.0538 | 300+: $0.0472 | 1000+: $0.0423\n   数据手册: https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--CJA1117B-3-3_C24253.pdf\n5. [C73181]  [Extended]\n   型号: LM1117DTX-3.3/NOPB | 厂商: Texas Instruments | 分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n   库存: 13817 | 价格: 1+: $1.1348 | 10+: $0.9536 | 30+: $0.8556 | 100+: $0.743\n   数据手册: https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Texas-Instruments-LM1117DTX-3-3-NOPB_C73181.pdf"
+          }
+        ]
+      },
+      "assessment": {
+        "status": "observed",
+        "c_numbers": [
+          "C6186",
+          "C9662",
+          "C23984",
+          "C24253",
+          "C73181"
+        ]
+      },
+      "completed_at_utc": "2026-10-19T04:57:05.839Z"
+    }
+  ],
+  "server": {
+    "name": "lcsc-component-library",
+    "version": "0.1.0"
+  },
+  "tools": [
+    "lcsc_search",
+    "lcsc_detail",
+    "lcsc_datasheet"
+  ],
+  "completed_at_utc": "2026-10-19T04:57:05.864Z",
+  "ok": true,
+  "ok_meaning": "protocol/recognized response only; not a procurement or design approval"
+}

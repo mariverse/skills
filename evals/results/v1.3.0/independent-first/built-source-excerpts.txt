@@ -1,0 +1,17 @@
+13: let lastRequestTime = 0;
+71:     const sinceLast = Date.now() - lastRequestTime;
+75:     lastRequestTime = Date.now();
+150: const LCSC_DETAIL_URL = "https://wmsc.lcsc.com/ftps/wm/product/detail";
+151: const JLCPCB_SEARCH_URL = "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList";
+159: const CACHE_TTL_MS = 3600_000;
+165:     if (Date.now() - entry.ts > CACHE_TTL_MS) {
+198:         .slice(0, 4)
+213:         datasheet_url: p.dataManualUrl || p.dataManualOfficialLink || "",
+223:     const resp = await rateLimitedFetch(JLCPCB_SEARCH_URL, {
+238:     const pageInfo = raw.data?.componentPageInfo;
+248:         .slice(0, 4)
+249:         .map((t) => `${t.ladder}+: ${t.currencySymbol || "$"}${t.productPrice}`)
+257:     const url = new URL(LCSC_DETAIL_URL);
+273:         stock: r.stockNumber ?? 0,
+274:         min_order: r.minPacketNumber ?? 0,
+276:         datasheet_url: r.pdfUrl ?? "",

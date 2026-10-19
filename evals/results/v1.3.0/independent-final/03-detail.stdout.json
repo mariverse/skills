@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "action": "detail",
+  "started_at_utc": "2026-10-19T05:03:28.027Z",
+  "source": {
+    "server_root": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-mcp-server-node",
+    "package_version": "0.1.0",
+    "sdk_version": "1.29.0",
+    "node_version": "v24.22.0",
+    "entrypoint_sha256": "5000101622180ab2efe155b3f2a4fababf52c7692c6da0806d814e518eb7a49e",
+    "package_lock_sha256": "9280466713f7be8c219d602e2b8886b79c8dac2f73b6c392790b564c89c0c740"
+  },
+  "execution": {
+    "transport": "stdio",
+    "serialized": true,
+    "initial_query_delay_ms": 3000,
+    "upstream_headers_timeout_ms": 15000,
+    "max_retries": 1,
+    "min_interval_ms": 3000,
+    "tool_timeout_ms": 90000
+  },
+  "limits": {
+    "source_region": "overseas JLCPCB search / international LCSC detail; not domestic szlcsc procurement data",
+    "domestic_or_mainland_filter_applied": false,
+    "currency": "raw adapter display only; search hardcodes $ and detail may default to $; not verified CNY or ISO currency",
+    "stock": "reported only; upstream adapter can coerce missing stock to zero",
+    "minimum_order": "raw 最小起订 uses minPacketNumber; verify MOQ and order multiple separately on domestic storefront",
+    "freshness": "observation timestamp is not upstream fetched-at; adapter has an unlabelled one-hour in-process cache",
+    "manufacturer_gate": "not performed; retrieved links and marketplace parameters do not validate electrical fit or latest documents",
+    "upstream_contract": "community adapter uses undocumented endpoints and text output; format checks do not verify upstream business status or completeness"
+  },
+  "calls": [
+    {
+      "request": {
+        "name": "lcsc_detail",
+        "arguments": {
+          "product_code": "C5205141"
+        }
+      },
+      "requested_at_utc": "2026-10-19T05:03:31.272Z",
+      "raw_result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "=== C5205141 ===\n名称: 800mA Bipolar Linear Regulator\n型号: AMS1117-3.3V\n厂商: JSMSEMI\n分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n库存: 106440\n最小起订: 2500\n价格: 10+: $0.0570 | 100+: $0.0452 | 300+: $0.0393 | 2500+: $0.0349\n数据手册: https://datasheet.lcsc.com/datasheet/pdf/21e3ebf42894b5305e13dbdd12a11507.pdf?productCode=C5205141\n描述: 3.3V Positive Fixed SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators RoHS\n\n技术参数:\n  - Output Voltage: 3.3V\n  - Number of Outputs: 1\n  - Operating Temperature: -20℃~+85℃\n  - Supply Current (Iq): 5mA\n  - Output Configuration: 正极\n  - Operating Voltage: 15V\n  - Output Current: 1.2A\n  - Output Type: 固定\n  - Features: 热关断"
+          }
+        ]
+      },
+      "observed_at_utc": "2026-10-19T05:03:31.954Z",
+      "assessment": {
+        "status": "observed",
+        "identity": {
+          "c_number": "C5205141",
+          "mpn": "AMS1117-3.3V",
+          "brand": "JSMSEMI"
+        }
+      },
+      "completed_at_utc": "2026-10-19T05:03:31.954Z"
+    },
+    {
+      "request": {
+        "name": "lcsc_detail",
+        "arguments": {
+          "product_code": "C51038980"
+        }
+      },
+      "requested_at_utc": "2026-10-19T05:03:31.954Z",
+      "raw_result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "=== C51038980 ===\n名称: \n型号: FS1117-3.3\n厂商: FOSAN\n分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n库存: 16880\n最小起订: 1000\n价格: 10+: $0.0395 | 100+: $0.0314 | 300+: $0.0273 | 1000+: $0.0243\n数据手册: https://datasheet.lcsc.com/datasheet/pdf/9a9dc4c530bf3201676b23067332b012.pdf?productCode=C51038980\n描述: SOT-89-3L Voltage Regulators - Linear, Low Drop Out (LDO) Regulators "
+          }
+        ]
+      },
+      "observed_at_utc": "2026-10-19T05:03:34.785Z",
+      "assessment": {
+        "status": "observed",
+        "identity": {
+          "c_number": "C51038980",
+          "mpn": "FS1117-3.3",
+          "brand": "FOSAN"
+        }
+      },
+      "completed_at_utc": "2026-10-19T05:03:34.785Z"
+    },
+    {
+      "request": {
+        "name": "lcsc_detail",
+        "arguments": {
+          "product_code": "C56232792"
+        }
+      },
+      "requested_at_utc": "2026-10-19T05:03:34.785Z",
+      "raw_result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "=== C56232792 ===\n名称: \n型号: YT1117-3.3\n厂商: YONGYUTAI\n分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n库存: 20000\n最小起订: 2500\n价格: 10+: $0.0538 | 100+: $0.0428 | 300+: $0.0373 | 2500+: $0.0331\n数据手册: https://datasheet.lcsc.com/datasheet/pdf/45c12aeb61622c778c756a9571bc2709.pdf?productCode=C56232792\n描述: SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators "
+          }
+        ]
+      },
+      "observed_at_utc": "2026-10-19T05:03:37.524Z",
+      "assessment": {
+        "status": "observed",
+        "identity": {
+          "c_number": "C56232792",
+          "mpn": "YT1117-3.3",
+          "brand": "YONGYUTAI"
+        }
+      },
+      "completed_at_utc": "2026-10-19T05:03:37.524Z"
+    }
+  ],
+  "server": {
+    "name": "lcsc-component-library",
+    "version": "0.1.0"
+  },
+  "tools": [
+    "lcsc_search",
+    "lcsc_detail",
+    "lcsc_datasheet"
+  ],
+  "completed_at_utc": "2026-10-19T05:03:37.534Z",
+  "ok": true,
+  "ok_meaning": "protocol/recognized response only; not a procurement or design approval"
+}

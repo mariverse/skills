@@ -16,7 +16,7 @@ def sha(path: Path) -> str:
 
 
 def runtime_sha(root: Path) -> str:
-    paths = [root / 'SKILL.md', root / 'agents/openai.yaml', *sorted((root / 'references').glob('*.md'))]
+    paths = [root / 'SKILL.md', root / 'agents/openai.yaml', *sorted((root / 'references').glob('*.md')), *sorted(p for p in (root / 'scripts').rglob('*') if p.is_file())]
     records = [{'path':p.relative_to(root).as_posix(), 'sha256':sha(p)} for p in paths]
     return hashlib.sha256(json.dumps(records, sort_keys=True, separators=(',', ':')).encode('utf-8')).hexdigest()
 

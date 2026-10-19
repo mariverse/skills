@@ -1,0 +1,53 @@
+{
+  "id": "04-datasheet",
+  "executable": "C:\\Program Files\\nodejs\\node.exe",
+  "argv": [
+    "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+    "datasheet",
+    "C5205141",
+    "--out",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\04-datasheet.observation.json"
+  ],
+  "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z",
+  "command_powershell": "& 'C:\\Program Files\\nodejs\\node.exe' 'C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs' 'datasheet' 'C5205141' '--out' 'C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\04-datasheet.observation.json'",
+  "started_at_utc": "2026-10-19T05:03:37.544Z",
+  "start_monotonic_ns": "15142257230200",
+  "events": [
+    {
+      "event": "spawn",
+      "at_utc": "2026-10-19T05:03:37.549Z",
+      "monotonic_ns": "15142261936400"
+    },
+    {
+      "event": "stderr",
+      "at_utc": "2026-10-19T05:03:37.820Z",
+      "monotonic_ns": "15142533056700",
+      "bytes": 36,
+      "text": "[lcsc-mcp] Server started via stdio\n"
+    },
+    {
+      "event": "stdout",
+      "at_utc": "2026-10-19T05:03:41.524Z",
+      "monotonic_ns": "15146236919600",
+      "bytes": 2746
+    }
+  ],
+  "pid": 27568,
+  "exit_code": 0,
+  "signal": null,
+  "exited_at_utc": "2026-10-19T05:03:41.531Z",
+  "exit_monotonic_ns": "15146243873000",
+  "closed_at_utc": "2026-10-19T05:03:41.531Z",
+  "close_monotonic_ns": "15146243894000",
+  "elapsed_ms": 3986.6638,
+  "stdout_sha256": "66fb5b3d7eb9c89dab8f5d68ca791406656d58d821fe0fa1f8890d8f1ddddb3c",
+  "stderr_sha256": "906d053ee50cd2f57300dccdf17648508a6d6b62a5ee4c74522723fc1cb3b7bb",
+  "stdout_equals_observation": true,
+  "bridge_ok": true,
+  "assessments": [
+    {
+      "status": "link_only_unverified",
+      "url": "https://datasheet.lcsc.com/datasheet/pdf/21e3ebf42894b5305e13dbdd12a11507.pdf?productCode=C5205141"
+    }
+  ]
+}

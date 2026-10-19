@@ -1,0 +1,212 @@
+{
+  "observed_at_utc": "2026-10-19T04:45:15.824Z",
+  "timezone": "Asia/Shanghai",
+  "observed_at_local": "2026-10-19 12:45:15",
+  "source_commit": "8f654e50fa075def348af41603de584c6dfbaa5e",
+  "package_version": "0.1.0",
+  "sdk_version": "1.29.0",
+  "node_version": "v24.22.0",
+  "setup": "local npm ci --ignore-scripts and npm run build; no global install or Codex registration",
+  "diagnostic_overrides": {
+    "LCSC_MCP_MAX_RETRIES": 0,
+    "LCSC_MCP_REQUEST_TIMEOUT_MS": 10000
+  },
+  "tls_verification": "unchanged/enabled",
+  "calls": [
+    {
+      "label": "invalid-code",
+      "name": "lcsc_detail",
+      "arguments": {
+        "product_code": "../invalid"
+      },
+      "observed_at_utc": "2026-10-19T04:45:15.969Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "MCP error -32602: Input validation error: Invalid arguments for tool lcsc_detail: [\n  {\n    \"origin\": \"string\",\n    \"code\": \"invalid_format\",\n    \"format\": \"regex\",\n    \"pattern\": \"/^C?\\\\d+$/i\",\n    \"path\": [\n      \"product_code\"\n    ],\n    \"message\": \"LCSC C编号必须类似 \\\"C123456\\\" 或 \\\"123456\\\"\"\n  }\n]"
+          }
+        ],
+        "isError": true
+      },
+      "is_tool_error": true,
+      "elapsed_ms": 2
+    },
+    {
+      "label": "blank-keyword",
+      "name": "lcsc_search",
+      "arguments": {
+        "keyword": "   ",
+        "page": 1,
+        "page_size": 3
+      },
+      "observed_at_utc": "2026-10-19T04:45:15.971Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "MCP error -32602: Input validation error: Invalid arguments for tool lcsc_search: [\n  {\n    \"origin\": \"string\",\n    \"code\": \"too_small\",\n    \"minimum\": 1,\n    \"inclusive\": true,\n    \"path\": [\n      \"keyword\"\n    ],\n    \"message\": \"搜索关键词不能为空\"\n  }\n]"
+          }
+        ],
+        "isError": true
+      },
+      "is_tool_error": true,
+      "elapsed_ms": 1
+    },
+    {
+      "label": "live-search",
+      "name": "lcsc_search",
+      "arguments": {
+        "keyword": "1117 3.3",
+        "page": 1,
+        "page_size": 5
+      },
+      "observed_at_utc": "2026-10-19T04:45:15.972Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "共找到 336 个结果，当前显示 5 个：\n\n1. [C6186]  [Basic]\n   型号: AMS1117-3.3 | 厂商: Advanced Monolithic Systems | 分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n   库存: 1081766 | 价格: 1+: $0.2086 | 50+: $0.1627 | 150+: $0.1401 | 500+: $0.1201\n   数据手册: https://www.lcsc.com/datasheet/lcsc_datasheet_2410121508_Advanced-Monolithic-Systems-AMS1117-3-3_C6186.pdf\n2. [C9662]  [Extended]\n   型号: LM1117MPX-3.3/NOPB | 厂商: Texas Instruments | 分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n   库存: 62246 | 价格: 1+: $0.2528 | 50+: $0.1952 | 150+: $0.1669 | 500+: $0.1392\n   数据手册: https://www.lcsc.com/datasheet/lcsc_datasheet_2410010400_Texas-Instruments-LM1117MPX-3-3-NOPB_C9662.pdf\n3. [C23984]  [Extended]\n   型号: LM1117IMPX-3.3/NOPB | 厂商: Texas Instruments | 分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n   库存: 62975 | 价格: 1+: $0.2479 | 50+: $0.1896 | 150+: $0.161 | 500+: $0.1357\n   数据手册: https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Texas-Instruments-LM1117IMPX-3-3-NOPB_C23984.pdf\n4. [C24253]  [Extended]\n   型号: CJA1117B-3.3 | 厂商: Jiangsu Changjing Electronics Technology Co., Ltd. | 分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n   库存: 115447 | 价格: 1+: $0.067 | 100+: $0.0538 | 300+: $0.0472 | 1000+: $0.0423\n   数据手册: https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Jiangsu-Changjing-Electronics-Technology-Co---Ltd--CJA1117B-3-3_C24253.pdf\n5. [C73181]  [Extended]\n   型号: LM1117DTX-3.3/NOPB | 厂商: Texas Instruments | 分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n   库存: 13817 | 价格: 1+: $1.1348 | 10+: $0.9536 | 30+: $0.8556 | 100+: $0.743\n   数据手册: https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Texas-Instruments-LM1117DTX-3-3-NOPB_C73181.pdf"
+          }
+        ]
+      },
+      "is_tool_error": false,
+      "elapsed_ms": 2749
+    },
+    {
+      "label": "live-detail",
+      "name": "lcsc_detail",
+      "arguments": {
+        "product_code": "C56232792"
+      },
+      "observed_at_utc": "2026-10-19T04:45:18.722Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "=== C56232792 ===\n名称: \n型号: YT1117-3.3\n厂商: YONGYUTAI\n分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n库存: 20000\n最小起订: 2500\n价格: 10+: $0.0538 | 100+: $0.0428 | 300+: $0.0373 | 2500+: $0.0331\n数据手册: https://datasheet.lcsc.com/datasheet/pdf/45c12aeb61622c778c756a9571bc2709.pdf?productCode=C56232792\n描述: SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators "
+          }
+        ]
+      },
+      "is_tool_error": false,
+      "elapsed_ms": 1108
+    },
+    {
+      "label": "live-datasheet",
+      "name": "lcsc_datasheet",
+      "arguments": {
+        "product_code": "C56232792"
+      },
+      "observed_at_utc": "2026-10-19T04:45:19.831Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "数据手册下载链接: https://datasheet.lcsc.com/datasheet/pdf/45c12aeb61622c778c756a9571bc2709.pdf?productCode=C56232792"
+          }
+        ]
+      },
+      "is_tool_error": false,
+      "elapsed_ms": 1
+    },
+    {
+      "label": "numeric-code-cache-repeat",
+      "name": "lcsc_detail",
+      "arguments": {
+        "product_code": "56232792"
+      },
+      "observed_at_utc": "2026-10-19T04:45:19.833Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "=== C56232792 ===\n名称: \n型号: YT1117-3.3\n厂商: YONGYUTAI\n分类: Voltage Regulators - Linear, Low Drop Out (LDO) Regulators\n库存: 20000\n最小起订: 2500\n价格: 10+: $0.0538 | 100+: $0.0428 | 300+: $0.0373 | 2500+: $0.0331\n数据手册: https://datasheet.lcsc.com/datasheet/pdf/45c12aeb61622c778c756a9571bc2709.pdf?productCode=C56232792\n描述: SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators "
+          }
+        ]
+      },
+      "is_tool_error": false,
+      "elapsed_ms": 0
+    }
+  ],
+  "initialize": {
+    "success": true,
+    "server": {
+      "name": "lcsc-component-library",
+      "version": "0.1.0"
+    },
+    "capabilities": {
+      "tools": {
+        "listChanged": true
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "lcsc_search",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "keyword": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100,
+            "description": "搜索关键词，如 \"STM32F103\"、\"100nF 0402\""
+          },
+          "page": {
+            "default": 1,
+            "description": "页码，从1开始",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9007199254740991
+          },
+          "page_size": {
+            "default": 10,
+            "description": "每页数量，1-50",
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50
+          }
+        },
+        "required": [
+          "keyword"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "name": "lcsc_detail",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "product_code": {
+            "type": "string",
+            "pattern": "^C?\\d+$",
+            "description": "LCSC C编号，如 \"C123456\""
+          }
+        },
+        "required": [
+          "product_code"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "name": "lcsc_datasheet",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "product_code": {
+            "type": "string",
+            "pattern": "^C?\\d+$",
+            "description": "LCSC C编号，如 \"C123456\""
+          }
+        },
+        "required": [
+          "product_code"
+        ],
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    }
+  ],
+  "completed_at_utc": "2026-10-19T04:45:19.847Z"
+}

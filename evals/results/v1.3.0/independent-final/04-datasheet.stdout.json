@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "action": "datasheet",
+  "started_at_utc": "2026-10-19T05:03:37.591Z",
+  "source": {
+    "server_root": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-mcp-server-node",
+    "package_version": "0.1.0",
+    "sdk_version": "1.29.0",
+    "node_version": "v24.22.0",
+    "entrypoint_sha256": "5000101622180ab2efe155b3f2a4fababf52c7692c6da0806d814e518eb7a49e",
+    "package_lock_sha256": "9280466713f7be8c219d602e2b8886b79c8dac2f73b6c392790b564c89c0c740"
+  },
+  "execution": {
+    "transport": "stdio",
+    "serialized": true,
+    "initial_query_delay_ms": 3000,
+    "upstream_headers_timeout_ms": 15000,
+    "max_retries": 1,
+    "min_interval_ms": 3000,
+    "tool_timeout_ms": 90000
+  },
+  "limits": {
+    "source_region": "overseas JLCPCB search / international LCSC detail; not domestic szlcsc procurement data",
+    "domestic_or_mainland_filter_applied": false,
+    "currency": "raw adapter display only; search hardcodes $ and detail may default to $; not verified CNY or ISO currency",
+    "stock": "reported only; upstream adapter can coerce missing stock to zero",
+    "minimum_order": "raw 最小起订 uses minPacketNumber; verify MOQ and order multiple separately on domestic storefront",
+    "freshness": "observation timestamp is not upstream fetched-at; adapter has an unlabelled one-hour in-process cache",
+    "manufacturer_gate": "not performed; retrieved links and marketplace parameters do not validate electrical fit or latest documents",
+    "upstream_contract": "community adapter uses undocumented endpoints and text output; format checks do not verify upstream business status or completeness"
+  },
+  "calls": [
+    {
+      "request": {
+        "name": "lcsc_datasheet",
+        "arguments": {
+          "product_code": "C5205141"
+        }
+      },
+      "requested_at_utc": "2026-10-19T05:03:40.835Z",
+      "raw_result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "数据手册下载链接: https://datasheet.lcsc.com/datasheet/pdf/21e3ebf42894b5305e13dbdd12a11507.pdf?productCode=C5205141"
+          }
+        ]
+      },
+      "observed_at_utc": "2026-10-19T05:03:41.499Z",
+      "assessment": {
+        "status": "link_only_unverified",
+        "url": "https://datasheet.lcsc.com/datasheet/pdf/21e3ebf42894b5305e13dbdd12a11507.pdf?productCode=C5205141"
+      },
+      "completed_at_utc": "2026-10-19T05:03:41.499Z"
+    }
+  ],
+  "server": {
+    "name": "lcsc-component-library",
+    "version": "0.1.0"
+  },
+  "tools": [
+    "lcsc_search",
+    "lcsc_detail",
+    "lcsc_datasheet"
+  ],
+  "completed_at_utc": "2026-10-19T05:03:41.524Z",
+  "ok": true,
+  "ok_meaning": "protocol/recognized response only; not a procurement or design approval"
+}

@@ -1,0 +1,91 @@
+{
+  "version": "1.3.0",
+  "upstream_revision": "8f654e50fa075def348af41603de584c6dfbaa5e",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256_raw": "cefac377d6aff48ddab9e5bf7ab497b328f5ffd0cf0d0a5f0b88fb6cf42cd1cd",
+      "sha256_lf": "cefac377d6aff48ddab9e5bf7ab497b328f5ffd0cf0d0a5f0b88fb6cf42cd1cd"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256_raw": "61995d7eddd1cb8f6a445a91accd215731570521b56848a7727a2db13f703182",
+      "sha256_lf": "d73dbadb4394bf5eaefa554c98704c2caf68f8a87c55e012c3e3416dc5384b80"
+    },
+    {
+      "path": "references/connectivity-lifecycle.md",
+      "sha256_raw": "e0d4153abbde537a8a2d362f18f76d72b278129bb3e409f00a5739fb2cae3d77",
+      "sha256_lf": "e0d4153abbde537a8a2d362f18f76d72b278129bb3e409f00a5739fb2cae3d77"
+    },
+    {
+      "path": "references/embedded-linux.md",
+      "sha256_raw": "979786f5f05aacd25c0d60e931c0e0c31d5c7ec564c56e55d5b607f4c11838ca",
+      "sha256_lf": "979786f5f05aacd25c0d60e931c0e0c31d5c7ec564c56e55d5b607f4c11838ca"
+    },
+    {
+      "path": "references/hardware.md",
+      "sha256_raw": "701ca81817f31456e754ecc3f1f659265125ab7d632cf6dc05a5a983d92b1322",
+      "sha256_lf": "701ca81817f31456e754ecc3f1f659265125ab7d632cf6dc05a5a983d92b1322"
+    },
+    {
+      "path": "references/lcsc-mcp.md",
+      "sha256_raw": "ac44dfd97655db6eff79bb06a02668a80dce2659bf126a341512ae2c57660896",
+      "sha256_lf": "ac44dfd97655db6eff79bb06a02668a80dce2659bf126a341512ae2c57660896"
+    },
+    {
+      "path": "references/mcu-memory.md",
+      "sha256_raw": "a86fa8512654c6758071211829b9a20998676e33dc325a41ba87e14891ab7467",
+      "sha256_lf": "a86fa8512654c6758071211829b9a20998676e33dc325a41ba87e14891ab7467"
+    },
+    {
+      "path": "references/peripherals.md",
+      "sha256_raw": "c0f9ffff7e60ca4b9c22b9569473169a4b4364ba69ff1d9018b91bff98bf762c",
+      "sha256_lf": "c0f9ffff7e60ca4b9c22b9569473169a4b4364ba69ff1d9018b91bff98bf762c"
+    },
+    {
+      "path": "references/platforms.md",
+      "sha256_raw": "36ccc648c744d701acf25c2d0337dda8797df6c78bae5d8474c67709f6a5027c",
+      "sha256_lf": "36ccc648c744d701acf25c2d0337dda8797df6c78bae5d8474c67709f6a5027c"
+    },
+    {
+      "path": "references/power.md",
+      "sha256_raw": "010d352bdfe639c389ce7f753bb7c571d6568972540653a521658c2bc8ebb6f2",
+      "sha256_lf": "010d352bdfe639c389ce7f753bb7c571d6568972540653a521658c2bc8ebb6f2"
+    },
+    {
+      "path": "references/realtime.md",
+      "sha256_raw": "e80a6700bbd6fc870727a86486d31b9e6b99c7bd2ade20ff16a427c6b194d531",
+      "sha256_lf": "e80a6700bbd6fc870727a86486d31b9e6b99c7bd2ade20ff16a427c6b194d531"
+    },
+    {
+      "path": "references/sensors-analog.md",
+      "sha256_raw": "4b296fafa70bcf8dfbfc44702dd1272648939f4d85bd90ce2b336f1a8d581c5f",
+      "sha256_lf": "4b296fafa70bcf8dfbfc44702dd1272648939f4d85bd90ce2b336f1a8d581c5f"
+    },
+    {
+      "path": "references/sources.md",
+      "sha256_raw": "719426836fcc1537e1420039b3891ffc94d286037855a1ca58c276cb200cf967",
+      "sha256_lf": "719426836fcc1537e1420039b3891ffc94d286037855a1ca58c276cb200cf967"
+    },
+    {
+      "path": "references/sourcing.md",
+      "sha256_raw": "95168333989d4ed6f900cacd1f87a5744d94293e73b90cfd3a56e9837672735b",
+      "sha256_lf": "95168333989d4ed6f900cacd1f87a5744d94293e73b90cfd3a56e9837672735b"
+    },
+    {
+      "path": "references/system-design.md",
+      "sha256_raw": "54e15a0ae2329bf674e41898525ffe4c3284b4267be6e5c557fe6f8809ad73b7",
+      "sha256_lf": "54e15a0ae2329bf674e41898525ffe4c3284b4267be6e5c557fe6f8809ad73b7"
+    },
+    {
+      "path": "references/validation.md",
+      "sha256_raw": "a8d81869e0fe228688c3766a84fd610c170b6ac5bddadaf7b912dcb8c4b902ae",
+      "sha256_lf": "a8d81869e0fe228688c3766a84fd610c170b6ac5bddadaf7b912dcb8c4b902ae"
+    },
+    {
+      "path": "scripts/lcsc.mjs",
+      "sha256_raw": "3e9440e4d22777432af25c937e480dc9f2a294bf57593fd1c52e8d506501e149",
+      "sha256_lf": "3e9440e4d22777432af25c937e480dc9f2a294bf57593fd1c52e8d506501e149"
+    }
+  ]
+}

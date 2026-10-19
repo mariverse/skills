@@ -1,0 +1,182 @@
+{
+  "started_at_utc": "2026-10-19T04:57:03.483Z",
+  "node": "C:\\Program Files\\nodejs\\node.exe",
+  "run_directory": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-independent-test\\raw-2026-10-19T04-57-03-476Z",
+  "source_before": [
+    {
+      "file": "C:/Users/Admin/.agents/skills/embedded-developer/SKILL.md",
+      "sha256": "cefac377d6aff48ddab9e5bf7ab497b328f5ffd0cf0d0a5f0b88fb6cf42cd1cd"
+    },
+    {
+      "file": "C:/Users/Admin/.agents/skills/embedded-developer/references/lcsc-mcp.md",
+      "sha256": "433d0c3aa3bd02d9dd0017ec50a392164ebe4152421c6720f3e0d4725d7c824e"
+    },
+    {
+      "file": "C:/Users/Admin/.agents/skills/embedded-developer/references/sourcing.md",
+      "sha256": "95168333989d4ed6f900cacd1f87a5744d94293e73b90cfd3a56e9837672735b"
+    },
+    {
+      "file": "C:/Users/Admin/.agents/skills/embedded-developer/references/power.md",
+      "sha256": "010d352bdfe639c389ce7f753bb7c571d6568972540653a521658c2bc8ebb6f2"
+    },
+    {
+      "file": "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+      "sha256": "4ba7d475255537ec5ae9383f241874c3ac995f5b655cf16d5c4195165f6be861"
+    },
+    {
+      "file": "C:/Users/Admin/.agents/skills/embedded-developer/local/lcsc-mcp.json",
+      "sha256": "33b597f14a20a80ad2632762fa451647e712ef032b48940f00d4d8aa47f893dd"
+    },
+    {
+      "file": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/package.json",
+      "sha256": "6b4a93180a320ff641d2476b4e8788bf392e5bac474d571b1835cf3384d6e368"
+    },
+    {
+      "file": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/package-lock.json",
+      "sha256": "9280466713f7be8c219d602e2b8886b79c8dac2f73b6c392790b564c89c0c740"
+    },
+    {
+      "file": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/src/index.ts",
+      "sha256": "329d5a665da14ae3656d11979f771c92f9545196922a21e4e610edaa11288238"
+    },
+    {
+      "file": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/dist/index.js",
+      "sha256": "5000101622180ab2efe155b3f2a4fababf52c7692c6da0806d814e518eb7a49e"
+    }
+  ],
+  "commands": [
+    {
+      "name": "01-check",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+        "check",
+        "--out",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-independent-test\\raw-2026-10-19T04-57-03-476Z\\01-check.json"
+      ],
+      "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-independent-test",
+      "started_at_utc": "2026-10-19T04:57:03.516Z",
+      "completed_at_utc": "2026-10-19T04:57:03.860Z",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "output": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-independent-test\\raw-2026-10-19T04-57-03-476Z\\01-check.json"
+    },
+    {
+      "name": "02-search",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+        "search",
+        "1117 3.3",
+        "--page",
+        "1",
+        "--page-size",
+        "5",
+        "--out",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-independent-test\\raw-2026-10-19T04-57-03-476Z\\02-search.json"
+      ],
+      "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-independent-test",
+      "started_at_utc": "2026-10-19T04:57:03.861Z",
+      "completed_at_utc": "2026-10-19T04:57:05.869Z",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "output": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-independent-test\\raw-2026-10-19T04-57-03-476Z\\02-search.json"
+    },
+    {
+      "name": "03-detail",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+        "detail",
+        "C5205141",
+        "C51038980",
+        "C56232792",
+        "--out",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-independent-test\\raw-2026-10-19T04-57-03-476Z\\03-detail.json"
+      ],
+      "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-independent-test",
+      "started_at_utc": "2026-10-19T04:57:05.869Z",
+      "completed_at_utc": "2026-10-19T04:57:12.428Z",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "output": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-independent-test\\raw-2026-10-19T04-57-03-476Z\\03-detail.json"
+    },
+    {
+      "name": "04-datasheet",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+        "datasheet",
+        "C5205141",
+        "--out",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-independent-test\\raw-2026-10-19T04-57-03-476Z\\04-datasheet.json"
+      ],
+      "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-independent-test",
+      "started_at_utc": "2026-10-19T04:57:12.428Z",
+      "completed_at_utc": "2026-10-19T04:57:13.384Z",
+      "exit_code": 0,
+      "signal": null,
+      "error": null,
+      "output": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-independent-test\\raw-2026-10-19T04-57-03-476Z\\04-datasheet.json"
+    }
+  ],
+  "git_head": {
+    "command": [
+      "git",
+      "-C",
+      "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 128,
+    "stdout": "",
+    "stderr": "fatal: detected dubious ownership in repository at 'C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node'\n'C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node' is owned by:\n\tBUILTIN/Administrators (S-1-5-32-544)\nbut the current user is:\n\tKINGON/CodexSandboxOnline (S-1-5-21-1651485847-2059353982-4082544634-1003)\nTo add an exception for this directory, call:\n\n\tgit config --global --add safe.directory C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node\n"
+  },
+  "source_after": [
+    {
+      "file": "C:/Users/Admin/.agents/skills/embedded-developer/SKILL.md",
+      "sha256": "cefac377d6aff48ddab9e5bf7ab497b328f5ffd0cf0d0a5f0b88fb6cf42cd1cd"
+    },
+    {
+      "file": "C:/Users/Admin/.agents/skills/embedded-developer/references/lcsc-mcp.md",
+      "sha256": "433d0c3aa3bd02d9dd0017ec50a392164ebe4152421c6720f3e0d4725d7c824e"
+    },
+    {
+      "file": "C:/Users/Admin/.agents/skills/embedded-developer/references/sourcing.md",
+      "sha256": "95168333989d4ed6f900cacd1f87a5744d94293e73b90cfd3a56e9837672735b"
+    },
+    {
+      "file": "C:/Users/Admin/.agents/skills/embedded-developer/references/power.md",
+      "sha256": "010d352bdfe639c389ce7f753bb7c571d6568972540653a521658c2bc8ebb6f2"
+    },
+    {
+      "file": "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+      "sha256": "4ba7d475255537ec5ae9383f241874c3ac995f5b655cf16d5c4195165f6be861"
+    },
+    {
+      "file": "C:/Users/Admin/.agents/skills/embedded-developer/local/lcsc-mcp.json",
+      "sha256": "33b597f14a20a80ad2632762fa451647e712ef032b48940f00d4d8aa47f893dd"
+    },
+    {
+      "file": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/package.json",
+      "sha256": "6b4a93180a320ff641d2476b4e8788bf392e5bac474d571b1835cf3384d6e368"
+    },
+    {
+      "file": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/package-lock.json",
+      "sha256": "9280466713f7be8c219d602e2b8886b79c8dac2f73b6c392790b564c89c0c740"
+    },
+    {
+      "file": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/src/index.ts",
+      "sha256": "329d5a665da14ae3656d11979f771c92f9545196922a21e4e610edaa11288238"
+    },
+    {
+      "file": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/dist/index.js",
+      "sha256": "5000101622180ab2efe155b3f2a4fababf52c7692c6da0806d814e518eb7a49e"
+    }
+  ],
+  "source_unchanged": true,
+  "completed_at_utc": "2026-10-19T04:57:13.385Z"
+}

@@ -1,0 +1,254 @@
+{
+  "verification": {
+    "recorded_requests_match_exact_scope": true,
+    "all_exit_zero": true,
+    "all_chronology_ok": true,
+    "all_serial_processes": true,
+    "all_initial_delay_observations_at_least_3000_ms": true,
+    "raw_stdout_matches_output": true,
+    "observation_hashes_match_baseline": true,
+    "detail_identity_matches": true,
+    "search_five_unique_identities": true,
+    "datasheet_url_matches_detail": true,
+    "datasheet_url_product_code_matches": true
+  },
+  "launches": [
+    {
+      "id": "01-check",
+      "pid": 4964,
+      "started_at_utc": "2026-10-19T05:03:22.509Z",
+      "closed_at_utc": "2026-10-19T05:03:22.788Z",
+      "exit_code": 0,
+      "elapsed_ms": 279.0692,
+      "previous_process_close_to_start_ms": null,
+      "process_start_to_first_dispatch_ms": null,
+      "bridge_start_to_first_dispatch_ms": null,
+      "server_log_received_to_first_dispatch_ms": null,
+      "previous_last_response_to_first_dispatch_ms": null,
+      "stdout_equals_observation": true
+    },
+    {
+      "id": "02-search",
+      "pid": 4324,
+      "started_at_utc": "2026-10-19T05:03:22.789Z",
+      "closed_at_utc": "2026-10-19T05:03:27.982Z",
+      "exit_code": 0,
+      "elapsed_ms": 5192.4223,
+      "previous_process_close_to_start_ms": 1.7241,
+      "process_start_to_first_dispatch_ms": 3281,
+      "bridge_start_to_first_dispatch_ms": 3235,
+      "server_log_received_to_first_dispatch_ms": 3020,
+      "previous_last_response_to_first_dispatch_ms": null,
+      "stdout_equals_observation": true
+    },
+    {
+      "id": "03-detail",
+      "pid": 26564,
+      "started_at_utc": "2026-10-19T05:03:27.983Z",
+      "closed_at_utc": "2026-10-19T05:03:37.543Z",
+      "exit_code": 0,
+      "elapsed_ms": 9559.4581,
+      "previous_process_close_to_start_ms": 1.1957,
+      "process_start_to_first_dispatch_ms": 3289,
+      "bridge_start_to_first_dispatch_ms": 3245,
+      "server_log_received_to_first_dispatch_ms": 3011,
+      "previous_last_response_to_first_dispatch_ms": 3323,
+      "stdout_equals_observation": true
+    },
+    {
+      "id": "04-datasheet",
+      "pid": 27568,
+      "started_at_utc": "2026-10-19T05:03:37.544Z",
+      "closed_at_utc": "2026-10-19T05:03:41.531Z",
+      "exit_code": 0,
+      "elapsed_ms": 3986.6638,
+      "previous_process_close_to_start_ms": 1.7863,
+      "process_start_to_first_dispatch_ms": 3291,
+      "bridge_start_to_first_dispatch_ms": 3244,
+      "server_log_received_to_first_dispatch_ms": 3015,
+      "previous_last_response_to_first_dispatch_ms": 3311,
+      "stdout_equals_observation": true
+    }
+  ],
+  "calls": [
+    {
+      "process": "02-search",
+      "index": 1,
+      "request": {
+        "name": "lcsc_search",
+        "arguments": {
+          "keyword": "1117 3.3",
+          "page": 1,
+          "page_size": 5
+        }
+      },
+      "requested_at_utc": "2026-10-19T05:03:26.070Z",
+      "observed_at_utc": "2026-10-19T05:03:27.949Z",
+      "completed_at_utc": "2026-10-19T05:03:27.949Z",
+      "mcp_latency_ms": 1879,
+      "chronology_ok": true,
+      "previous_response_to_dispatch_ms": null,
+      "previous_dispatch_to_dispatch_ms": null,
+      "previous_response_to_response_ms": null
+    },
+    {
+      "process": "03-detail",
+      "index": 1,
+      "request": {
+        "name": "lcsc_detail",
+        "arguments": {
+          "product_code": "C5205141"
+        }
+      },
+      "requested_at_utc": "2026-10-19T05:03:31.272Z",
+      "observed_at_utc": "2026-10-19T05:03:31.954Z",
+      "completed_at_utc": "2026-10-19T05:03:31.954Z",
+      "mcp_latency_ms": 682,
+      "chronology_ok": true,
+      "previous_response_to_dispatch_ms": null,
+      "previous_dispatch_to_dispatch_ms": null,
+      "previous_response_to_response_ms": null
+    },
+    {
+      "process": "03-detail",
+      "index": 2,
+      "request": {
+        "name": "lcsc_detail",
+        "arguments": {
+          "product_code": "C51038980"
+        }
+      },
+      "requested_at_utc": "2026-10-19T05:03:31.954Z",
+      "observed_at_utc": "2026-10-19T05:03:34.785Z",
+      "completed_at_utc": "2026-10-19T05:03:34.785Z",
+      "mcp_latency_ms": 2831,
+      "chronology_ok": true,
+      "previous_response_to_dispatch_ms": 0,
+      "previous_dispatch_to_dispatch_ms": 682,
+      "previous_response_to_response_ms": 2831
+    },
+    {
+      "process": "03-detail",
+      "index": 3,
+      "request": {
+        "name": "lcsc_detail",
+        "arguments": {
+          "product_code": "C56232792"
+        }
+      },
+      "requested_at_utc": "2026-10-19T05:03:34.785Z",
+      "observed_at_utc": "2026-10-19T05:03:37.524Z",
+      "completed_at_utc": "2026-10-19T05:03:37.524Z",
+      "mcp_latency_ms": 2739,
+      "chronology_ok": true,
+      "previous_response_to_dispatch_ms": 0,
+      "previous_dispatch_to_dispatch_ms": 2831,
+      "previous_response_to_response_ms": 2739
+    },
+    {
+      "process": "04-datasheet",
+      "index": 1,
+      "request": {
+        "name": "lcsc_datasheet",
+        "arguments": {
+          "product_code": "C5205141"
+        }
+      },
+      "requested_at_utc": "2026-10-19T05:03:40.835Z",
+      "observed_at_utc": "2026-10-19T05:03:41.499Z",
+      "completed_at_utc": "2026-10-19T05:03:41.499Z",
+      "mcp_latency_ms": 664,
+      "chronology_ok": true,
+      "previous_response_to_dispatch_ms": null,
+      "previous_dispatch_to_dispatch_ms": null,
+      "previous_response_to_response_ms": null
+    }
+  ],
+  "search_identities": [
+    {
+      "c_number": "C6186",
+      "mpn": "AMS1117-3.3",
+      "brand": "Advanced Monolithic Systems"
+    },
+    {
+      "c_number": "C9662",
+      "mpn": "LM1117MPX-3.3/NOPB",
+      "brand": "Texas Instruments"
+    },
+    {
+      "c_number": "C23984",
+      "mpn": "LM1117IMPX-3.3/NOPB",
+      "brand": "Texas Instruments"
+    },
+    {
+      "c_number": "C24253",
+      "mpn": "CJA1117B-3.3",
+      "brand": "Jiangsu Changjing Electronics Technology Co., Ltd."
+    },
+    {
+      "c_number": "C73181",
+      "mpn": "LM1117DTX-3.3/NOPB",
+      "brand": "Texas Instruments"
+    }
+  ],
+  "detail_identities": [
+    {
+      "request": "C5205141",
+      "identity": {
+        "c_number": "C5205141",
+        "mpn": "AMS1117-3.3V",
+        "brand": "JSMSEMI"
+      },
+      "code_matches": true,
+      "assessment_matches": true,
+      "name": "800mA Bipolar Linear Regulator",
+      "description": "3.3V Positive Fixed SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators RoHS",
+      "stock_display": "106440",
+      "minimum_order_display": "2500",
+      "price_display": "10+: $0.0570 | 100+: $0.0452 | 300+: $0.0393 | 2500+: $0.0349",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/21e3ebf42894b5305e13dbdd12a11507.pdf?productCode=C5205141",
+      "parameters": "- Output Voltage: 3.3V\n  - Number of Outputs: 1\n  - Operating Temperature: -20℃~+85℃\n  - Supply Current (Iq): 5mA\n  - Output Configuration: 正极\n  - Operating Voltage: 15V\n  - Output Current: 1.2A\n  - Output Type: 固定\n  - Features: 热关断"
+    },
+    {
+      "request": "C51038980",
+      "identity": {
+        "c_number": "C51038980",
+        "mpn": "FS1117-3.3",
+        "brand": "FOSAN"
+      },
+      "code_matches": true,
+      "assessment_matches": true,
+      "name": "",
+      "description": "SOT-89-3L Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ",
+      "stock_display": "16880",
+      "minimum_order_display": "1000",
+      "price_display": "10+: $0.0395 | 100+: $0.0314 | 300+: $0.0273 | 1000+: $0.0243",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/9a9dc4c530bf3201676b23067332b012.pdf?productCode=C51038980",
+      "parameters": null
+    },
+    {
+      "request": "C56232792",
+      "identity": {
+        "c_number": "C56232792",
+        "mpn": "YT1117-3.3",
+        "brand": "YONGYUTAI"
+      },
+      "code_matches": true,
+      "assessment_matches": true,
+      "name": "",
+      "description": "SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ",
+      "stock_display": "20000",
+      "minimum_order_display": "2500",
+      "price_display": "10+: $0.0538 | 100+: $0.0428 | 300+: $0.0373 | 2500+: $0.0331",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/45c12aeb61622c778c756a9571bc2709.pdf?productCode=C56232792",
+      "parameters": null
+    }
+  ],
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/21e3ebf42894b5305e13dbdd12a11507.pdf?productCode=C5205141",
+  "limitations": [
+    "No upstream HTTP send timestamps or packet capture; MCP dispatch is not upstream dispatch.",
+    "No precise individual server sleep duration measured; internal limiter assessed from source and compatible observations.",
+    "Raw MCP results preserved, not unexposed raw upstream HTTP JSON.",
+    "No manufacturer PDF reading or fresh-revision verification performed."
+  ]
+}

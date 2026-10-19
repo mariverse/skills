@@ -1,0 +1,36 @@
+{
+  "identity_comparison_only": true,
+  "procurement_region_values_compared": false,
+  "records": [
+    {
+      "c_number": "C5205141",
+      "mpn": "AMS1117-3.3V",
+      "brand_as_reported": "JSMSEMI",
+      "previous_domestic_mpn": "AMS1117-3.3V",
+      "same_mpn": true,
+      "previous_domestic_source": "https://item.szlcsc.com/5896504.html",
+      "previous_document_gate_status": "rejected_by_manufacturer_gate",
+      "gate_revalidated_by_this_adapter_test": false
+    },
+    {
+      "c_number": "C51038980",
+      "mpn": "FS1117-3.3",
+      "brand_as_reported": "FOSAN",
+      "previous_domestic_mpn": "FS1117-3.3",
+      "same_mpn": true,
+      "previous_domestic_source": "https://item.szlcsc.com/53687136.html",
+      "previous_document_gate_status": "pending_verification",
+      "gate_revalidated_by_this_adapter_test": false
+    },
+    {
+      "c_number": "C56232792",
+      "mpn": "YT1117-3.3",
+      "brand_as_reported": "YONGYUTAI",
+      "previous_domestic_mpn": "YT1117-3.3",
+      "same_mpn": true,
+      "previous_domestic_source": "https://item.szlcsc.com/60500195.html",
+      "previous_document_gate_status": "pending_verification",
+      "gate_revalidated_by_this_adapter_test": false
+    }
+  ]
+}

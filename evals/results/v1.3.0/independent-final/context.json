@@ -1,0 +1,26 @@
+{
+  "started_at_utc": "2026-10-19T05:03:22.508Z",
+  "run_directory": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z",
+  "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z",
+  "skill_root": "C:/Users/Admin/.agents/skills/embedded-developer",
+  "server_root": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node",
+  "node_executable": "C:\\Program Files\\nodejs\\node.exe",
+  "node_version": "v24.22.0",
+  "prior_capture": "Before the user stabilization notice, only source/guidance reads occurred; no acceptance calls or test artifacts existed. Earlier reads are superseded and not used as test evidence.",
+  "permitted_read_scope": "Named skill entry/references/config; installed server src/dist/package/lock and relevant SDK implementation; this isolated evidence directory. No other test directories or evals/results.",
+  "source_git": {
+    "command": [
+      "git",
+      "-C",
+      "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 128,
+    "stdout": "",
+    "stderr": "fatal: detected dubious ownership in repository at 'C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node'\n'C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node' is owned by:\n\tBUILTIN/Administrators (S-1-5-32-544)\nbut the current user is:\n\tKINGON/CodexSandboxOnline (S-1-5-21-1651485847-2059353982-4082544634-1003)\nTo add an exception for this directory, call:\n\n\tgit config --global --add safe.directory C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node\n"
+  },
+  "tls_disabled_in_parent": false,
+  "external_sleep_ms": 0,
+  "retry_loop": false
+}

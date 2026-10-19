@@ -8,6 +8,20 @@ from run_sessions import inspect_trace, runtime_sha, sha
 
 
 class RunnerEvidenceTests(unittest.TestCase):
+    def test_script_change_invalidates_runtime_fingerprint(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root/'agents').mkdir()
+            (root/'references').mkdir()
+            (root/'scripts').mkdir()
+            (root/'SKILL.md').write_text('# Embedded Developer\n', encoding='utf-8')
+            (root/'agents/openai.yaml').write_text('interface: {}\n', encoding='utf-8')
+            script = root/'scripts/lcsc.mjs'
+            script.write_text('before\n', encoding='utf-8')
+            snapshot = runtime_sha(root)
+            script.write_text('after\n', encoding='utf-8')
+            self.assertNotEqual(runtime_sha(root), snapshot)
+
     def test_reference_change_is_drift_even_with_unchanged_entrypoint(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

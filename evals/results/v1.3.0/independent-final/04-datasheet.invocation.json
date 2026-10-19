@@ -1,0 +1,16 @@
+{
+  "id": "04-datasheet",
+  "executable": "C:\\Program Files\\nodejs\\node.exe",
+  "argv": [
+    "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+    "datasheet",
+    "C5205141",
+    "--out",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\04-datasheet.observation.json"
+  ],
+  "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z",
+  "command_powershell": "& 'C:\\Program Files\\nodejs\\node.exe' 'C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs' 'datasheet' 'C5205141' '--out' 'C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\04-datasheet.observation.json'",
+  "started_at_utc": "2026-10-19T05:03:37.544Z",
+  "start_monotonic_ns": "15142257230200",
+  "events": []
+}

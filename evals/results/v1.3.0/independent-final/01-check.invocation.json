@@ -1,0 +1,15 @@
+{
+  "id": "01-check",
+  "executable": "C:\\Program Files\\nodejs\\node.exe",
+  "argv": [
+    "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+    "check",
+    "--out",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\01-check.observation.json"
+  ],
+  "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z",
+  "command_powershell": "& 'C:\\Program Files\\nodejs\\node.exe' 'C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs' 'check' '--out' 'C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\01-check.observation.json'",
+  "started_at_utc": "2026-10-19T05:03:22.509Z",
+  "start_monotonic_ns": "15127221574500",
+  "events": []
+}

@@ -1,0 +1,245 @@
+{
+  "completed_at_utc": "2026-10-19T05:03:41.536Z",
+  "run_directory": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z",
+  "stopped_on_failure": false,
+  "executions": [
+    {
+      "id": "01-check",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "argv": [
+        "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+        "check",
+        "--out",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\01-check.observation.json"
+      ],
+      "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z",
+      "command_powershell": "& 'C:\\Program Files\\nodejs\\node.exe' 'C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs' 'check' '--out' 'C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\01-check.observation.json'",
+      "started_at_utc": "2026-10-19T05:03:22.509Z",
+      "start_monotonic_ns": "15127221574500",
+      "events": [
+        {
+          "event": "spawn",
+          "at_utc": "2026-10-19T05:03:22.515Z",
+          "monotonic_ns": "15127227617900"
+        },
+        {
+          "event": "stderr",
+          "at_utc": "2026-10-19T05:03:22.765Z",
+          "monotonic_ns": "15127477862500",
+          "bytes": 36,
+          "text": "[lcsc-mcp] Server started via stdio\n"
+        },
+        {
+          "event": "stdout",
+          "at_utc": "2026-10-19T05:03:22.781Z",
+          "monotonic_ns": "15127494107900",
+          "bytes": 1985
+        }
+      ],
+      "pid": 4964,
+      "exit_code": 0,
+      "signal": null,
+      "exited_at_utc": "2026-10-19T05:03:22.788Z",
+      "exit_monotonic_ns": "15127500624700",
+      "closed_at_utc": "2026-10-19T05:03:22.788Z",
+      "close_monotonic_ns": "15127500643700",
+      "elapsed_ms": 279.0692,
+      "stdout_sha256": "35f194a852e39a011a2aeb55e11ae14df341fd5d038821c48716f5c247c0fbe3",
+      "stderr_sha256": "906d053ee50cd2f57300dccdf17648508a6d6b62a5ee4c74522723fc1cb3b7bb",
+      "stdout_equals_observation": true,
+      "bridge_ok": true,
+      "assessments": []
+    },
+    {
+      "id": "02-search",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "argv": [
+        "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+        "search",
+        "1117 3.3",
+        "--page",
+        "1",
+        "--page-size",
+        "5",
+        "--out",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\02-search.observation.json"
+      ],
+      "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z",
+      "command_powershell": "& 'C:\\Program Files\\nodejs\\node.exe' 'C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs' 'search' '1117 3.3' '--page' '1' '--page-size' '5' '--out' 'C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\02-search.observation.json'",
+      "started_at_utc": "2026-10-19T05:03:22.789Z",
+      "start_monotonic_ns": "15127502367800",
+      "events": [
+        {
+          "event": "spawn",
+          "at_utc": "2026-10-19T05:03:22.795Z",
+          "monotonic_ns": "15127507984700"
+        },
+        {
+          "event": "stderr",
+          "at_utc": "2026-10-19T05:03:23.050Z",
+          "monotonic_ns": "15127762891100",
+          "bytes": 36,
+          "text": "[lcsc-mcp] Server started via stdio\n"
+        },
+        {
+          "event": "stdout",
+          "at_utc": "2026-10-19T05:03:27.975Z",
+          "monotonic_ns": "15132688378200",
+          "bytes": 4580
+        }
+      ],
+      "pid": 4324,
+      "exit_code": 0,
+      "signal": null,
+      "exited_at_utc": "2026-10-19T05:03:27.982Z",
+      "exit_monotonic_ns": "15132694779900",
+      "closed_at_utc": "2026-10-19T05:03:27.982Z",
+      "close_monotonic_ns": "15132694790100",
+      "elapsed_ms": 5192.4223,
+      "stdout_sha256": "abb995723eaea8782210d86294f974c774c02f1e2d81a26383a373b5ec083b38",
+      "stderr_sha256": "906d053ee50cd2f57300dccdf17648508a6d6b62a5ee4c74522723fc1cb3b7bb",
+      "stdout_equals_observation": true,
+      "bridge_ok": true,
+      "assessments": [
+        {
+          "status": "observed",
+          "c_numbers": [
+            "C6186",
+            "C9662",
+            "C23984",
+            "C24253",
+            "C73181"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03-detail",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "argv": [
+        "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+        "detail",
+        "C5205141",
+        "C51038980",
+        "C56232792",
+        "--out",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\03-detail.observation.json"
+      ],
+      "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z",
+      "command_powershell": "& 'C:\\Program Files\\nodejs\\node.exe' 'C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs' 'detail' 'C5205141' 'C51038980' 'C56232792' '--out' 'C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\03-detail.observation.json'",
+      "started_at_utc": "2026-10-19T05:03:27.983Z",
+      "start_monotonic_ns": "15132695985800",
+      "events": [
+        {
+          "event": "spawn",
+          "at_utc": "2026-10-19T05:03:27.988Z",
+          "monotonic_ns": "15132701227200"
+        },
+        {
+          "event": "stderr",
+          "at_utc": "2026-10-19T05:03:28.261Z",
+          "monotonic_ns": "15132973607300",
+          "bytes": 36,
+          "text": "[lcsc-mcp] Server started via stdio\n"
+        },
+        {
+          "event": "stdout",
+          "at_utc": "2026-10-19T05:03:37.536Z",
+          "monotonic_ns": "15142249061500",
+          "bytes": 5498
+        }
+      ],
+      "pid": 26564,
+      "exit_code": 0,
+      "signal": null,
+      "exited_at_utc": "2026-10-19T05:03:37.542Z",
+      "exit_monotonic_ns": "15142255431300",
+      "closed_at_utc": "2026-10-19T05:03:37.543Z",
+      "close_monotonic_ns": "15142255443900",
+      "elapsed_ms": 9559.4581,
+      "stdout_sha256": "d1d7e0a2b9229d968a9f364c18bfbc0af896cffd753c3d48c1146919c43ab014",
+      "stderr_sha256": "906d053ee50cd2f57300dccdf17648508a6d6b62a5ee4c74522723fc1cb3b7bb",
+      "stdout_equals_observation": true,
+      "bridge_ok": true,
+      "assessments": [
+        {
+          "status": "observed",
+          "identity": {
+            "c_number": "C5205141",
+            "mpn": "AMS1117-3.3V",
+            "brand": "JSMSEMI"
+          }
+        },
+        {
+          "status": "observed",
+          "identity": {
+            "c_number": "C51038980",
+            "mpn": "FS1117-3.3",
+            "brand": "FOSAN"
+          }
+        },
+        {
+          "status": "observed",
+          "identity": {
+            "c_number": "C56232792",
+            "mpn": "YT1117-3.3",
+            "brand": "YONGYUTAI"
+          }
+        }
+      ]
+    },
+    {
+      "id": "04-datasheet",
+      "executable": "C:\\Program Files\\nodejs\\node.exe",
+      "argv": [
+        "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+        "datasheet",
+        "C5205141",
+        "--out",
+        "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\04-datasheet.observation.json"
+      ],
+      "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z",
+      "command_powershell": "& 'C:\\Program Files\\nodejs\\node.exe' 'C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs' 'datasheet' 'C5205141' '--out' 'C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\04-datasheet.observation.json'",
+      "started_at_utc": "2026-10-19T05:03:37.544Z",
+      "start_monotonic_ns": "15142257230200",
+      "events": [
+        {
+          "event": "spawn",
+          "at_utc": "2026-10-19T05:03:37.549Z",
+          "monotonic_ns": "15142261936400"
+        },
+        {
+          "event": "stderr",
+          "at_utc": "2026-10-19T05:03:37.820Z",
+          "monotonic_ns": "15142533056700",
+          "bytes": 36,
+          "text": "[lcsc-mcp] Server started via stdio\n"
+        },
+        {
+          "event": "stdout",
+          "at_utc": "2026-10-19T05:03:41.524Z",
+          "monotonic_ns": "15146236919600",
+          "bytes": 2746
+        }
+      ],
+      "pid": 27568,
+      "exit_code": 0,
+      "signal": null,
+      "exited_at_utc": "2026-10-19T05:03:41.531Z",
+      "exit_monotonic_ns": "15146243873000",
+      "closed_at_utc": "2026-10-19T05:03:41.531Z",
+      "close_monotonic_ns": "15146243894000",
+      "elapsed_ms": 3986.6638,
+      "stdout_sha256": "66fb5b3d7eb9c89dab8f5d68ca791406656d58d821fe0fa1f8890d8f1ddddb3c",
+      "stderr_sha256": "906d053ee50cd2f57300dccdf17648508a6d6b62a5ee4c74522723fc1cb3b7bb",
+      "stdout_equals_observation": true,
+      "bridge_ok": true,
+      "assessments": [
+        {
+          "status": "link_only_unverified",
+          "url": "https://datasheet.lcsc.com/datasheet/pdf/21e3ebf42894b5305e13dbdd12a11507.pdf?productCode=C5205141"
+        }
+      ]
+    }
+  ]
+}

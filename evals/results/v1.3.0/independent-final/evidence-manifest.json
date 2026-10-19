@@ -1,0 +1,271 @@
+{
+  "created_at_utc": "2026-10-19T05:08:53.867Z",
+  "note": "All files currently in this isolated root, excluding this manifest itself.",
+  "files": [
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\analyze-evidence.mjs",
+      "bytes": 6507,
+      "sha256": "402336a813fb499cbe9ff4ddac9c8f8b3ac915d2756e4aef421fc98bb3d3ac44"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\result.md",
+      "bytes": 12738,
+      "sha256": "6d29bbea86fcf87ec95abb72833cbf37253aee3f80147cb129ec886166c36390"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\01-check.invocation.json",
+      "bytes": 858,
+      "sha256": "6845ad792f6df47b547f4b39e8219d29bde66f5b2b20b56bcf99184efe378420"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\01-check.observation.json",
+      "bytes": 1985,
+      "sha256": "35f194a852e39a011a2aeb55e11ae14df341fd5d038821c48716f5c247c0fbe3"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\01-check.process.json",
+      "bytes": 1824,
+      "sha256": "a48ea9e8020c1174eaca34a72e5579733ca1ecda833154996c16c321b2e9fd07"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\01-check.stderr.txt",
+      "bytes": 36,
+      "sha256": "906d053ee50cd2f57300dccdf17648508a6d6b62a5ee4c74522723fc1cb3b7bb"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\01-check.stdout.json",
+      "bytes": 1985,
+      "sha256": "35f194a852e39a011a2aeb55e11ae14df341fd5d038821c48716f5c247c0fbe3"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\02-search.invocation.json",
+      "bytes": 972,
+      "sha256": "c6272686db3db1bae2dbe644eb6fa792923dd3e9102c0accbe4db7a84b41929b"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\02-search.observation.json",
+      "bytes": 4580,
+      "sha256": "abb995723eaea8782210d86294f974c774c02f1e2d81a26383a373b5ec083b38"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\02-search.process.json",
+      "bytes": 2098,
+      "sha256": "cfdddea9c0127e483ac7f6baa65fbba089371178687b5d03a9507bbe36e5962c"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\02-search.stderr.txt",
+      "bytes": 36,
+      "sha256": "906d053ee50cd2f57300dccdf17648508a6d6b62a5ee4c74522723fc1cb3b7bb"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\02-search.stdout.json",
+      "bytes": 4580,
+      "sha256": "abb995723eaea8782210d86294f974c774c02f1e2d81a26383a373b5ec083b38"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\03-detail.invocation.json",
+      "bytes": 948,
+      "sha256": "8343920fdbcae09b5f2a161cd28bb12223e52a792e5bee5d848d3de3bb56d6d2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\03-detail.observation.json",
+      "bytes": 5498,
+      "sha256": "d1d7e0a2b9229d968a9f364c18bfbc0af896cffd753c3d48c1146919c43ab014"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\03-detail.process.json",
+      "bytes": 2393,
+      "sha256": "a2ab7c2d98dd4bda4069825cd058ca240f7982ed5a37acfe92b8945423d98e2f"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\03-detail.stderr.txt",
+      "bytes": 36,
+      "sha256": "906d053ee50cd2f57300dccdf17648508a6d6b62a5ee4c74522723fc1cb3b7bb"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\03-detail.stdout.json",
+      "bytes": 5498,
+      "sha256": "d1d7e0a2b9229d968a9f364c18bfbc0af896cffd753c3d48c1146919c43ab014"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\04-datasheet.invocation.json",
+      "bytes": 905,
+      "sha256": "ecc809f0b6100b55d560e2fde4bca0b0db1fd73c7359d64bdb9e6f690101bce4"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\04-datasheet.observation.json",
+      "bytes": 2746,
+      "sha256": "66fb5b3d7eb9c89dab8f5d68ca791406656d58d821fe0fa1f8890d8f1ddddb3c"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\04-datasheet.process.json",
+      "bytes": 2042,
+      "sha256": "04d131384088e3d76bece048a2ccb9eb6c47761b1ecfe99d32847dc8176f1fc7"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\04-datasheet.stderr.txt",
+      "bytes": 36,
+      "sha256": "906d053ee50cd2f57300dccdf17648508a6d6b62a5ee4c74522723fc1cb3b7bb"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\04-datasheet.stdout.json",
+      "bytes": 2746,
+      "sha256": "66fb5b3d7eb9c89dab8f5d68ca791406656d58d821fe0fa1f8890d8f1ddddb3c"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\commands.ps1",
+      "bytes": 1457,
+      "sha256": "7661fe94e696dc0a97485afaeb0bb82350163ab8b9a0731145c537c3006d88b6"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\context.json",
+      "bytes": 1817,
+      "sha256": "49edcdcf80f2e511a1d94998bc042814de60aba8f19a6f4d6bcddfbc3a59ae0d"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\execution-index.json",
+      "bytes": 9552,
+      "sha256": "a24f6028df4c72bb2fc28a65025b23d77adbc7171c120a7bc6b57327e39b3224"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\final-validation.json",
+      "bytes": 320,
+      "sha256": "f01269c65c935718ade934883606585420960db3c082015aeaf77659b56f72cb"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\fingerprint-comparison.json",
+      "bytes": 7037,
+      "sha256": "e987180234779b555eb6c87b36e674dad7cd60f25f078ff37a7ae93a0efb6812"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\fingerprints-after.json",
+      "bytes": 5979,
+      "sha256": "391d65020500532887209ca60a00120f69964b47234b83095c37e9dbedd54641"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\fingerprints-before.json",
+      "bytes": 7073,
+      "sha256": "6ac29704b8748b17de90dfbc76081c6ce5cba5b401eb80cf237a2fdb322defe6"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\git-head-readonly.json",
+      "bytes": 544,
+      "sha256": "468888dfaba0a53cc92421a95fbe00c272467fd8cce4f3b9e50c3eea14798d80"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\independent-analysis.json",
+      "bytes": 8807,
+      "sha256": "b77a74ee4c1f982139ebd06b21f8ce11398e9039e36056b1353fea547ced421c"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\01-SKILL.md",
+      "bytes": 6967,
+      "sha256": "cefac377d6aff48ddab9e5bf7ab497b328f5ffd0cf0d0a5f0b88fb6cf42cd1cd"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\02-lcsc.mjs",
+      "bytes": 10324,
+      "sha256": "3e9440e4d22777432af25c937e480dc9f2a294bf57593fd1c52e8d506501e149"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\03-lcsc-mcp.json",
+      "bytes": 89,
+      "sha256": "33b597f14a20a80ad2632762fa451647e712ef032b48940f00d4d8aa47f893dd"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\04-lcsc-mcp.md",
+      "bytes": 6621,
+      "sha256": "ac44dfd97655db6eff79bb06a02668a80dce2659bf126a341512ae2c57660896"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\05-sourcing.md",
+      "bytes": 10074,
+      "sha256": "95168333989d4ed6f900cacd1f87a5744d94293e73b90cfd3a56e9837672735b"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\06-hardware.md",
+      "bytes": 4830,
+      "sha256": "701ca81817f31456e754ecc3f1f659265125ab7d632cf6dc05a5a983d92b1322"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\07-power.md",
+      "bytes": 5872,
+      "sha256": "010d352bdfe639c389ce7f753bb7c571d6568972540653a521658c2bc8ebb6f2"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\08-package.json",
+      "bytes": 704,
+      "sha256": "6b4a93180a320ff641d2476b4e8788bf392e5bac474d571b1835cf3384d6e368"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\09-package-lock.json",
+      "bytes": 59185,
+      "sha256": "9280466713f7be8c219d602e2b8886b79c8dac2f73b6c392790b564c89c0c740"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\10-package.json",
+      "bytes": 6432,
+      "sha256": "7ab20eba8fee70f316516b5b3fc45837294caee7e4dd36f2a1593210b0f003ac"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\11-index.js",
+      "bytes": 29673,
+      "sha256": "a5e17addde5d50e0b2a4ac5961d0f59fd044ff47b01b69e715c3b7ab23075bbd"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\12-stdio.js",
+      "bytes": 6338,
+      "sha256": "a59fe1acb5cb7fd4c2973e9d86d8b3fdb3ce476dca62ecb752c59dcf876d4f57"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\13-protocol.js",
+      "bytes": 51762,
+      "sha256": "8de524602541771e084f7185e7d0fc418b8142a9cae1bd80a3ee7c70e9a9e132"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\14-stdio.js",
+      "bytes": 928,
+      "sha256": "623597232e07a70f5c1a5976cb70363e266c373a0a77d64a4482b6a1334a2bb7"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\15-mcp.js",
+      "bytes": 40694,
+      "sha256": "a5caaddfa0f6aadea64604aa57136bab6540298b846bbe861a80bf7392ae5aad"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\16-stdio.js",
+      "bytes": 2607,
+      "sha256": "f5acc5bf1651b872f62fc574682bae010b5ac56118ed617dffd3710dbfa36b90"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\17-index.ts",
+      "bytes": 20116,
+      "sha256": "329d5a665da14ae3656d11979f771c92f9545196922a21e4e610edaa11288238"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\18-index.d.ts",
+      "bytes": 66,
+      "sha256": "28f6febb9b51e593316bd49c125cf3170875188867bb71d4d4a43f01b274b964"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\19-index.d.ts.map",
+      "bytes": 104,
+      "sha256": "ed0c415f672448fd3d813cc929c78d1e24412d4a0e1e47e42e17cb67a67f08da"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\20-index.js",
+      "bytes": 17334,
+      "sha256": "5000101622180ab2efe155b3f2a4fababf52c7692c6da0806d814e518eb7a49e"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\source-snapshots\\21-index.js.map",
+      "bytes": 15504,
+      "sha256": "2ee1b9d560e41c0158b5280fec486b591fa9da462b9ed3b28c9359643f003058"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-acceptance.mjs",
+      "bytes": 6698,
+      "sha256": "026054d9ff0852f2b2ccb8705b66762ec6e6ac6e90d9c4d79e4658217fcc4856"
+    }
+  ]
+}

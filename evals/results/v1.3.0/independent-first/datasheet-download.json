@@ -1,0 +1,30 @@
+{
+  "operation": "GET returned datasheet URL (Node fetch; default TLS validation; no external retry)",
+  "url": "https://datasheet.lcsc.com/datasheet/pdf/21e3ebf42894b5305e13dbdd12a11507.pdf?productCode=C5205141",
+  "started_at_utc": "2026-10-19T04:57:58.361Z",
+  "completed_at_utc": "2026-10-19T04:58:01.339Z",
+  "http_status": 200,
+  "final_url": "https://datasheet.lcsc.com/datasheet/pdf/21e3ebf42894b5305e13dbdd12a11507.pdf?productCode=C5205141",
+  "headers": {
+    "connection": "keep-alive",
+    "content-encoding": "br",
+    "content-type": "application/pdf",
+    "date": "Mon, 19 Oct 2026 04:57:57 GMT",
+    "etag": "W/\"4e5dfac170b7ab3eb67f4a19a24c3b33\"",
+    "last-modified": "Tue, 08 Apr 2025 06:25:46 GMT",
+    "server": "AmazonS3",
+    "transfer-encoding": "chunked",
+    "vary": "Accept-Encoding, Origin",
+    "via": "1.1 f8ddae2917f21378585aa458a3f503d4.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "QM38pSs5w8-U5RE4zC55Mp8wJsZkyW7gJVWMAlTFqH6Ja3B1nFPneA==",
+    "x-amz-cf-pop": "FRA56-P16",
+    "x-amz-replication-status": "COMPLETED",
+    "x-amz-server-side-encryption": "AES256",
+    "x-amz-version-id": "b.adhTNqmKNkZh3E8WdSLcE3YTUV6udz",
+    "x-cache": "Miss from cloudfront"
+  },
+  "bytes": 1084066,
+  "pdf_magic": "%PDF-",
+  "sha256": "ad6c72de7270a2ad55efcc423e7b0724dd61dd809805127a5c8066e29ed8cf29",
+  "manufacturer_current_revision_verified": false
+}

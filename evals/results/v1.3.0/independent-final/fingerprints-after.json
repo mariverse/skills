@@ -1,0 +1,132 @@
+{
+  "captured_at_utc": "2026-10-19T05:03:41.532Z",
+  "files": [
+    {
+      "path": "C:/Users/Admin/.agents/skills/embedded-developer/SKILL.md",
+      "sha256": "cefac377d6aff48ddab9e5bf7ab497b328f5ffd0cf0d0a5f0b88fb6cf42cd1cd",
+      "bytes": 6967,
+      "mtime_utc": "2026-10-19T04:55:40.090Z"
+    },
+    {
+      "path": "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+      "sha256": "3e9440e4d22777432af25c937e480dc9f2a294bf57593fd1c52e8d506501e149",
+      "bytes": 10324,
+      "mtime_utc": "2026-10-19T05:01:58.831Z"
+    },
+    {
+      "path": "C:/Users/Admin/.agents/skills/embedded-developer/local/lcsc-mcp.json",
+      "sha256": "33b597f14a20a80ad2632762fa451647e712ef032b48940f00d4d8aa47f893dd",
+      "bytes": 89,
+      "mtime_utc": "2026-10-19T04:54:47.608Z"
+    },
+    {
+      "path": "C:/Users/Admin/.agents/skills/embedded-developer/references/lcsc-mcp.md",
+      "sha256": "ac44dfd97655db6eff79bb06a02668a80dce2659bf126a341512ae2c57660896",
+      "bytes": 6621,
+      "mtime_utc": "2026-10-19T05:01:59.200Z"
+    },
+    {
+      "path": "C:/Users/Admin/.agents/skills/embedded-developer/references/sourcing.md",
+      "sha256": "95168333989d4ed6f900cacd1f87a5744d94293e73b90cfd3a56e9837672735b",
+      "bytes": 10074,
+      "mtime_utc": "2026-10-19T04:55:41.176Z"
+    },
+    {
+      "path": "C:/Users/Admin/.agents/skills/embedded-developer/references/hardware.md",
+      "sha256": "701ca81817f31456e754ecc3f1f659265125ab7d632cf6dc05a5a983d92b1322",
+      "bytes": 4830,
+      "mtime_utc": "2026-10-19T03:16:58.448Z"
+    },
+    {
+      "path": "C:/Users/Admin/.agents/skills/embedded-developer/references/power.md",
+      "sha256": "010d352bdfe639c389ce7f753bb7c571d6568972540653a521658c2bc8ebb6f2",
+      "bytes": 5872,
+      "mtime_utc": "2026-10-19T02:34:39.107Z"
+    },
+    {
+      "path": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/package.json",
+      "sha256": "6b4a93180a320ff641d2476b4e8788bf392e5bac474d571b1835cf3384d6e368",
+      "bytes": 704,
+      "mtime_utc": "2026-10-19T04:40:05.884Z"
+    },
+    {
+      "path": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/package-lock.json",
+      "sha256": "9280466713f7be8c219d602e2b8886b79c8dac2f73b6c392790b564c89c0c740",
+      "bytes": 59185,
+      "mtime_utc": "2026-10-19T04:40:05.884Z"
+    },
+    {
+      "path": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/node_modules/@modelcontextprotocol/sdk/package.json",
+      "sha256": "7ab20eba8fee70f316516b5b3fc45837294caee7e4dd36f2a1593210b0f003ac",
+      "bytes": 6432,
+      "mtime_utc": "2026-10-19T04:41:42.636Z"
+    },
+    {
+      "path": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/node_modules/@modelcontextprotocol/sdk/dist/esm/client/index.js",
+      "sha256": "a5e17addde5d50e0b2a4ac5961d0f59fd044ff47b01b69e715c3b7ab23075bbd",
+      "bytes": 29673,
+      "mtime_utc": "2026-10-19T04:41:42.147Z"
+    },
+    {
+      "path": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/node_modules/@modelcontextprotocol/sdk/dist/esm/client/stdio.js",
+      "sha256": "a59fe1acb5cb7fd4c2973e9d86d8b3fdb3ce476dca62ecb752c59dcf876d4f57",
+      "bytes": 6338,
+      "mtime_utc": "2026-10-19T04:41:42.544Z"
+    },
+    {
+      "path": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/node_modules/@modelcontextprotocol/sdk/dist/esm/shared/protocol.js",
+      "sha256": "8de524602541771e084f7185e7d0fc418b8142a9cae1bd80a3ee7c70e9a9e132",
+      "bytes": 51762,
+      "mtime_utc": "2026-10-19T04:41:42.504Z"
+    },
+    {
+      "path": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/node_modules/@modelcontextprotocol/sdk/dist/esm/shared/stdio.js",
+      "sha256": "623597232e07a70f5c1a5976cb70363e266c373a0a77d64a4482b6a1334a2bb7",
+      "bytes": 928,
+      "mtime_utc": "2026-10-19T04:41:42.548Z"
+    },
+    {
+      "path": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/node_modules/@modelcontextprotocol/sdk/dist/esm/server/mcp.js",
+      "sha256": "a5caaddfa0f6aadea64604aa57136bab6540298b846bbe861a80bf7392ae5aad",
+      "bytes": 40694,
+      "mtime_utc": "2026-10-19T04:41:42.189Z"
+    },
+    {
+      "path": "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node/node_modules/@modelcontextprotocol/sdk/dist/esm/server/stdio.js",
+      "sha256": "f5acc5bf1651b872f62fc574682bae010b5ac56118ed617dffd3710dbfa36b90",
+      "bytes": 2607,
+      "mtime_utc": "2026-10-19T04:41:42.544Z"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-mcp-server-node\\src\\index.ts",
+      "sha256": "329d5a665da14ae3656d11979f771c92f9545196922a21e4e610edaa11288238",
+      "bytes": 20116,
+      "mtime_utc": "2026-10-19T04:40:05.884Z"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-mcp-server-node\\dist\\index.d.ts",
+      "sha256": "28f6febb9b51e593316bd49c125cf3170875188867bb71d4d4a43f01b274b964",
+      "bytes": 66,
+      "mtime_utc": "2026-10-19T04:43:19.849Z"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-mcp-server-node\\dist\\index.d.ts.map",
+      "sha256": "ed0c415f672448fd3d813cc929c78d1e24412d4a0e1e47e42e17cb67a67f08da",
+      "bytes": 104,
+      "mtime_utc": "2026-10-19T04:43:19.849Z"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-mcp-server-node\\dist\\index.js",
+      "sha256": "5000101622180ab2efe155b3f2a4fababf52c7692c6da0806d814e518eb7a49e",
+      "bytes": 17334,
+      "mtime_utc": "2026-10-19T04:43:19.845Z"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-mcp-server-node\\dist\\index.js.map",
+      "sha256": "2ee1b9d560e41c0158b5280fec486b591fa9da462b9ed3b28c9359643f003058",
+      "bytes": 15504,
+      "mtime_utc": "2026-10-19T04:43:19.845Z"
+    }
+  ],
+  "completed_at_utc": "2026-10-19T05:03:41.536Z"
+}

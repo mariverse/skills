@@ -1,0 +1,93 @@
+{
+  "created_at_utc": "2026-10-19T05:08:14.910Z",
+  "run": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-maintained-regression\\runtime-run-qJWJaC",
+  "node": "v24.22.0",
+  "checks": [
+    {
+      "name": "original_unit_tests",
+      "pass": true,
+      "count": 7
+    },
+    {
+      "name": "installed_check_no_catalog",
+      "pass": true,
+      "tools": [
+        "lcsc_search",
+        "lcsc_detail",
+        "lcsc_datasheet"
+      ],
+      "sdk_version": "1.29.0"
+    },
+    {
+      "name": "serialized_deduplicated_stop_and_partial",
+      "pass": true,
+      "statuses": [
+        "observed",
+        "tool_error"
+      ]
+    },
+    {
+      "name": "observation_timestamp_fixed",
+      "pass": true,
+      "requested_at_utc": "2026-10-19T05:07:36.974Z",
+      "observed_at_utc": "2026-10-19T05:07:38.089Z",
+      "simulated_response_sent_at_utc": "2026-10-19T05:07:38.087Z",
+      "receive_after_dispatch_ms": 1115,
+      "cross_process_clock_tolerance_ms": 25
+    },
+    {
+      "name": "first_query_delay_present",
+      "pass": true,
+      "list_to_first_call_ms": 3008
+    },
+    {
+      "name": "check_has_no_initial_query_sleep",
+      "duration_ms": 479,
+      "calls": 0
+    },
+    {
+      "name": "child_crash_preserves_completed_call",
+      "pass": true,
+      "no_received_timestamp_on_client_error": true
+    },
+    {
+      "name": "existing_evidence_rejected_before_spawn",
+      "pass": true
+    },
+    {
+      "name": "separate_serial_process_interval_fixed",
+      "pass": true,
+      "gap_ms": 3348,
+      "declared_min_interval_ms": 3000
+    },
+    {
+      "name": "same_process_interval_honored",
+      "pass": true,
+      "gap_ms": 3008
+    },
+    {
+      "name": "body_timeout_limit_now_explicit",
+      "pass": true,
+      "body_wait_ms": 16206,
+      "abort_signal_at_body": false,
+      "report_ok": true,
+      "upstream_headers_timeout_ms": 15000,
+      "tool_timeout_ms": 90000
+    },
+    {
+      "name": "reviewed_source_hashes_unchanged",
+      "pass": true
+    }
+  ],
+  "hashes": {
+    "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\SKILL.md": "cefac377d6aff48ddab9e5bf7ab497b328f5ffd0cf0d0a5f0b88fb6cf42cd1cd",
+    "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\references\\lcsc-mcp.md": "ac44dfd97655db6eff79bb06a02668a80dce2659bf126a341512ae2c57660896",
+    "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\references\\sourcing.md": "95168333989d4ed6f900cacd1f87a5744d94293e73b90cfd3a56e9837672735b",
+    "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\scripts\\lcsc.mjs": "3e9440e4d22777432af25c937e480dc9f2a294bf57593fd1c52e8d506501e149",
+    "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\evals\\test_lcsc_bridge.mjs": "a62419e4032a7331a54427615234d31626fafad4d3cbd4deae44b857a4758f66",
+    "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\evals\\test_lcsc_runtime.mjs": "4891e93662aa552a0a63441449e596432ffb64fd8b4ba468f1d285499afd4c72",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-mcp-server-node\\src\\index.ts": "329d5a665da14ae3656d11979f771c92f9545196922a21e4e610edaa11288238",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-mcp-server-node\\dist\\index.js": "5000101622180ab2efe155b3f2a4fababf52c7692c6da0806d814e518eb7a49e",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-mcp-server-node\\package-lock.json": "9280466713f7be8c219d602e2b8886b79c8dac2f73b6c392790b564c89c0c740"
+  }
+}

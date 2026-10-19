@@ -1,0 +1,14 @@
+{
+  "command": [
+    "git",
+    "-c",
+    "safe.directory=C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node",
+    "-C",
+    "C:/Users/Admin/Documents/Codex/2026-10-16/d/work/lcsc-mcp-server-node",
+    "rev-parse",
+    "HEAD"
+  ],
+  "exit_code": 0,
+  "stdout": "8f654e50fa075def348af41603de584c6dfbaa5e\n",
+  "stderr": ""
+}

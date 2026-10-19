@@ -1,0 +1,47 @@
+{
+  "id": "01-check",
+  "executable": "C:\\Program Files\\nodejs\\node.exe",
+  "argv": [
+    "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+    "check",
+    "--out",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\01-check.observation.json"
+  ],
+  "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z",
+  "command_powershell": "& 'C:\\Program Files\\nodejs\\node.exe' 'C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs' 'check' '--out' 'C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\01-check.observation.json'",
+  "started_at_utc": "2026-10-19T05:03:22.509Z",
+  "start_monotonic_ns": "15127221574500",
+  "events": [
+    {
+      "event": "spawn",
+      "at_utc": "2026-10-19T05:03:22.515Z",
+      "monotonic_ns": "15127227617900"
+    },
+    {
+      "event": "stderr",
+      "at_utc": "2026-10-19T05:03:22.765Z",
+      "monotonic_ns": "15127477862500",
+      "bytes": 36,
+      "text": "[lcsc-mcp] Server started via stdio\n"
+    },
+    {
+      "event": "stdout",
+      "at_utc": "2026-10-19T05:03:22.781Z",
+      "monotonic_ns": "15127494107900",
+      "bytes": 1985
+    }
+  ],
+  "pid": 4964,
+  "exit_code": 0,
+  "signal": null,
+  "exited_at_utc": "2026-10-19T05:03:22.788Z",
+  "exit_monotonic_ns": "15127500624700",
+  "closed_at_utc": "2026-10-19T05:03:22.788Z",
+  "close_monotonic_ns": "15127500643700",
+  "elapsed_ms": 279.0692,
+  "stdout_sha256": "35f194a852e39a011a2aeb55e11ae14df341fd5d038821c48716f5c247c0fbe3",
+  "stderr_sha256": "906d053ee50cd2f57300dccdf17648508a6d6b62a5ee4c74522723fc1cb3b7bb",
+  "stdout_equals_observation": true,
+  "bridge_ok": true,
+  "assessments": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "02-search",
+  "executable": "C:\\Program Files\\nodejs\\node.exe",
+  "argv": [
+    "C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs",
+    "search",
+    "1117 3.3",
+    "--page",
+    "1",
+    "--page-size",
+    "5",
+    "--out",
+    "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\02-search.observation.json"
+  ],
+  "cwd": "C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z",
+  "command_powershell": "& 'C:\\Program Files\\nodejs\\node.exe' 'C:/Users/Admin/.agents/skills/embedded-developer/scripts/lcsc.mjs' 'search' '1117 3.3' '--page' '1' '--page-size' '5' '--out' 'C:\\Users\\Admin\\Documents\\Codex\\2026-10-16\\d\\work\\lcsc-final-forward-test\\run-2026-10-19T05-03-22-442Z\\02-search.observation.json'",
+  "started_at_utc": "2026-10-19T05:03:22.789Z",
+  "start_monotonic_ns": "15127502367800",
+  "events": [
+    {
+      "event": "spawn",
+      "at_utc": "2026-10-19T05:03:22.795Z",
+      "monotonic_ns": "15127507984700"
+    },
+    {
+      "event": "stderr",
+      "at_utc": "2026-10-19T05:03:23.050Z",
+      "monotonic_ns": "15127762891100",
+      "bytes": 36,
+      "text": "[lcsc-mcp] Server started via stdio\n"
+    },
+    {
+      "event": "stdout",
+      "at_utc": "2026-10-19T05:03:27.975Z",
+      "monotonic_ns": "15132688378200",
+      "bytes": 4580
+    }
+  ],
+  "pid": 4324,
+  "exit_code": 0,
+  "signal": null,
+  "exited_at_utc": "2026-10-19T05:03:27.982Z",
+  "exit_monotonic_ns": "15132694779900",
+  "closed_at_utc": "2026-10-19T05:03:27.982Z",
+  "close_monotonic_ns": "15132694790100",
+  "elapsed_ms": 5192.4223,
+  "stdout_sha256": "abb995723eaea8782210d86294f974c774c02f1e2d81a26383a373b5ec083b38",
+  "stderr_sha256": "906d053ee50cd2f57300dccdf17648508a6d6b62a5ee4c74522723fc1cb3b7bb",
+  "stdout_equals_observation": true,
+  "bridge_ok": true,
+  "assessments": [
+    {
+      "status": "observed",
+      "c_numbers": [
+        "C6186",
+        "C9662",
+        "C23984",
+        "C24253",
+        "C73181"
+      ]
+    }
+  ]
+}
