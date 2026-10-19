@@ -4,7 +4,7 @@ Use this route when the task needs LCSC search/C-number lookup and the community
 
 ## Route and commands
 
-Start domestic component selection with the `szlcsc.com` storefront and its `中国大陆` / `国产品牌` filters, as specified in [sourcing](sourcing.md). The adapter is an explicitly labelled international fallback or a supplementary lookup for already-collected domestic C-numbers. It cannot replace domestic procurement verification. If these MCP tools are already exposed, use them directly; otherwise the [local bridge](../scripts/lcsc.mjs) can spawn the installed server through standard stdio without registering a global MCP server.
+Start domestic component selection with the `szlcsc.com` storefront and its `中国大陆` / `国产品牌` filters, as specified in [sourcing](sourcing.md). For domestic multi-brand, package and category queries, read [szlcsc catalog metadata](szlcsc-catalog.md); it records browser-verified IDs and the `$` multi-value syntax. The adapter is an explicitly labelled international fallback or a supplementary lookup for already-collected domestic C-numbers. It cannot replace domestic procurement verification. If these MCP tools are already exposed, use them directly; otherwise the [local bridge](../scripts/lcsc.mjs) can spawn the installed server through standard stdio without registering a global MCP server.
 
 Resolve the skill directory from this file's location, then run (PowerShell example):
 
