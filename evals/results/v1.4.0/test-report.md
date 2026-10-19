@@ -19,11 +19,11 @@
 
 查询：`catalogIdFilter=313`, `keyword=100nF`, `standardFilter=0603`, `brandPlaceFilter=中国大陆`。接口返回 91 项。
 
-| C 编号 | MPN | 品牌 | 封装 | 商城字段 |
-| --- | --- | --- | --- | --- |
-| C88136 | 0603B104J500NT | FH(风华) | 0603 | 100nF ±5% 50V |
-| C3012381 | CSA0603X7R104K500JT | HRE(芯声) | 0603 | 100nF ±10% 50V |
-| C5137636 | FCC0603B104K500CT | FOJAN(富捷) | 0603 | 100nF ±10% 50V |
+| 状态 | C 编号 | MPN | 品牌 | 封装 | 商城字段 |
+| --- | --- | --- | --- | --- | --- |
+| pending verification | C88136 | 0603B104J500NT | FH(风华) | 0603 | 100nF ±5% 50V |
+| rejected by marketplace tolerance | C3012381 | CSA0603X7R104K500JT | HRE(芯声) | 0603 | 100nF ±10% 50V |
+| rejected by marketplace tolerance | C5137636 | FCC0603B104K500CT | FOJAN(富捷) | 0603 | 100nF ±10% 50V |
 
 Only C88136 passes the marketplace text for capacitance, tolerance, voltage and package. Its exact dielectric still requires the exact manufacturer datasheet; the marketplace description contains generic material text and cannot by itself prove the exact variant is X5R/X7R.
 
@@ -31,11 +31,11 @@ Only C88136 passes the marketplace text for capacitance, tolerance, voltage and 
 
 查询：`catalogIdFilter=439`, `keyword=1K`, `standardFilter=0402$0603$0805`, `labelFilter=车规级`, `brandPlaceFilter=中国大陆`。接口返回 29 项；返回聚合也标记 `车规级`。
 
-| C 编号 | MPN | 品牌 | 封装 | 商城字段 |
-| --- | --- | --- | --- | --- |
-| C7471239 | FRQ0402J102 TS | FOJAN(富捷) | 0402 | 1kΩ ±5%, 车规级/AEC-Q200 |
-| C7468527 | FRQ0603F1001TS | FOJAN(富捷) | 0603 | 1kΩ ±1%, 车规级/AEC-Q200 |
-| C7468508 | FRQ0805F1001TS | FOJAN(富捷) | 0805 | 1kΩ ±1%, 车规级/AEC-Q200 |
+| 状态 | C 编号 | MPN | 品牌 | 封装 | 商城字段 |
+| --- | --- | --- | --- | --- | --- |
+| pending verification | C7471239 | FRQ0402J102 TS | FOJAN(富捷) | 0402 | 1kΩ ±5%, 车规级/AEC-Q200 |
+| pending verification | C7468527 | FRQ0603F1001TS | FOJAN(富捷) | 0603 | 1kΩ ±1%, 车规级/AEC-Q200 |
+| pending verification | C7468508 | FRQ0805F1001TS | FOJAN(富捷) | 0805 | 1kΩ ±1%, 车规级/AEC-Q200 |
 
 These three satisfy the marketplace-level test. Exact AEC-Q200 qualification, resistor construction, power rating and tolerance must still come from the manufacturer document.
 
@@ -43,10 +43,10 @@ These three satisfy the marketplace-level test. Exact AEC-Q200 qualification, re
 
 查询：`catalogIdFilter=387`, `keyword=3.3V`, separately with `brandPlaceFilter=中国大陆` and `中国台湾`.
 
-| C 编号 | MPN | 品牌/来源 filter | 封装 | 商城字段 |
-| --- | --- | --- | --- | --- |
-| C78777 | CJT1117B-3.3 | CJ(江苏长电/长晶), mainland | SOT-223 | 3.3V 1A 15V |
-| C71121 | LD1117AG-33-AA3-A-R | UTC(友顺), Taiwan filter | SOT-223-4 | 3.3V 1A 15V |
+| 状态 | C 编号 | MPN | 品牌/来源 filter | 封装 | 商城字段 |
+| --- | --- | --- | --- | --- | --- |
+| pending verification | C78777 | CJT1117B-3.3 | CJ(江苏长电/长晶), mainland | SOT-223 | 3.3V 1A 15V |
+| pending verification | C71121 | LD1117AG-33-AA3-A-R | UTC(友顺), Taiwan filter | SOT-223-4 | 3.3V 1A 15V |
 
 Both are marketplace candidates. The previous exact-document gate still applies: current rating, dropout, stability capacitors, package thermal resistance and the 1.7W nominal dissipation at 5V→3.3V/1A must be checked.
 
@@ -54,9 +54,9 @@ Both are marketplace candidates. The previous exact-document gate still applies:
 
 查询：`catalogIdFilter=614`, `keyword=12位 4通道`.
 
-| C 编号 | MPN | 品牌 | 封装 | Marketplace signal |
-| --- | --- | --- | --- | --- |
-| C2669914 | MAX11612EUA+T | ADI(亚德诺)/MAXIM(美信) | uMAX-8 | 12-bit, I2C-compatible, 4-channel/94.4ksps candidate |
+| 状态 | C 编号 | MPN | 品牌 | 封装 | Marketplace signal |
+| --- | --- | --- | --- | --- | --- |
+| pending exact-document gate | C2669914 | MAX11612EUA+T | ADI(亚德诺)/MAXIM(美信) | uMAX-8 | 12-bit, I2C-compatible, 4-channel/94.4ksps candidate |
 
 This is the strongest direct hit. The exact manufacturer data sheet should be treated as the authority for channel count, 94.4ksps operating mode, interface timing and the exact uMAX-8 ordering variant. The official Analog Devices/MAXIM data-sheet route was identified for this part.
 
@@ -64,15 +64,16 @@ This is the strongest direct hit. The exact manufacturer data sheet should be tr
 
 查询：`catalogIdFilter=381`, `keyword=P沟道`, `brandPlaceFilter=中国大陆`.
 
-| C 编号 | MPN | 品牌 | 封装 | Marketplace signal |
-| --- | --- | --- | --- | --- |
-| C15903 | CJ3407 | CJ(江苏长电/长晶) | SOT-23 | P-channel, −30V, −4.1A |
-| C8547 | CJ2301 S1 | CJ(江苏长电/长晶) | SOT-23 | P-channel, −20V, −2.3A |
-| C8549 | CJ2305 | CJ(江苏长电/长晶) | SOT-23 | P-channel, −12V, −4.1A |
+| 状态 | C 编号 | MPN | 品牌 | 封装 | Marketplace signal |
+| --- | --- | --- | --- | --- | --- |
+| pending verification | C15903 | CJ3407 | CJ(江苏长电/长晶) | SOT-23 | P-channel, −30V, −4.1A |
+| pending verification | C8547 | CJ2301 S1 | CJ(江苏长电/长晶) | SOT-23 | P-channel, −20V, −2.3A |
+| pending verification | C8549 | CJ2305 | CJ(江苏长电/长晶) | SOT-23 | P-channel, −12V, −4.1A |
 
 ## Validation
 
 - Direct domestic helper unit tests: 3/3 passed.
 - All five live domestic queries returned HTTP 200, business code 200 and recognized product records.
-- Distinct candidates collected: 12+ across A–E; six selected rows are recorded above, exceeding the five-item requirement.
+- Distinct marketplace discovery rows collected: 12 across A–E; eight representative rows are recorded above. The “at least five” threshold is interpreted as total across the A–E batch, not five per test. If the intended threshold is five per test, this run does not meet it.
+- Final candidates with completed manufacturer-document gate: 0. All rows remain marketplace candidates or pending verification.
 - Manufacturer-document gate: not completed for every row in this discovery pass; rows remain pending verification. The search result is procurement discovery evidence, not final electrical approval.
