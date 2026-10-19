@@ -30,5 +30,6 @@ Before freezing a system architecture, check:
 4. Reset, watchdog, fault containment, safe actuator states, recovery, factory provisioning and field update/rollback paths are defined.
 5. Test points and observability can distinguish rail, clock, reset, bus, sensor, storage and firmware failures. Production programming, calibration, serialization and rework are feasible.
 6. Substitutions are classified as same-footprint, schematic/PCB change or architectural change; firmware and validation impact are recorded.
+7. Assembly and rework assumptions are explicit. If hand soldering is the intended path, prefer leaded or larger passive packages and expose thermal pads/test points appropriately; do not select a difficult bottom-terminated or fine-pitch package solely because the catalog parameter is attractive.
 
 Deliver a system block diagram or text equivalent, interface/pin and rail tables, linked resource budgets, candidate evidence matrix, major risks with owners/next checks, and an explicit list of decisions still blocked by missing documents or measurements. Do not present an unverified architecture as production-ready.
