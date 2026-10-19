@@ -1,0 +1,10 @@
+{
+  "version": "1.3.1",
+  "commit": "e3ada82b898365add96c79556366b197f493bb21",
+  "tag": "v1.3.1",
+  "tag_target": "e3ada82b898365add96c79556366b197f493bb21",
+  "repository": "C:/Users/Admin/.agents/skills/embedded-developer",
+  "basis": "Built-in browser network capture and public read-only replay on 2026-10-19",
+  "previous": "v1.3.0",
+  "remote_pushed": false
+}
