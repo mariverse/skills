@@ -2,7 +2,7 @@
 name: embedded-developer
 description: "Embedded device and hardware-system engineering (嵌入式): system architecture, MCU/component selection, board bring-up, sensors/peripherals, RTOS faults, power/battery budgets, and embedded Linux/BSP. Use for analysis, calculations, review, system design or implementation, including device-facing host tools. Excludes ordinary desktop/backend work and standalone HDL."
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Embedded Developer
@@ -37,7 +37,7 @@ Read only the references needed for the task. Cross-domain decisions may need se
 ## Execute and finish the requested work
 
 1. Define the acceptance decision and inspect the actual implementation/build flow. Check system and electrical feasibility before a software workaround. Use exact-device datasheets/errata and project-matched SDK headers/docs for consequential details; cite revision/section when it supports a design limit or register choice.
-2. Choose an architecture meeting the constraints; define resource/buffer ownership, deadlines, power states, interfaces, recovery, thermal/EMC assumptions and lifecycle constraints where relevant. For selection, honour current project/approved-supplier constraints; this personal installation otherwise defaults to LCSC/立创商城 as described in sourcing.
+2. Choose an architecture meeting the constraints; define resource/buffer ownership, deadlines, power states, interfaces, recovery, thermal/EMC assumptions and lifecycle constraints where relevant. Honour current project/approved-supplier constraints; this personal installation otherwise prioritizes domestic 立创商城 (`szlcsc.com`) and mainland-China component brands as described in sourcing. Do not invent temperature-grade or temperature-coefficient requirements when the user has not specified operating conditions; actual device limits and heat dissipation still apply.
 3. For every component that may enter a final candidate table, apply the documentation gate in [Component sourcing](references/sourcing.md): obtain and read the latest available original-manufacturer datasheet, required reference design/application notes and errata; record document revision/date, decisive parameter sections, fit conclusion and unresolved risks. LCSC pages may establish procurement facts only. If the gate is incomplete, keep the part in a clearly marked pending-verification list and do not call it a final candidate or recommendation.
 4. When implementation is requested, edit/create the actual source, configuration and needed tests in the authorized workspace, rather than returning only advice or a skeleton. Finish initialization, normal/error paths, asynchronous cleanup and configuration. Reuse the existing project conventions. For design/review requests, deliver the requested decisions, calculations or actionable findings.
 5. Execute feasible checks: unit/contract tests for host-testable logic, project-native build/static checks for firmware, simulation or board measurements when actually available. Keep physical validation separate from a successful host test or build. Do not install a toolchain or operate hardware merely to complete an unrelated check.

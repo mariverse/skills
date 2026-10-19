@@ -8,7 +8,9 @@ This personal local skill was created on 2026-10-16 after comparing the followin
 | travisjneuman/.claude, skills/agent-embedded-developer | a9d4c617e057cf76560184e6017f62d584b579cf |
 | mohitmishra786/low-level-dev-skills | bdc58472fa9f309ed1b3f7d985a0d8e9bd8f4608 |
 
-The LCSC/立创商城 default is an explicit standing preference of this user, confirmed on 2026-10-16. A task/project's approved sources override it. This is personal configuration, not a claim about every user's procurement needs.
+The LCSC/立创商城 default is an explicit standing preference of this user, confirmed on 2026-10-16 and clarified on 2026-10-19: domestic `szlcsc.com` first, mainland-China brands preferred, and no default temperature-grade or drift-coefficient filter unless the user states operating conditions. A task/project's approved sources override these defaults. Manufacturer limits, stability and real heat dissipation still apply. This is personal configuration, not a claim about every user's procurement needs.
+
+The 2026-10-19 live LDO selection regression is stored under `evals/results/v1.2.1/`. It found one procurement candidate but kept it pending because the original-manufacturer PDF was not locally retrievable and the storefront full MPN did not match the manufacturer order code found during the lookup. This is a dated online observation, not a stable inventory or price guarantee.
 
 Authoring basis: the local OpenAI skill-creator instructions and [OpenAI's skill guidance](https://developers.openai.com/plugins/build/skills): outcome-focused instructions, precise triggering, progressive disclosure, proportionate specificity, isolated behavioral evaluation and evidence-based revision. Guidance was consulted on 2026-10-16. There is no dependency on the creator/reviewer skills at runtime.
 

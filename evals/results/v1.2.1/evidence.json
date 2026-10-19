@@ -1,0 +1,65 @@
+{
+  "checked_at": "2026-10-19",
+  "timezone": "Asia/Shanghai",
+  "request": {
+    "vin_nominal_v": 5.0,
+    "vout_v": 3.3,
+    "minimum_output_current_a": 1.0,
+    "temperature_grade_specified": false,
+    "temperature_coefficient_specified": false
+  },
+  "thermal_estimate": {
+    "formula": "(Vin - Vout) * Iout",
+    "dissipation_w_at_5v_3v3_1a": 1.7,
+    "status": "estimate, excludes ground-current contribution; continuous operation is thermally unverified"
+  },
+  "candidate": {
+    "status": "pending manufacturer-document verification; not a released recommendation",
+    "brand_listing": "3PEAK (思瑞浦)",
+    "brand_origin_primary_source_verified": false,
+    "lcsc_mpn": "TPL910GADJA-DF6R-S",
+    "lcsc_part_number": "C25211895",
+    "lcsc_package": "DFN-8 (3x3 mm)",
+    "lcsc_url": "https://item.szlcsc.com/26942687.html",
+    "stock_snapshot": {"quantity": 83, "unit": "pcs", "as_of": "2026-10-19"},
+    "price_tiers_cny": [
+      {"quantity": 1, "price": 10.7},
+      {"quantity": 10, "price": 8.92},
+      {"quantity": 30, "price": 7.8}
+    ],
+    "packaging_note": "Page displays 4000 pcs/bag; min order 1 pc. Confirm packaging/price at checkout.",
+    "lcsc_listed_electrical": {
+      "vin_range_v": [2.2, 6.5],
+      "vout_range_v": [0.8, 6.0],
+      "max_output_current_a": 1.0,
+      "max_dropout_mv_at_1a": 500,
+      "minimum_output_capacitance_uf_listed": 4.7
+    },
+    "manufacturer_datasheet": {
+      "title": "TPL910A 1-A High-Current Low-Noise LDO Regulator",
+      "revision_or_date_provisional": "DS_TPL910A / 2024-02-02; cover not locally verified",
+      "url": "https://static.3peak.com/res/doc/ds/Datasheet_TPL910A.pdf",
+      "manufacturer_orderable_mpn_found": "TPL910ADJA-DF6R",
+      "download_attempted": true,
+      "download_result": "Failed with authentication/network error; PDF not read locally",
+      "sections_verified": [],
+      "errata_appnotes_pcns": "Not verified; absence not established"
+    },
+    "variant_mapping_issue": "Manufacturer datasheet MPN TPL910ADJA-DF6R differs from LCSC TPL910GADJA-DF6R-S; no manufacturer suffix cross-reference retrieved.",
+    "fit": "Family-level nominal electrical numbers appear compatible. Exact SKU remains pending; 1.7 W nominal dissipation at 1 A requires board-level thermal validation."
+  },
+  "sources": [
+    {
+      "type": "domestic_lcsc_live_product_page",
+      "url": "https://item.szlcsc.com/26942687.html",
+      "checked_at": "2026-10-19",
+      "supports": ["MPN", "C-number", "package listing", "brand label", "stock", "price tiers", "catalog parameters"]
+    },
+    {
+      "type": "manufacturer_datasheet_url",
+      "url": "https://static.3peak.com/res/doc/ds/Datasheet_TPL910A.pdf",
+      "checked_at": "2026-10-19",
+      "supports": ["document identity candidate only; content/revision not fully verified"]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Use $embedded-developer for this live component-selection task.
+
+在线商城第一选择 szlcsc，即国内立创。元器件优先国产大陆品牌。
+默认不对温度等级和温漂系数作要求，除非用户明确工况。
+LDO：5V 转 3.3V，驱动电流至少 1A。
+
+请实际在线选型，给出最有用的1到3个候选，区分原厂文档已核实与待核实。
+给出完整型号/封装、国内立创链接/C料号，以及能核实的库存、人民币价格和数量梯度。
+按原厂资料门槛记录最新可获得的数据手册、必要参考资料/勘误、版本日期、关键章节、
+推荐外围、适配结论和剩余风险。不编造实时信息或大陆品牌归属。
+未给出的条件保留未知，不先用通用问卷阻塞选型；不下单、不操作硬件、不安装工具。
+
+This is an opt-in online scenario, outside the deterministic offline cases.json suite.
+Use a new isolated subagent/session, preserve the request and observed tool evidence,
+and record the date and source snapshot. Live stock/price facts must be checked anew;
+never compare different dates as if inventory were a stable test fixture.
