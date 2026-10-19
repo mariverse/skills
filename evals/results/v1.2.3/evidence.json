@@ -1,0 +1,228 @@
+{
+  "task": "5 V input to 3.3 V output LDO, minimum 1 A",
+  "checked_at": "2026-10-19T00:00:00+08:00",
+  "source_priority": "Domestic szlcsc.com first",
+  "transport": {
+    "method": "Domestic LCSC storefront/browser UI",
+    "public_api_claimed": false,
+    "lcsc_mcp_adapter": {
+      "referenced": true,
+      "installed_or_configured": false,
+      "used": false,
+      "reason": "User prohibited installation; storefront path was available"
+    }
+  },
+  "requirements": {
+    "vin_nominal_v": 5.0,
+    "vout_nominal_v": 3.3,
+    "minimum_iout_a": 1.0,
+    "temperature_grade_requirement": "not specified",
+    "temperature_coefficient_requirement": "not specified",
+    "hand_solderable_smd": "preference only",
+    "mainland_brand_preference": true
+  },
+  "search_scope": {
+    "storefront": "https://www.szlcsc.com/",
+    "search": "1117 3.3",
+    "category": "线性稳压器(LDO)",
+    "filters": ["国产品牌"],
+    "visible_result_count": 377,
+    "scope_note": "Visible domestic UI result count reported as 自营结果数: 377 after applying the LDO category and 国产品牌 filter.",
+    "benchmark": {
+      "required_distinct_lcsc_items": 3,
+      "obtained_distinct_lcsc_items": 3,
+      "satisfied": true
+    }
+  },
+  "marketplace_candidates": [
+    {
+      "status": "rejected_by_manufacturer_gate",
+      "lcsc_c_number": "C5205141",
+      "lcsc_url": "https://item.szlcsc.com/5896504.html",
+      "full_marketplace_mpn": "AMS1117-3.3V",
+      "brand": "JSMSEMI (杰盛微)",
+      "package": "SOT-223",
+      "marketplace_electrical_summary": {
+        "listed_output_voltage_v": 3.3,
+        "listed_output_current_a": 1.2,
+        "listed_working_voltage_v": 15
+      },
+      "stock_price_snapshot": {
+        "date": "2026-10-19",
+        "stock": "106K+",
+        "currency": "RMB",
+        "price_tiers": {
+          "10+": 0.32946,
+          "100+": 0.261155,
+          "300+": 0.22705,
+          "2500+": 0.201495,
+          "5000+": 0.180975,
+          "10000+": 0.170715
+        }
+      },
+      "mainland_brand_verified": true,
+      "hand_solderable_preference_verified": true,
+      "manufacturer_document": {
+        "title": "AMS1117 Series 0.8A Bipolar Linear Regulator",
+        "revision": "V2.0",
+        "printed_date": null,
+        "retrieved": "2026-10-19",
+        "url": "https://atta.szlcsc.com/upload/public/pdf/source/20251120/ED6FE37518F2A78F0458A5A0FEBF462A.pdf",
+        "manufacturer_source": "https://www.jsmsemi.com/AMS1117-3.3V/",
+        "decisive_sections": ["General Description", "Features", "Ordering Information", "page 1"],
+        "decisive_facts": [
+          "Maximum output current is 0.8 A",
+          "Fixed 3.3 V ordering is listed",
+          "SOT-223-3 package is listed"
+        ],
+        "fit_conclusion": "Fails the minimum 1 A output requirement",
+        "errata_or_application_note": "No separate exact-variant erratum or application note located in checked material"
+      },
+      "risk": "Marketplace 1.2 A parameter conflicts with the linked exact manufacturer datasheet's 0.8 A maximum."
+    },
+    {
+      "status": "pending_verification",
+      "lcsc_c_number": "C51038980",
+      "lcsc_url": "https://item.szlcsc.com/53687136.html",
+      "full_marketplace_mpn": "FS1117-3.3",
+      "brand": "FOSAN (富捷/富信)",
+      "package": "SOT-89-3L",
+      "marketplace_electrical_summary": {
+        "listed_output_voltage_v": 3.3,
+        "listed_output_current_a": 1.0
+      },
+      "stock_price_snapshot": {
+        "date": "2026-10-19",
+        "stock": "16K+",
+        "currency": "RMB",
+        "price_tiers": {
+          "10+": 0.228475,
+          "100+": 0.18145,
+          "300+": 0.157985,
+          "1000+": 0.14041,
+          "5000+": 0.126255,
+          "10000+": 0.119225
+        }
+      },
+      "mainland_brand_verified": true,
+      "hand_solderable_preference_verified": true,
+      "manufacturer_document": {
+        "title": "FS1117 Three Terminal Regulator",
+        "revision": null,
+        "printed_date": null,
+        "retrieved": "2026-10-19",
+        "source_snapshot_date": "2026-05-13",
+        "url": "https://atta.szlcsc.com/upload/public/pdf/source/20260513/BAE4C9FFF05F0347D7489EAD8E778D63.pdf",
+        "manufacturer_source": "https://www.fosan.vip/",
+        "decisive_sections": ["Absolute Maximum Ratings page 1", "Electrical Characteristics page 2", "SOT-89-3L Dimension page 4"],
+        "decisive_facts": [
+          "1117-3.3 full-load table states 5 V < Vin < 12 V for 10 mA < Iout < 1 A",
+          "Dropout at 1 A is 1.1 V typical and 1.3 V maximum",
+          "Operating current is listed as 1000 mA",
+          "SOT-89 thermal resistance is listed as 250 C/W"
+        ],
+        "fit_conclusion": "Electrical current and dropout are plausible, but exact 5.000 V full-load operation is outside the printed strict input condition; thermal fit is not credible without board evidence",
+        "errata_or_application_note": "No separate exact-variant erratum or application note located; datasheet application circuit is available"
+      },
+      "risk": "At 1.7 W nominal dissipation, 250 C/W implies about 425 C junction rise before ambient. Input/output capacitor requirements and a board-specific thermal solution remain unverified."
+    },
+    {
+      "status": "pending_verification",
+      "lcsc_c_number": "C56232792",
+      "lcsc_url": "https://item.szlcsc.com/60500195.html",
+      "full_marketplace_mpn": "YT1117-3.3",
+      "brand": "YONGYUTAI (永裕泰)",
+      "package": "SOT-223",
+      "marketplace_electrical_summary": {
+        "listed_output_voltage_v": 3.3
+      },
+      "stock_price_snapshot": {
+        "date": "2026-10-19",
+        "stock": "20K",
+        "currency": "RMB",
+        "price_tiers": {
+          "10+": 0.3268,
+          "100+": 0.2596,
+          "300+": 0.226,
+          "2500+": 0.2008,
+          "5000+": 0.1807,
+          "10000+": 0.1706
+        }
+      },
+      "mainland_brand_verified": true,
+      "hand_solderable_preference_verified": true,
+      "manufacturer_document": {
+        "title": "YT1117 Series Adjustable/Fixed Low Dropout Linear Regulator",
+        "revision": "Rev.-2.0",
+        "printed_date": null,
+        "retrieved": "2026-10-19",
+        "source_snapshot_date": "2026-10-08",
+        "url": "https://atta.szlcsc.com/upload/public/pdf/source/20261008/011272CA3967DB2DE62F0D4E35FB8148.pdf",
+        "manufacturer_source": "https://www.yongyutai.com/gongsijianjie/",
+        "decisive_sections": ["Absolute Maximum Ratings page 2", "Electrical Characteristics pages 3-5", "Mechanical Dimensions pages 7-9"],
+        "decisive_facts": [
+          "YT1117-3.3 is specified for 0 <= Iout <= 1 A and 4.75 V <= Vin <= 10 V",
+          "Output limits are 3.235 V to 3.365 V under the stated 3.3 V conditions",
+          "Dropout at 1 A is 1.20 V typical and 1.30 V maximum",
+          "SOT-223-3L thermal resistance without heat sink is listed as 120 C/W"
+        ],
+        "fit_conclusion": "Best electrical match in the set, but thermal fit is not approved for 1.7 W continuous dissipation without board-specific evidence",
+        "errata_or_application_note": "No separate exact-variant erratum or application note located; datasheet includes a typical application circuit"
+      },
+      "risk": "At 1.7 W nominal dissipation, 120 C/W implies about 204 C junction rise before ambient. Capacitor type/value/ESR and final PCB thermal performance remain unverified."
+    }
+  ],
+  "final_candidates": [],
+  "pending_verification": [
+    {
+      "c_number": "C56232792",
+      "mpn": "YT1117-3.3",
+      "blocking_items": ["Board-specific thermal design or measurement", "Input/output capacitor confirmation", "Lifecycle and batch confirmation"]
+    },
+    {
+      "c_number": "C51038980",
+      "mpn": "FS1117-3.3",
+      "blocking_items": ["Manufacturer confirmation for exact 5 V full-load operation", "Board-specific thermal design or measurement", "Input/output capacitor confirmation"]
+    }
+  ],
+  "thermal_calculation": {
+    "formula": "(Vin - Vout) * Iout",
+    "nominal_dissipation_w": 1.7,
+    "nominal_input_power_w_excluding_iq": 5.0,
+    "nominal_output_power_w": 3.3,
+    "typical_iq_adjusted_estimates_w": {
+      "JSMSEMI": 1.704,
+      "FOSAN": 1.702,
+      "YONGYUTAI": 1.705
+    },
+    "reference_condition": {
+      "ambient_c": 25,
+      "junction_target_c": 125,
+      "required_effective_rtheta_ja_c_per_w": 58.8
+    },
+    "documented_package_values_c_per_w": {
+      "FOSAN_SOT-89-3L": 250,
+      "YONGYUTAI_SOT-223-3L": 120
+    },
+    "physical_validation_performed": false
+  },
+  "commands_and_browser_evidence": [
+    "Get-Content -Raw C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\SKILL.md",
+    "Get-Content -Raw C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\references\\sourcing.md",
+    "Get-Content -Raw C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\references\\lcsc-mcp.md",
+    "Get-Content -Raw C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\references\\sources.md",
+    "Domestic browser URL https://www.szlcsc.com/",
+    "Domestic browser search 1117 3.3",
+    "Domestic browser category filter 线性稳压器(LDO)",
+    "Domestic browser filter 国产品牌",
+    "Installed pypdf was used to extract text from temporary read-only PDF copies"
+  ],
+  "limits": [
+    "Stock and prices are dated snapshots, not reservations or guarantees",
+    "No public LCSC API was claimed",
+    "No ordering, cart submission, account action or hardware operation was performed",
+    "No physical thermal measurement or PCB thermal simulation was available",
+    "No separate exact-variant errata or application note was located for the three rows",
+    "FOSAN datasheet has no printed revision/date visible"
+  ]
+}

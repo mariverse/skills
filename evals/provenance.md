@@ -12,6 +12,8 @@ The LCSC/立创商城 default is an explicit standing preference of this user, c
 
 The 2026-10-19 live LDO selection regression is stored under `evals/results/v1.2.1/`. It found one procurement candidate but kept it pending because the original-manufacturer PDF was not locally retrievable and the storefront full MPN did not match the manufacturer order code found during the lookup. This is a dated online observation, not a stable inventory or price guarantee.
 
+The follow-up 2026-10-19 regression is stored under `evals/results/v1.2.3/`. It met the three-item breadth benchmark using the domestic `国产品牌` storefront filter, then rejected or kept pending candidates according to exact manufacturer evidence and thermal analysis. The community `lcsc-mcp-server-node` reference was reviewed from repository snapshot `8f654e50fa075def348af41603de584c6dfbaa5e` but was not installed or configured.
+
 Authoring basis: the local OpenAI skill-creator instructions and [OpenAI's skill guidance](https://developers.openai.com/plugins/build/skills): outcome-focused instructions, precise triggering, progressive disclosure, proportionate specificity, isolated behavioral evaluation and evidence-based revision. Guidance was consulted on 2026-10-16. There is no dependency on the creator/reviewer skills at runtime.
 
 `v1.0.0` preserves the pre-tuning baseline. Review files record independent static judgments; runtime results separately record actual file reads, execution and held-out functional results. Scores are reviewer judgments, not measured global success probabilities. Keep prompts and scoring rules with results so a future version can be compared on the same cases; add unseen cases rather than optimizing solely for the known suite.

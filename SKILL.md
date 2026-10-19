@@ -2,7 +2,7 @@
 name: embedded-developer
 description: "Embedded device and hardware-system engineering (嵌入式): system architecture, MCU/component selection, board bring-up, sensors/peripherals, RTOS faults, power/battery budgets, and embedded Linux/BSP. Use for analysis, calculations, review, system design or implementation, including device-facing host tools. Excludes ordinary desktop/backend work and standalone HDL."
 metadata:
-  version: "1.2.2"
+  version: "1.2.3"
 ---
 
 # Embedded Developer
@@ -22,7 +22,7 @@ Read only the references needed for the task. Cross-domain decisions may need se
 | Requested work | Read |
 | --- | --- |
 | Hardware-system architecture, partitioning, interfaces, power tree, clocks, thermal/EMC, DFM/DFT | [System design](references/system-design.md); [Hardware](references/hardware.md) |
-| Component/MCU choice, schematic/PCB review, board bring-up | [Hardware](references/hardware.md); [sourcing](references/sourcing.md) for purchasing/BOM choices |
+| Component/MCU choice, schematic/PCB review, board bring-up | [Hardware](references/hardware.md); [sourcing](references/sourcing.md) and [LCSC MCP adapter](references/lcsc-mcp.md) for purchasing/search choices |
 | Startup, clock trees, MMIO, linker layout, DMA/caches | [MCU and memory](references/mcu-memory.md) |
 | Sensor drivers, ADC/DAC, calibration, signal integrity/measurement | [Sensors and analog](references/sensors-analog.md) |
 | I2C/SPI/UART/CAN/USB, timers/PWM, actuator interfaces | [Peripherals](references/peripherals.md) |

@@ -23,5 +23,7 @@ Use current official sources when researching a new target or an uncertain fact.
 - [MCUboot documentation](https://docs.mcuboot.com/): maintained boot/update architecture; match the integrated version and platform.
 - [LCSC/立创 sourcing guidance](sourcing.md): preferred catalog workflow and stock/price evidence rules.
 
+For the optional community adapter reviewed on 2026-10-19, see [LCSC MCP adapter](lcsc-mcp.md) and the referenced repository `chengyangliu-lcy/lcsc-mcp-server-node`. It is not an official LCSC API, is not a runtime dependency, and must not be treated as manufacturer evidence.
+
 For a selected sensor, regulator, charger, transceiver or cell, obtain its own manufacturer's documentation; no general platform link above establishes those parts' limits.
 
