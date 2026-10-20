@@ -8,7 +8,7 @@ import { normalizeProductRecord } from '../scripts/szlcsc-products.mjs';
 const fixture = {
   productVO: {
     productId: '3517029', productCode: 'C3012381', productModel: 'CSA0603X7R104K500JT',
-    productName: '100nF ±10% 50V', productGradePlateName: 'HRE(芯声)',
+    productName: '100nF ±10% 50V', productGradePlateId: '13390', productGradePlateName: 'HRE(芯声)',
     encapsulationModel: '0603', stockNumber: 301572, validStockNumber: 3015,
     fileTypeVOList: [
       { fileType: 'pdf_property', detailVOList: [
@@ -39,6 +39,7 @@ test('real row: identity, domestic productId URL, exact stock source and structu
   assert.equal(result.mpn, 'CSA0603X7R104K500JT');
   assert.equal(result.name, '100nF ±10% 50V');
   assert.equal(result.brand, 'HRE(芯声)');
+  assert.equal(result.brand_id, '13390');
   assert.equal(result.package, '0603');
   assert.equal(result.stock, 301572);
   assert.deepEqual(result.parameters, { 容值: '100nF', 精度: '±10%', 额定电压: '50V', 温度系数: 'X7R' });
@@ -88,7 +89,7 @@ test('real X7R/X7S family ambiguity supports structured X7R without an actual co
 test('missing/malformed records do not invent stock, identity, documents or parameters', () => {
   for (const row of [undefined, null, false, 'text', [], {}, { productVO: null }, { productVO: [] }]) {
     const result = normalizeProductRecord(row);
-    for (const key of ['product_id', 'c_number', 'mpn', 'name', 'brand', 'package', 'stock', 'detail_url', 'parameters']) {
+    for (const key of ['product_id', 'c_number', 'mpn', 'name', 'brand', 'brand_id', 'package', 'stock', 'detail_url', 'parameters']) {
       assert.equal(result[key], null, key);
     }
     assert.deepEqual(result.datasheets, []);

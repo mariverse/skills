@@ -147,6 +147,7 @@ export function normalizeProductRecord(row) {
     mpn: stringOrNull(product.productModel),
     name: stringOrNull(product.productName),
     brand: stringOrNull(product.productGradePlateName),
+    brand_id: productId(product.productGradePlateId),
     package: stringOrNull(product.encapsulationModel),
     stock: stockNumber(product.stockNumber),
     stock_evidence_path: '/productVO/stockNumber',

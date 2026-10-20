@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-20",
+  "version": "1.5.1",
+  "scope": "trust szlcsc region classification and preserve brand name/code provenance",
+  "changes": [
+    "trust szlcsc 中国大陆/中国台湾/国产品牌/国际 classification without second origin adjudication",
+    "record catalog brand_codes name-to-brandIdFilter map",
+    "normalize productGradePlateId as brand_id"
+  ],
+  "examples": {
+    "FH(风华)": "63",
+    "CCTC(三环)": "11714",
+    "FOJAN(富捷)": "13046",
+    "LEACAP(利容)": "17158"
+  },
+  "tests": {
+    "node": "41 passed",
+    "quick_validate": "passed"
+  },
+  "source_hashes": [
+    {
+      "path": "SKILL.md",
+      "sha256": "ba27cb046979d57fdff3d1fbf0afb413c32b334fc40279094a2377f716f0695e"
+    },
+    {
+      "path": "references/sourcing.md",
+      "sha256": "5c4f480fed37956d23850bf75639105f616144e1ab7aee4f1dab1d176a6f4802"
+    },
+    {
+      "path": "references/szlcsc-parameters.md",
+      "sha256": "1141dade3b8861d25fa3430362c638f3310a4804e3e8189411c226f214ae55ce"
+    },
+    {
+      "path": "references/szlcsc-catalog.md",
+      "sha256": "caad131b5f2a9cea5be67069721be184273112ffb5f3204f7f27cdd3f6ef0a80"
+    },
+    {
+      "path": "references/szlcsc-filter-schema.json",
+      "sha256": "40dc75242b58b0c9caf9f1ff4dada1358016eacd5a91d596c23cc37e2cb5a8e1"
+    },
+    {
+      "path": "scripts/szlcsc-products.mjs",
+      "sha256": "7e30e58b4d5a975366a0b6b160eea2b6eb662d2e83c77dbc1734a6184154bd1b"
+    },
+    {
+      "path": "evals/test_szlcsc_products.mjs",
+      "sha256": "1929383cac6a62f29d4e9bf971a061f019cb07a6696b4c223775684cf1a70027"
+    },
+    {
+      "path": "evals/test_szlcsc_search.mjs",
+      "sha256": "794322bf758b1290b96ce2c7bb529c1005efcab96002dc52b7a162519e9698b3"
+    }
+  ],
+  "prior_review": "v1.5.0 final independent review 97/100; no runtime regression intended"
+}

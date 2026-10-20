@@ -8,13 +8,15 @@ Use the category's actual selectors before keyword search. Cache checked 2026-10
 
 | Metadata ID | Request body property | Value convention |
 | --- | --- | --- |
-| `queryProductGradePlateId` | `brandIdFilter` | Numeric brand IDs joined by `$` |
+| `queryProductGradePlateId` | `brandIdFilter` | Numeric brand IDs joined by `$`; preserve the display-name/code map |
 | `queryProductStandard` | `standardFilter` | Exact package strings joined by `$` |
 | `queryPlaceProduction` | `brandPlaceFilter` | `中国大陆`, `中国台湾`, `国际`; explicit unions use `$` |
 | `queryProductLabel` | `labelFilter` | Exact labels joined by `$`; qualification lead, not certification proof |
 | `param_<id>...` | `queryParameterValue` | URL-encoded value/field pairs; see below |
 
 The category page's `国产品牌` quick checkbox instead uses `brandOriginFilter: "中国大陆$中国台湾"`; the keyword search page uses `brandPlaceFilter` for that checkbox. Do not equate it with mainland-only filtering. Prefer `brandPlaceFilter: "中国大陆"` for this user's usual preference; query Taiwan separately when requested.
+
+Brand codes are worth recording whenever a brand filter is used. Keep the storefront display name and numeric code together, for example `FH(风华) → 63`, `CCTC(三环) → 11714`, `FOJAN(富捷) → 13046`, and `LEACAP(利容) → 17158`. The code is a `szlcsc` request identifier, not a corporate identity proof; use the marketplace's displayed region classification as the authority for this workflow. The full per-catalog map is stored in `szlcsc-filter-schema.json` under `brand_codes`.
 
 To select values, join repeated `value@field_id` pairs with `$`, then call `encodeURIComponent()` on the entire string exactly once. Do not encode each token twice, use commas, or join values before a single field suffix.
 

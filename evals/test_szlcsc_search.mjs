@@ -13,6 +13,14 @@ test('category discovery needs no keyword; keyword route remains optional',()=>{
   assert.equal(makeBody(parseArgs(['--keyword','MAX11612'])).keyword,'MAX11612');
 });
 
+test('retains storefront brand display-name to request-code mappings',()=>{
+  const schema=cachedSchema();
+  assert.equal(schema.catalogs['313'].brand_codes['FH(风华)'],'63');
+  assert.equal(schema.catalogs['313'].brand_codes['CCTC(三环)'],'11714');
+  assert.equal(schema.catalogs['313'].brand_code_field,'queryProductGradePlateId');
+  assert.equal(schema.catalogs['313'].brand_code_request,'brandIdFilter');
+});
+
 test('encodes repeated value@field pairs once, matching browser capture',()=>{
   const body=makeBody(parseArgs(['--catalog-id','313','--param','精度=±5%$±1%','--param','额定电压=35V']));
   assert.equal(body.queryParameterValue,'%C2%B15%25%40param_10952_s%24%C2%B11%25%40param_10952_s%2435V%40param_10953_n');
