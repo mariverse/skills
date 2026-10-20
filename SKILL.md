@@ -2,7 +2,7 @@
 name: embedded-developer
 description: "Embedded device and hardware-system engineering (嵌入式): system architecture, MCU/component selection, board bring-up, sensors/peripherals, RTOS faults, power/battery budgets, and embedded Linux/BSP. Use for analysis, calculations, review, system design or implementation, including device-facing host tools. Excludes ordinary desktop/backend work and standalone HDL."
 metadata:
-  version: "1.4.1"
+  version: "1.5.0"
 ---
 
 # Embedded Developer
@@ -22,7 +22,7 @@ Read only the references needed for the task. Cross-domain decisions may need se
 | Requested work | Read |
 | --- | --- |
 | Hardware-system architecture, partitioning, interfaces, power tree, clocks, thermal/EMC, DFM/DFT | [System design](references/system-design.md); [Hardware](references/hardware.md) |
-| Component/MCU choice, schematic/PCB review, board bring-up | [Hardware](references/hardware.md); [sourcing](references/sourcing.md), [szlcsc catalog metadata](references/szlcsc-catalog.md), direct domestic search helper and optional [LCSC MCP adapter](references/lcsc-mcp.md) for purchasing/search choices |
+| Component/MCU choice, schematic/PCB review, board bring-up | [Hardware](references/hardware.md); [sourcing](references/sourcing.md), [szlcsc catalog metadata](references/szlcsc-catalog.md), [parameter-first domestic search](references/szlcsc-parameters.md) and optional [LCSC MCP adapter](references/lcsc-mcp.md) for purchasing/search choices |
 | Startup, clock trees, MMIO, linker layout, DMA/caches | [MCU and memory](references/mcu-memory.md) |
 | Sensor drivers, ADC/DAC, calibration, signal integrity/measurement | [Sensors and analog](references/sensors-analog.md) |
 | I2C/SPI/UART/CAN/USB, timers/PWM, actuator interfaces | [Peripherals](references/peripherals.md) |
@@ -38,7 +38,7 @@ Read only the references needed for the task. Cross-domain decisions may need se
 
 1. Define the acceptance decision and inspect the actual implementation/build flow. Check system and electrical feasibility before a software workaround. Use exact-device datasheets/errata and project-matched SDK headers/docs for consequential details; cite revision/section when it supports a design limit or register choice.
 2. Choose an architecture meeting the constraints; define resource/buffer ownership, deadlines, power states, interfaces, recovery, thermal/EMC assumptions and lifecycle constraints where relevant. Honour current project/approved-supplier constraints; this personal installation otherwise prioritizes domestic 立创商城 (`szlcsc.com`), its mainland-brand filters, mainland-China component brands and hand-solderable SMD packages as described in sourcing. Do not invent temperature-grade or temperature-coefficient requirements when the user has not specified operating conditions; actual device limits and heat dissipation still apply.
-3. For every component that may enter a final candidate table, apply the documentation gate in [Component sourcing](references/sourcing.md): obtain and read the latest available original-manufacturer datasheet, required reference design/application notes and errata; record document revision/date, decisive parameter sections, fit conclusion and unresolved risks. LCSC pages may establish procurement facts only. If the gate is incomplete, keep the part in a clearly marked pending-verification list and do not call it a final candidate or recommendation.
+3. Use catalog parameters and explicit certificate filenames for initial screening as described in [Component sourcing](references/sourcing.md), without repeating an already-supported dielectric-class lookup. Before a component enters a final candidate table, obtain and read the latest available original-manufacturer datasheet, required reference design/application notes and errata; record document revision/date, decisive parameter sections, fit conclusion and unresolved risks. Marketplace data alone cannot establish final electrical suitability. If the gate is incomplete, keep the part in a clearly marked pending-verification list and do not call it a final candidate or recommendation.
 4. When implementation is requested, edit/create the actual source, configuration and needed tests in the authorized workspace, rather than returning only advice or a skeleton. Finish initialization, normal/error paths, asynchronous cleanup and configuration. Reuse the existing project conventions. For design/review requests, deliver the requested decisions, calculations or actionable findings.
 5. Execute feasible checks: unit/contract tests for host-testable logic, project-native build/static checks for firmware, simulation or board measurements when actually available. Keep physical validation separate from a successful host test or build. Do not install a toolchain or operate hardware merely to complete an unrelated check.
 6. Report what changed or was concluded, actual commands/results, and material unknowns. Where a check cannot run, give its setup/stimulus/expected result; label it unperformed. Stop when the requested acceptance criteria are addressed.

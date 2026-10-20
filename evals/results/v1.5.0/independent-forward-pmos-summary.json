@@ -1,0 +1,2219 @@
+[
+  {
+    "c": "C8547",
+    "mpn": "CJ2301 S1",
+    "brand": "CJ(江苏长电/长晶)",
+    "package": "SOT-23",
+    "stock": 287185,
+    "detail": "https://item.szlcsc.com/9042.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "20V",
+      "连续漏极电流(Id)": "2.3A",
+      "导通电阻(RDS(on))": "142mΩ@2.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj351088",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20140815/1457707224119.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20140815/1457707224119.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "半导体指定封装原材料适用_ROHS认证(中文版)_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260902/C3134474D85296A0288B6311C37F2337.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260902/C3134474D85296A0288B6311C37F2337.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "全量通用_IATF16949_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/95BB0AD75C7D7B717AC115C90BADF673.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/95BB0AD75C7D7B717AC115C90BADF673.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "全量通用_ISO9001_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/83D4F29933470E7886755CF487AA910A.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/83D4F29933470E7886755CF487AA910A.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": "全量通用_ISO14001_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/79A0022655DC0F9B3665393A53ECD134.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/79A0022655DC0F9B3665393A53ECD134.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      },
+      {
+        "fileName": "半导体元件指定封装适用_REACH认证(中文版)_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250227/82D54F8424AAEEED88F8FF9DCB0128DD.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250227/82D54F8424AAEEED88F8FF9DCB0128DD.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/4"
+      },
+      {
+        "fileName": "半导体器件指定封装适用_REACH认证(英文版)_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250227/60E68256FB016D9589576586646ECD3F.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250227/60E68256FB016D9589576586646ECD3F.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/5"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C347476",
+    "mpn": "AO3401A",
+    "brand": "UMW(友台半导体)",
+    "package": "SOT-23",
+    "stock": 1358555,
+    "detail": "https://item.szlcsc.com/324136.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "30V",
+      "连续漏极电流(Id)": "4.2A",
+      "导通电阻(RDS(on))": "50mΩ@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj1798975.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20251224/373C5E6D175E634AE975FCA08F44600C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20251224/373C5E6D175E634AE975FCA08F44600C.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "指定封装_ROHS认证_UMW(友台半导体).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260803/D05A406E45ED2E5352D1A56B3A913B33.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260803/D05A406E45ED2E5352D1A56B3A913B33.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "SOT223封装适用_REACH认证(英文版)_UMW(友台半导体).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20241018/81B1AD63E669D41F23FEA533635B20D0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20241018/81B1AD63E669D41F23FEA533635B20D0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "SOT223封装适用_HF(无卤素)认证(英文版)_UMW(友台半导体).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20241018/BFB45920CEE75B0842590D8AD601B560.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20241018/BFB45920CEE75B0842590D8AD601B560.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": "指定封装适用_ROHS认证(英文版)_UMW(友台半导体).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250306/3E576B6E014946D9DCC3539DBA19E50B.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250306/3E576B6E014946D9DCC3539DBA19E50B.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      },
+      {
+        "fileName": "如文件列表_RoHS认证(英文版)_UMW(友台半导体).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20240124/B510D5B713FAD84E0FD45DBFFB1DAF71.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20240124/B510D5B713FAD84E0FD45DBFFB1DAF71.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/4"
+      },
+      {
+        "fileName": "如文件列表_RoHS认证(英文版)_UMW(友台半导体).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250625/1387252CDAAAE06B2A7AE21C99953C0F.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250625/1387252CDAAAE06B2A7AE21C99953C0F.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/5"
+      },
+      {
+        "fileName": "如文件列表_REACH认证(英文版)_UMW(友台半导体).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250625/DE4BA1607983D115C31B18A497E99DBC.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250625/DE4BA1607983D115C31B18A497E99DBC.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/6"
+      },
+      {
+        "fileName": "如文件列表_HF(无卤素)认证(英文版)_UMW(友台半导体).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250625/9ACF626AB096558BFCEE7BDC905161FE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250625/9ACF626AB096558BFCEE7BDC905161FE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/7"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C15903",
+    "mpn": "CJ3407",
+    "brand": "CJ(江苏长电/长晶)",
+    "package": "SOT-23",
+    "stock": 100427,
+    "detail": "https://item.szlcsc.com/16585.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "30V",
+      "连续漏极电流(Id)": "4.1A",
+      "导通电阻(RDS(on))": "87mΩ@4.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj343896",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20130726/1457706626832.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20130726/1457706626832.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "全量通用_IATF16949_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/95BB0AD75C7D7B717AC115C90BADF673.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/95BB0AD75C7D7B717AC115C90BADF673.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "全量通用_ISO9001_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/83D4F29933470E7886755CF487AA910A.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/83D4F29933470E7886755CF487AA910A.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "全量通用_ISO14001_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/79A0022655DC0F9B3665393A53ECD134.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/79A0022655DC0F9B3665393A53ECD134.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": "半导体元件指定封装适用_REACH认证(中文版)_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250227/82D54F8424AAEEED88F8FF9DCB0128DD.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250227/82D54F8424AAEEED88F8FF9DCB0128DD.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      },
+      {
+        "fileName": "半导体器件指定封装适用_REACH认证(英文版)_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250227/60E68256FB016D9589576586646ECD3F.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250227/60E68256FB016D9589576586646ECD3F.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/4"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C8549",
+    "mpn": "CJ2305",
+    "brand": "CJ(江苏长电/长晶)",
+    "package": "SOT-23",
+    "stock": 318733,
+    "detail": "https://item.szlcsc.com/9044.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "12V",
+      "连续漏极电流(Id)": "4.1A",
+      "导通电阻(RDS(on))": "90mΩ@1.8V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj122634",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20161104/1478252660068.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20161104/1478252660068.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "全量通用_IATF16949_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/95BB0AD75C7D7B717AC115C90BADF673.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/95BB0AD75C7D7B717AC115C90BADF673.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "全量通用_ISO9001_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/83D4F29933470E7886755CF487AA910A.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/83D4F29933470E7886755CF487AA910A.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "全量通用_ISO14001_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/79A0022655DC0F9B3665393A53ECD134.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/79A0022655DC0F9B3665393A53ECD134.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": "半导体元件指定封装适用_REACH认证(中文版)_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250227/82D54F8424AAEEED88F8FF9DCB0128DD.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250227/82D54F8424AAEEED88F8FF9DCB0128DD.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      },
+      {
+        "fileName": "半导体器件指定封装适用_REACH认证(英文版)_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250227/60E68256FB016D9589576586646ECD3F.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250227/60E68256FB016D9589576586646ECD3F.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/4"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C727156",
+    "mpn": "AO3401",
+    "brand": "TWGMC(迪嘉)",
+    "package": "SOT-23",
+    "stock": 453784,
+    "detail": "https://item.szlcsc.com/774261.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "30V",
+      "连续漏极电流(Id)": "4.2A",
+      "导通电阻(RDS(on))": "65mΩ@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj191693",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20200827/C727156_6E081BBEEFBC6B8FEE164CB196B0AF30.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20200827/C727156_6E081BBEEFBC6B8FEE164CB196B0AF30.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "晶体管_ROHS认证(英文版)_TWGMC(台湾迪嘉).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250210/0F83B4B05154467ABE16F16E5B291C62.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250210/0F83B4B05154467ABE16F16E5B291C62.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C2891731",
+    "mpn": "SI2301",
+    "brand": "YONGYUTAI(永裕泰)",
+    "package": "SOT-23",
+    "stock": 403671,
+    "detail": "https://item.szlcsc.com/3119650.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "20V",
+      "连续漏极电流(Id)": "2.2A",
+      "导通电阻(RDS(on))": "120mΩ@4.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj137843",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20210901/BD7F488CADB80954861F21BEE026F08A.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20210901/BD7F488CADB80954861F21BEE026F08A.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "指定封装适用_REACH认证_KUU.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250304/4AE67C10EB91C82A14B794301CBAF4DB.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250304/4AE67C10EB91C82A14B794301CBAF4DB.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "指定封装适用_ROHS认证(英文版)_KUU.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250304/2FE99E957669D747AFFC29CCC3021A26.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250304/2FE99E957669D747AFFC29CCC3021A26.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C181091",
+    "mpn": "AO3401",
+    "brand": "HKT(合科泰)",
+    "package": "SOT-23",
+    "stock": 200833,
+    "detail": "https://item.szlcsc.com/192488.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "30V",
+      "连续漏极电流(Id)": "4.2A",
+      "导通电阻(RDS(on))": "75mΩ@4.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj183157",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20180131/C181091_15173931948391329220.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20180131/C181091_15173931948391329220.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "如文件列表_RoHS认证(英文版)_Hottech(合科泰).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250711/628E1558D25CE92B45F380133E1D9D30.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250711/628E1558D25CE92B45F380133E1D9D30.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "二极管和晶体管_ROHS认证(英文版)_Hottech(合科泰).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250208/8FD98E9F88FE73AD9E7398B57E091DE6.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250208/8FD98E9F88FE73AD9E7398B57E091DE6.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "二极管、晶体管_REACH认证(英文版)_Hottech(合科泰).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250208/09DEB4BAA015ECD4A4036F56526AFE3F.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250208/09DEB4BAA015ECD4A4036F56526AFE3F.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C7420349",
+    "mpn": "HL3401A",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-23",
+    "stock": 278835,
+    "detail": "https://item.szlcsc.com/8397171.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "30V",
+      "连续漏极电流(Id)": "4.2A",
+      "导通电阻(RDS(on))": "50mΩ@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "HL3401A_Rev2.0.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250624/AD29C99BECF49C4DD8A9A0DB4D02A5CD.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250624/AD29C99BECF49C4DD8A9A0DB4D02A5CD.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/3"
+      },
+      {
+        "fileName": "指定封装适用_ROHS认证_宏嘉诚.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250818/61DB718E5DCBA4801BEB962A45B552E7.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250818/61DB718E5DCBA4801BEB962A45B552E7.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/4"
+      },
+      {
+        "fileName": "指定封装适用_REACH认证_宏嘉诚.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250818/7728E3F8E4E37F95FFA97525B5FBEA23.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250818/7728E3F8E4E37F95FFA97525B5FBEA23.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/5"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C54795811",
+    "mpn": "BSS84K",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-23",
+    "stock": 217952,
+    "detail": "https://item.szlcsc.com/58234773.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "60V",
+      "连续漏极电流(Id)": "170mA",
+      "导通电阻(RDS(on))": "3.6Ω@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "BSS84K_Rev1.0.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260723/FA6B833C1A05281894FAA7EC28A4F701.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260723/FA6B833C1A05281894FAA7EC28A4F701.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C28646264",
+    "mpn": "HL6042",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-23",
+    "stock": 230149,
+    "detail": "https://item.szlcsc.com/30381010.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "20V",
+      "连续漏极电流(Id)": "5A",
+      "导通电阻(RDS(on))": "43mΩ@4.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "HL6042_Rev2.0.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250624/CA96AC23FC35E5E54FF9BEF5A5E61243.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250624/CA96AC23FC35E5E54FF9BEF5A5E61243.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C22469449",
+    "mpn": "HL3401",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-23",
+    "stock": 75620,
+    "detail": "https://item.szlcsc.com/24180420.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "30V",
+      "连续漏极电流(Id)": "4.4A",
+      "导通电阻(RDS(on))": "45.5mΩ@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "HL3401_Rev2.0.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250624/FBC7243FD2788DB67D8EAA30B913A270.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250624/FBC7243FD2788DB67D8EAA30B913A270.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C13799",
+    "mpn": "CJ3401",
+    "brand": "CJ(江苏长电/长晶)",
+    "package": "SOT-23",
+    "stock": 104086,
+    "detail": "https://item.szlcsc.com/14454.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "30V",
+      "连续漏极电流(Id)": "4.2A",
+      "导通电阻(RDS(on))": "65mΩ@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj270048",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20140815/1457707217656.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20140815/1457707217656.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "全量通用_IATF16949_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/95BB0AD75C7D7B717AC115C90BADF673.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/95BB0AD75C7D7B717AC115C90BADF673.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "全量通用_ISO9001_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/83D4F29933470E7886755CF487AA910A.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/83D4F29933470E7886755CF487AA910A.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "全量通用_ISO14001_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/79A0022655DC0F9B3665393A53ECD134.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/79A0022655DC0F9B3665393A53ECD134.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": "文件列表所示_ROHS认证_ CJ(江苏长电/长晶)+VBsemi(微碧半导体).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20251114/72D42BD278C621F8B8463A86BD27004A.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20251114/72D42BD278C621F8B8463A86BD27004A.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      },
+      {
+        "fileName": "半导体元件指定封装适用_REACH认证(中文版)_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250227/82D54F8424AAEEED88F8FF9DCB0128DD.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250227/82D54F8424AAEEED88F8FF9DCB0128DD.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/4"
+      },
+      {
+        "fileName": "半导体器件指定封装适用_REACH认证(英文版)_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250227/60E68256FB016D9589576586646ECD3F.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250227/60E68256FB016D9589576586646ECD3F.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/5"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C28646263",
+    "mpn": "HL2309",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-23",
+    "stock": 150054,
+    "detail": "https://item.szlcsc.com/30381009.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "60V",
+      "连续漏极电流(Id)": "1.25A",
+      "导通电阻(RDS(on))": "275mΩ@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj1864410.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260427/764040706839AD5149F9C1FFF73E0BCF.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260427/764040706839AD5149F9C1FFF73E0BCF.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C7420344",
+    "mpn": "HL2301A",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-23",
+    "stock": 86994,
+    "detail": "https://item.szlcsc.com/8397166.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "20V",
+      "连续漏极电流(Id)": "2.3A",
+      "导通电阻(RDS(on))": "90mΩ@4.5V；110mΩ@2.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "HL2301A_Rev2.0.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250624/FB08667861B8B641F9E05220EEA35B78.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250624/FB08667861B8B641F9E05220EEA35B78.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C28646270",
+    "mpn": "HL3415A",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-23",
+    "stock": 104699,
+    "detail": "https://item.szlcsc.com/30381016.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "20V",
+      "连续漏极电流(Id)": "5.6A",
+      "导通电阻(RDS(on))": "31mΩ@4.5V；41mΩ@2.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj1797700.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20251222/6F1D0399124E82F3CD00C1A2F35B2175.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20251222/6F1D0399124E82F3CD00C1A2F35B2175.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C148357",
+    "mpn": "WST4041",
+    "brand": "WINSOK(微硕)",
+    "package": "SOT-23-3L",
+    "stock": 65719,
+    "detail": "https://item.szlcsc.com/159690.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "40V",
+      "连续漏极电流(Id)": "6A",
+      "导通电阻(RDS(on))": "58mΩ@4.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj43360",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20171122/C148357_15113333715721134004.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20171122/C148357_15113333715721134004.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "指定封装适用_ROHS认证(英文版)_WINSOK(微硕).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250121/3DA9A2897780908819067A20EF9E9792.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250121/3DA9A2897780908819067A20EF9E9792.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C50327547",
+    "mpn": "HD304P140S",
+    "brand": "R+O(宏嘉诚)",
+    "package": "PDFN-8L(3x3)",
+    "stock": 75518,
+    "detail": "https://item.szlcsc.com/52927257.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "40V",
+      "连续漏极电流(Id)": "50A",
+      "导通电阻(RDS(on))": "14mΩ@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj1777178.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20251021/1E2F4580DF31D663A6506D9E5B649109.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20251021/1E2F4580DF31D663A6506D9E5B649109.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C28646269",
+    "mpn": "HL3407A",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-23",
+    "stock": 69579,
+    "detail": "https://item.szlcsc.com/30381015.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "30V",
+      "连续漏极电流(Id)": "4.1A",
+      "导通电阻(RDS(on))": "40mΩ@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "HL3407A_Rev2.0.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250627/C6644FDB2DD0D7F1420F626AF38A96D7.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250627/C6644FDB2DD0D7F1420F626AF38A96D7.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C114481",
+    "mpn": "BSS84",
+    "brand": "CJ(江苏长电/长晶)",
+    "package": "SOT-23",
+    "stock": 137645,
+    "detail": "https://item.szlcsc.com/115723.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "50V",
+      "连续漏极电流(Id)": "130mA",
+      "导通电阻(RDS(on))": "4.5Ω@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj343050",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20170620/1497944770944.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20170620/1497944770944.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "全量通用_IATF16949_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/95BB0AD75C7D7B717AC115C90BADF673.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/95BB0AD75C7D7B717AC115C90BADF673.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "全量通用_ISO9001_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/83D4F29933470E7886755CF487AA910A.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/83D4F29933470E7886755CF487AA910A.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "全量通用_ISO14001_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260224/79A0022655DC0F9B3665393A53ECD134.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260224/79A0022655DC0F9B3665393A53ECD134.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": "半导体元件指定封装适用_REACH认证(中文版)_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250227/82D54F8424AAEEED88F8FF9DCB0128DD.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250227/82D54F8424AAEEED88F8FF9DCB0128DD.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      },
+      {
+        "fileName": "半导体器件指定封装适用_REACH认证(英文版)_CJ(江苏长电/长晶).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250227/60E68256FB016D9589576586646ECD3F.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250227/60E68256FB016D9589576586646ECD3F.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/4"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C53155117",
+    "mpn": "HL3139KDA",
+    "brand": "R+O(宏嘉诚)",
+    "package": "DFN1006-3L",
+    "stock": 37618,
+    "detail": "https://item.szlcsc.com/56159045.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "20V",
+      "连续漏极电流(Id)": "650mA",
+      "导通电阻(RDS(on))": "300mΩ@4.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj1797703.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20251222/9863C8D1EB14666103D67106E59A315C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20251222/9863C8D1EB14666103D67106E59A315C.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C48971735",
+    "mpn": "HT304P880S",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-23",
+    "stock": 92346,
+    "detail": "https://item.szlcsc.com/51299483.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "40V",
+      "连续漏极电流(Id)": "3A",
+      "导通电阻(RDS(on))": "63mΩ@10V；75mΩ@4.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "HT304P880S_Rev1.0.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250520/8BA1A2695DE1739EEA326FA200A2DF67.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250520/8BA1A2695DE1739EEA326FA200A2DF67.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C49066900",
+    "mpn": "HT03P700S",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-223",
+    "stock": 24022,
+    "detail": "https://item.szlcsc.com/51438096.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "30V",
+      "连续漏极电流(Id)": "6A",
+      "导通电阻(RDS(on))": "37mΩ@10V；56mΩ@4.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "HT03P700S_Rev1.0.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250604/E2FB2D2292F59AEC20492F3598E9FD2F.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250604/E2FB2D2292F59AEC20492F3598E9FD2F.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C7420345",
+    "mpn": "HL2303",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-23",
+    "stock": 355200,
+    "detail": "https://item.szlcsc.com/8397167.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "30V",
+      "连续漏极电流(Id)": "1.9A",
+      "导通电阻(RDS(on))": "75mΩ@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "HL2303_Rev2.0.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250624/6F78498A30CAA6A575CB45C97A38FBE4.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250624/6F78498A30CAA6A575CB45C97A38FBE4.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C28646261",
+    "mpn": "HL2305",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-23",
+    "stock": 144405,
+    "detail": "https://item.szlcsc.com/30381007.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "12V",
+      "连续漏极电流(Id)": "3.6A",
+      "导通电阻(RDS(on))": "26mΩ@4.5V；40mΩ@2.5V；52mΩ@1.8V"
+    },
+    "datasheets": [
+      {
+        "fileName": "HL2305_Rev2.0.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250624/AFBB4A6EE9B0D291C8E000A1746F3FA1.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250624/AFBB4A6EE9B0D291C8E000A1746F3FA1.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C54795750",
+    "mpn": "HL2309A",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-23",
+    "stock": 19064,
+    "detail": "https://item.szlcsc.com/58234762.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "60V",
+      "连续漏极电流(Id)": "2A",
+      "导通电阻(RDS(on))": "170mΩ@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "HL2309A_Rev1.0.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260415/2FB09421EA4B11214CBED5AB1F6101AC.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260415/2FB09421EA4B11214CBED5AB1F6101AC.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C49066909",
+    "mpn": "HT06P460S",
+    "brand": "R+O(宏嘉诚)",
+    "package": "SOT-223",
+    "stock": 3543,
+    "detail": "https://item.szlcsc.com/51438105.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "60V",
+      "连续漏极电流(Id)": "8A",
+      "导通电阻(RDS(on))": "26mΩ@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "HT06P460S_Rev1.0.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250604/5FDB9FB437AAFB35C2D376693A8D6BD5.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250604/5FDB9FB437AAFB35C2D376693A8D6BD5.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "整流二极管指定封装原材料适用_ROHS认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/3E1A7A41C31F5E96A3FB5B36CFB60E28.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/0"
+      },
+      {
+        "fileName": "整流二极管指定封装原材料适用_REACH认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260731/7FB1AAFF37F904284FC6576DEBF5A57C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/1"
+      },
+      {
+        "fileName": "肖特基二极管指定封装系列原材料适用_HF(无卤素)认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260323/1047ABBB0FA10C7E0FF662CE5F3D39B0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/2"
+      },
+      {
+        "fileName": "肖特基二极管指定封装适用_TSCA认证(英文版)_R+O(宏嘉诚).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260104/8CEE5C4ED08C242027F38CF39BA0FDCE.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C916399",
+    "mpn": "JSM2301S",
+    "brand": "JSMSEMI(杰盛微)",
+    "package": "SOT-23",
+    "stock": 841878,
+    "detail": "https://item.szlcsc.com/990895.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "20V",
+      "连续漏极电流(Id)": "2.8A",
+      "导通电阻(RDS(on))": "135mΩ@4.5V；185mΩ@2.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "JSM2301S SOT23_扫描版.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260703/4DA0E645C6D947E8A2E52576B73AE220.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260703/4DA0E645C6D947E8A2E52576B73AE220.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "半导体化学物质原材料适用_ROHS认证(中文版)_JSMSEMI(杰盛微).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260810/D637F756A4CDECAF226C60F0B4F83D55.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260810/D637F756A4CDECAF226C60F0B4F83D55.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "半导体化学物质原材料适用_ROHS认证(英文版)_JSMSEMI(杰盛微).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260810/48837ED07ED115703A794B6C323A3F89.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260810/48837ED07ED115703A794B6C323A3F89.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "半导体化学物质原材料适用_ROHS认证(中文版)_JSMSEMI(杰盛微).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260810/12763FB3CED84D6AB1B23121D6A58C8B.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260810/12763FB3CED84D6AB1B23121D6A58C8B.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": "指定封装半导体化学物质原材料适用_ROHS认证(英文版)_JSMSEMI(杰盛微).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260810/A6F6B8F08DB3375773F8F2FF5CE77B1B.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260810/A6F6B8F08DB3375773F8F2FF5CE77B1B.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      },
+      {
+        "fileName": "半导体化学物质原材料适用_REACH认证(中文版)_JSMSEMI(杰盛微).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260810/9FB1BFFC7F29873C749347D136289205.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260810/9FB1BFFC7F29873C749347D136289205.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/4"
+      },
+      {
+        "fileName": "半导体化学物质原材料适用_REACH认证(英文版)_JSMSEMI(杰盛微).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260810/9FB4D1EF1DD6A0D87138E1278191BA1C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260810/9FB4D1EF1DD6A0D87138E1278191BA1C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/5"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C4748724",
+    "mpn": "AO3401-ED",
+    "brand": "HXY MOSFET(华轩阳电子)",
+    "package": "SOT-23",
+    "stock": 208319,
+    "detail": "https://item.szlcsc.com/5320767.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "20V",
+      "连续漏极电流(Id)": "3A",
+      "导通电阻(RDS(on))": "100mΩ@4.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj1876725.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260612/918545587F11DBD1AA3EC9C061962B75.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260612/918545587F11DBD1AA3EC9C061962B75.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C347482",
+    "mpn": "SI2301A",
+    "brand": "UMW(友台半导体)",
+    "package": "SOT-23",
+    "stock": 141142,
+    "detail": "https://item.szlcsc.com/324142.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "20V",
+      "连续漏极电流(Id)": "2.8A",
+      "导通电阻(RDS(on))": "90mΩ@2.5V；65mΩ@4.5V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj1798980.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20251224/122D887A7EF4BC5384ADF12ECD1CA760.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20251224/122D887A7EF4BC5384ADF12ECD1CA760.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "SOT223封装适用_REACH认证(英文版)_UMW(友台半导体).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20241018/81B1AD63E669D41F23FEA533635B20D0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20241018/81B1AD63E669D41F23FEA533635B20D0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "SOT223封装适用_HF(无卤素)认证(英文版)_UMW(友台半导体).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20241018/BFB45920CEE75B0842590D8AD601B560.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20241018/BFB45920CEE75B0842590D8AD601B560.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "指定封装适用_ROHS认证(英文版)_UMW(友台半导体).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250306/3E576B6E014946D9DCC3539DBA19E50B.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250306/3E576B6E014946D9DCC3539DBA19E50B.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": "如文件列表_RoHS认证(英文版)_UMW(友台半导体).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20240124/B510D5B713FAD84E0FD45DBFFB1DAF71.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20240124/B510D5B713FAD84E0FD45DBFFB1DAF71.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C181093",
+    "mpn": "AO3407",
+    "brand": "HKT(合科泰)",
+    "package": "SOT-23",
+    "stock": 92735,
+    "detail": "https://item.szlcsc.com/192490.html",
+    "parameters": {
+      "数量": "1个P沟道",
+      "漏源电压(Vdss)": "30V",
+      "连续漏极电流(Id)": "4.1A",
+      "导通电阻(RDS(on))": "60mΩ@10V"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj334773",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20180131/C181093_15173931958531329222.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20180131/C181093_15173931958531329222.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "二极管和晶体管_ROHS认证(英文版)_Hottech(合科泰).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250208/8FD98E9F88FE73AD9E7398B57E091DE6.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250208/8FD98E9F88FE73AD9E7398B57E091DE6.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "二极管、晶体管_REACH认证(英文版)_Hottech(合科泰).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250208/09DEB4BAA015ECD4A4036F56526AFE3F.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250208/09DEB4BAA015ECD4A4036F56526AFE3F.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": null,
+      "structured_evidence_path": null,
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  }
+]

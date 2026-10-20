@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-20",
+  "scope": "final mutation round, before independent review",
+  "receipts": [
+    {
+      "label": "node-maintained-tests",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "c59c52",
+        "wall_time_seconds": 3.5244522,
+        "exit_code": 0,
+        "original_token_count": 969,
+        "output": "✔ validates all batch identifiers before execution and deduplicates aliases (1.5255ms)\n✔ rejects malformed requests and options instead of silently ignoring them (0.809ms)\n✔ detail identity must match the requested exact C-number with MPN and brand (0.3029ms)\n✔ tool errors and unexpected content cannot be reported as observed data (0.118ms)\n✔ extracts only listing identities, with deduplication and honest empty status (0.1178ms)\n✔ datasheet retrieval is only an unverified link; absence and unknown formats stay explicit (0.1537ms)\n✔ evidence metadata cannot label overseas responses as domestic or document-verified (0.2133ms)\n✔ real row: identity, domestic productId URL, exact stock source and structured parameters (2.6288ms)\n✔ real hosted files: preserve filename, source index, all documents and source order (0.341ms)\n✔ real X7R/X7S family ambiguity supports structured X7R without an actual conflict (0.259ms)\n✔ missing/malformed records do not invent stock, identity, documents or parameters (0.3124ms)\n✔ zero stock survives; invalid stock and product identifiers cannot turn into facts or URLs (0.234ms)\n✔ relative, absolute and protocol-relative attachment URLs retain the correct host (0.3165ms)\n✔ unsafe schemes, disguised controls, malformed authorities and credentials are rejected with evidence retained (0.9622ms)\n✔ missing fileUrl does not silently promote linkAddress or discard filename evidence (0.1606ms)\n✔ actual conflict requires the filename set to exclude the structured dielectric (0.2836ms)\n✔ F3: X7R/X5R family supports structured X5R without a false conflict (0.2513ms)\n✔ filename tokens cover every comparable class including C0G/COG and NP0/NPO (0.2832ms)\n✔ O/0 spelling variants compare consistently while retaining filename tokens (0.2364ms)\n✔ expanded dielectric grammar still excludes tokens embedded in complete MPNs (0.2518ms)\n✔ unknown structured values with multiple filename classes remain unknown and ambiguous (0.3832ms)\n✔ screening matches normalized structured values but requires filename evidence (0.1539ms)\n✔ only certificate filename tokens are signals; no specs or version are inferred (0.1504ms)\n✔ multiple datasheets and other document types preserve classification and original indices (0.156ms)\n✔ structured unknown parameters survive without fabrication, mutation or prototype pollution (0.3123ms)\n✔ category discovery needs no keyword; keyword route remains optional (3.2932ms)\n✔ encodes repeated value@field pairs once, matching browser capture (0.6674ms)\n✔ uses per-catalog IDs; quantities, resolution and sample-rate remain distinct (0.9616ms)\n✔ rejects guessed fields/values, wrong category and top-level field misuse (1.9005ms)\n✔ resistor type/labels and LDO output channel use the verified field route (1.6493ms)\n✔ validates malformed CLI before networking and permits facets discovery (0.2204ms)\n✔ exposes productId links, structured parameters and relative datasheet URL (0.6766ms)\n✔ missing structure cannot masquerade as an empty result (0.4666ms)\n✔ search validates transport, business status, JSON and schema (18.3767ms)\n✔ existing evidence is refused before a query or initial delay (53.9864ms)\n✔ a saved live facet receipt enables newly observed values without changing bundled metadata (1.7004ms)\n✔ facet receipt import rejects wrong catalog, unsuccessful status, source and malformed metadata (3.286ms)\n✔ known-catalog top-level selectors reject unknown values and comma lists before networking (3.081ms)\n✔ transport and parse errors retain observed context, status and raw evidence (1.1859ms)\n✔ CLI failure receipts preserve HTTP, business, structure, identity and missing-facet responses (3092.1711ms)\nℹ tests 40\nℹ suites 0\nℹ pass 40\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 3274.9188\n"
+      }
+    },
+    {
+      "label": "python-harness",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "5b9e74",
+        "wall_time_seconds": 0.2794762,
+        "exit_code": 0,
+        "original_token_count": 259,
+        "output": "test_failed_command_never_counts_as_successful_core_read (test_runner.RunnerEvidenceTests.test_failed_command_never_counts_as_successful_core_read) ... ok\r\ntest_header_alone_in_unrelated_read_does_not_prove_invocation (test_runner.RunnerEvidenceTests.test_header_alone_in_unrelated_read_does_not_prove_invocation) ... ok\r\ntest_json_filter_metadata_change_is_runtime_drift (test_runner.RunnerEvidenceTests.test_json_filter_metadata_change_is_runtime_drift) ... ok\r\ntest_known_sandbox_helper_error_is_environment_not_a_read (test_runner.RunnerEvidenceTests.test_known_sandbox_helper_error_is_environment_not_a_read) ... ok\r\ntest_reference_change_is_drift_even_with_unchanged_entrypoint (test_runner.RunnerEvidenceTests.test_reference_change_is_drift_even_with_unchanged_entrypoint) ... ok\r\ntest_script_change_invalidates_runtime_fingerprint (test_runner.RunnerEvidenceTests.test_script_change_invalidates_runtime_fingerprint) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 6 tests in 0.018s\r\n\r\nOK\r\n"
+      }
+    },
+    {
+      "label": "structure-validator",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "c60910",
+        "wall_time_seconds": 0.1763725,
+        "exit_code": 0,
+        "original_token_count": 33,
+        "output": "{\r\n  \"version\": \"1.5.0\",\r\n  \"runtime_references\": 16,\r\n  \"valid_internal_links\": 33,\r\n  \"entrypoint_words\": 858,\r\n  \"cases\": 11\r\n}\r\n"
+      }
+    },
+    {
+      "label": "official-skill-validator",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "a9dd57",
+        "wall_time_seconds": 0.1699736,
+        "exit_code": 0,
+        "original_token_count": 5,
+        "output": "Skill is valid!\r\n"
+      }
+    },
+    {
+      "label": "mcp-protocol-check",
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "26b7ea",
+        "wall_time_seconds": 0.5237648,
+        "exit_code": 0,
+        "original_token_count": 506,
+        "output": "[lcsc-mcp] Server started via stdio\n{\n  \"schema_version\": 1,\n  \"action\": \"check\",\n  \"started_at_utc\": \"2026-10-20T03:05:06.796Z\",\n  \"source\": {\n    \"server_root\": \"C:\\\\Users\\\\Admin\\\\Documents\\\\Codex\\\\2026-10-16\\\\d\\\\work\\\\lcsc-mcp-server-node\",\n    \"package_version\": \"0.1.0\",\n    \"sdk_version\": \"1.29.0\",\n    \"node_version\": \"v24.22.0\",\n    \"entrypoint_sha256\": \"5000101622180ab2efe155b3f2a4fababf52c7692c6da0806d814e518eb7a49e\",\n    \"package_lock_sha256\": \"9280466713f7be8c219d602e2b8886b79c8dac2f73b6c392790b564c89c0c740\"\n  },\n  \"execution\": {\n    \"transport\": \"stdio\",\n    \"serialized\": true,\n    \"initial_query_delay_ms\": 3000,\n    \"upstream_headers_timeout_ms\": 15000,\n    \"max_retries\": 1,\n    \"min_interval_ms\": 3000,\n    \"tool_timeout_ms\": 90000\n  },\n  \"limits\": {\n    \"source_region\": \"overseas JLCPCB search / international LCSC detail; not domestic szlcsc procurement data\",\n    \"domestic_or_mainland_filter_applied\": false,\n    \"currency\": \"raw adapter display only; search hardcodes $ and detail may default to $; not verified CNY or ISO currency\",\n    \"stock\": \"reported only; upstream adapter can coerce missing stock to zero\",\n    \"minimum_order\": \"raw 最小起订 uses minPacketNumber; verify MOQ and order multiple separately on domestic storefront\",\n    \"freshness\": \"observation timestamp is not upstream fetched-at; adapter has an unlabelled one-hour in-process cache\",\n    \"manufacturer_gate\": \"not performed; retrieved links and marketplace parameters do not validate electrical fit or latest documents\",\n    \"upstream_contract\": \"community adapter uses undocumented endpoints and text output; format checks do not verify upstream business status or completeness\"\n  },\n  \"calls\": [],\n  \"server\": {\n    \"name\": \"lcsc-component-library\",\n    \"version\": \"0.1.0\"\n  },\n  \"tools\": [\n    \"lcsc_search\",\n    \"lcsc_detail\",\n    \"lcsc_datasheet\"\n  ],\n  \"completed_at_utc\": \"2026-10-20T03:05:07.070Z\",\n  \"ok\": true,\n  \"ok_meaning\": \"protocol/recognized response only; not a procurement or design approval\"\n}\n"
+      }
+    }
+  ]
+}

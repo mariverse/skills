@@ -6,13 +6,15 @@ The catalog page exposes stable-looking numeric paths such as `/catalog/312.html
 
 ## Endpoint and syntax
 
+For parameter-first selection of MLCC, resistors, MOSFETs, ADCs and LDOs, read [szlcsc parameter encoding and value lists](szlcsc-parameters.md). It supplies the checked per-category `param_*` IDs, blank-keyword examples and document extraction rules.
+
 - Category pages use `https://list.szlcsc.com/catalog/<id>.html`.
 - Category-page queries use `POST https://list.szlcsc.com/category/product`.
 - Keyword/search queries use `POST https://so.szlcsc.com/query/product`.
 - The local dependency-free helper is [scripts/szlcsc-search.mjs](../scripts/szlcsc-search.mjs); it calls the domestic endpoint directly and does not require the community MCP checkout or MCP SDK.
 - Multiple values observed on the category endpoint use ASCII `$`, not comma. For example: `brandIdFilter: "11714$63$13046$17158"` and `standardFilter: "0402$0603"`.
 - Comma-separated forms returned HTTP 200 and business code 200 but zero records in the tested MLCC replay. Require a non-empty, identity-checked result rather than trusting HTTP success.
-- `国产品牌` observed `brandPlaceFilter: "中国大陆$中国台湾"`; use `brandPlaceFilter: "中国大陆"` for mainland-only preference.
+- `国产品牌` uses `brandOriginFilter: "中国大陆$中国台湾"` on the category page and `brandPlaceFilter: "中国大陆$中国台湾"` on the keyword page. For mainland-only selection, use `brandPlaceFilter: "中国大陆"`; see the 2026-10-20 parameter reference for the separate request paths.
 
 ## Verified special cases
 

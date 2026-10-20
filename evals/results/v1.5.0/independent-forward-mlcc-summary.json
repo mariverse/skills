@@ -1,0 +1,1117 @@
+[
+  {
+    "c": "C88136",
+    "mpn": "0603B104J500NT",
+    "brand": "FH(风华)",
+    "package": "0603",
+    "stock": 1311115,
+    "detail": "https://item.szlcsc.com/89314.html",
+    "parameters": {
+      "容值": "100nF",
+      "精度": "±5%",
+      "额定电压": "50V",
+      "温度系数": "X7R"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj1946456.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260730/02F3503A6D76391150EDFB346112EFA5.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260730/02F3503A6D76391150EDFB346112EFA5.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "贴片电容(MLCC)_ROHS认证@@TSCA认证@@REACH认证@@HF (无卤素)认证_ FH(风华).zip",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260410/37076E8496CE3C78BCBAAFC84FDB7001.zip",
+        "raw_file_url": "/upload/public/pdf/source/20260410/37076E8496CE3C78BCBAAFC84FDB7001.zip",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/0"
+      },
+      {
+        "fileName": "贴片电容(MLCC)_ROHS认证(英文版)_FH(风华).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231123/FBA300D05E5E4780E1D95D698C84F37D.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231123/FBA300D05E5E4780E1D95D698C84F37D.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/1"
+      },
+      {
+        "fileName": "贴片电容_TSCA认证_FH(风华).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231123/23F9F2C3A5416D5E676BF9D6C4A6ACA3.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231123/23F9F2C3A5416D5E676BF9D6C4A6ACA3.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/2"
+      },
+      {
+        "fileName": "贴片电容_REACH认证(英文版)_FH(风华).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231123/73BCA3E5A3772CEA418EDD6B0A35E252.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231123/73BCA3E5A3772CEA418EDD6B0A35E252.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/3"
+      },
+      {
+        "fileName": "贴片电容器_HF(无卤素)认证(英文版)_FH(风华).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231123/2F03A352AE9BF342C432D57DFC7C2EB5.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231123/2F03A352AE9BF342C432D57DFC7C2EB5.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/4"
+      },
+      {
+        "fileName": "片式陶瓷电容器_MSDS认证(中文版)_FH(风华).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250514/2F6B21D1FF145731E6E0A52729D084F0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250514/2F6B21D1FF145731E6E0A52729D084F0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/5"
+      },
+      {
+        "fileName": "ROHS认证_贴片电容(MLCC)全系列通用_FH(风华).zip",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250514/3C76E3764B9AA9A920CDE5F2164E4F9D.zip",
+        "raw_file_url": "/upload/public/pdf/source/20250514/3C76E3764B9AA9A920CDE5F2164E4F9D.zip",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/6"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": "X7R",
+      "structured_evidence_path": "/paramLinkedMap/温度系数",
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [
+        "structured"
+      ],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C282518",
+    "mpn": "TCC0603X7R104J500CT",
+    "brand": "CCTC(三环)",
+    "package": "0603",
+    "stock": 19711,
+    "detail": "https://item.szlcsc.com/268638.html",
+    "parameters": {
+      "容值": "100nF",
+      "精度": "±5%",
+      "额定电压": "50V",
+      "温度系数": "X7R"
+    },
+    "datasheets": [
+      {
+        "fileName": "2025版--三环电容通用产品承认书.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250930/B0241BFA3407E11297D5699815C0E3D0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250930/B0241BFA3407E11297D5699815C0E3D0.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "贴片电容(MLCC)_ROHS认证_ CCTC(三环).rar",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260626/62A4611B21A4120135876FCA9B9265AB.rar",
+        "raw_file_url": "/upload/public/pdf/source/20260626/62A4611B21A4120135876FCA9B9265AB.rar",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": " 贴片电容(MLCC)全量通用_MSDS认证_CCTC(三环).rar",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250626/78B558CAA78B774FDA3EA4D10BD70F57.rar",
+        "raw_file_url": "/upload/public/pdf/source/20250626/78B558CAA78B774FDA3EA4D10BD70F57.rar",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "贴片电容(MLCC)_REACH认证_CCTC(三环).rar",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260428/480DDA8865C8C4473097D27286FCE134.rar",
+        "raw_file_url": "/upload/public/pdf/source/20260428/480DDA8865C8C4473097D27286FCE134.rar",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": " 贴片电容(MLCC)_REACH认证_CCTC(三环).zip",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260304/29D20C0513726F996D7A89E60557E5B6.zip",
+        "raw_file_url": "/upload/public/pdf/source/20260304/29D20C0513726F996D7A89E60557E5B6.zip",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      },
+      {
+        "fileName": " 贴片电容(MLCC)_ROHS认证@@HF (无卤素)认证_CCTC(三环).rar",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260304/45291758169A609FC2EBFAEE1A3632F4.rar",
+        "raw_file_url": "/upload/public/pdf/source/20260304/45291758169A609FC2EBFAEE1A3632F4.rar",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/4"
+      },
+      {
+        "fileName": "多层陶瓷电容器(COG)_REACH认证(英文版)_CCTC(三环).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231211/C702AB6D6C002530F9ED7E30D39A4CEF.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231211/C702AB6D6C002530F9ED7E30D39A4CEF.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/5"
+      },
+      {
+        "fileName": "多层陶瓷电容器(HQ)_REACH认证(英文版)_CCTC(三环).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231211/24A1B06708CA16440F014E0CE051C5C7.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231211/24A1B06708CA16440F014E0CE051C5C7.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/6"
+      },
+      {
+        "fileName": "多层陶瓷电容器(M3L)_REACH认证(英文版)_CCTC(三环).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231211/2E6C8C1423FA1F6E008505CA74FD9AB2.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231211/2E6C8C1423FA1F6E008505CA74FD9AB2.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/7"
+      },
+      {
+        "fileName": "多层陶瓷电容器(S)_REACH认证(英文版)_CCTC(三环).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231211/47A004EC1214FA76941FC0856B179583.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231211/47A004EC1214FA76941FC0856B179583.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/8"
+      },
+      {
+        "fileName": "多层陶瓷电容器(U2J)_REACH认证(英文版)_CCTC(三环).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231211/8AE1CD8204E8CEAE7ED669ECC6E44539.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231211/8AE1CD8204E8CEAE7ED669ECC6E44539.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/9"
+      },
+      {
+        "fileName": "多层陶瓷电容器(X5P)_REACH认证(英文版)_CCTC(三环).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231211/3AEB405FEAD613256D5E25356F342E95.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231211/3AEB405FEAD613256D5E25356F342E95.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/10"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [
+        "COG",
+        "X5P"
+      ],
+      "evidence": [
+        {
+          "source": "filename",
+          "filename": "多层陶瓷电容器(COG)_REACH认证(英文版)_CCTC(三环).pdf",
+          "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/5/fileName",
+          "values": [
+            "COG"
+          ]
+        },
+        {
+          "source": "filename",
+          "filename": "多层陶瓷电容器(X5P)_REACH认证(英文版)_CCTC(三环).pdf",
+          "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/10/fileName",
+          "values": [
+            "X5P"
+          ]
+        }
+      ],
+      "structured_source": "structured",
+      "structured_value": "X7R",
+      "structured_evidence_path": "/paramLinkedMap/温度系数",
+      "ambiguous": true,
+      "family_ambiguity": true,
+      "fast_screen_supported": false,
+      "fast_screen_status": "conflict",
+      "fast_screen_sources": [
+        "filename",
+        "structured"
+      ],
+      "parameter_conflict": true,
+      "conflict": true,
+      "conflict_reasons": [
+        "structured_parameter_mismatch"
+      ]
+    }
+  },
+  {
+    "c": "C7467151",
+    "mpn": "FCC0603B104J500CT",
+    "brand": "FOJAN(富捷)",
+    "package": "0603",
+    "stock": 29821,
+    "detail": "https://item.szlcsc.com/8513688.html",
+    "parameters": {
+      "容值": "100nF",
+      "精度": "±5%",
+      "额定电压": "50V",
+      "温度系数": "X7R"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj1954137.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260824/C7059AD86670CB03FD643668122C4D10.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260824/C7059AD86670CB03FD643668122C4D10.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "多层片式陶瓷电容器原材料适用_REACH认证(中文版)_FOJAN(富捷).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20261013/47E5021DF596991320CD949EA611B850.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20261013/47E5021DF596991320CD949EA611B850.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "多层片式陶瓷电容器原材料适用_ROHS认证@@HF(无卤素)认证(中文版)_FOJAN(富捷).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20261013/A66FCC92C4625D46D034B2217083B55B.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20261013/A66FCC92C4625D46D034B2217083B55B.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "多层片式陶瓷电容器_REACH认证(中文版)_FOJAN(富捷).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20241011/BCED9ADCA2BBF8480DDC797A3A62A35C.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20241011/BCED9ADCA2BBF8480DDC797A3A62A35C.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": "X7R",
+      "structured_evidence_path": "/paramLinkedMap/温度系数",
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [
+        "structured"
+      ],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C52711266",
+    "mpn": "CGA0603X7R104J160JT",
+    "brand": "HRE(芯声)",
+    "package": "0603",
+    "stock": 11746,
+    "detail": "https://item.szlcsc.com/55588154.html",
+    "parameters": {
+      "容值": "100nF",
+      "精度": "±5%",
+      "额定电压": "16V",
+      "温度系数": "X7R"
+    },
+    "datasheets": [
+      {
+        "fileName": "CGA0603X7R104J160JT.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20251211/8F670FD45C86078E55DD69FC9AD2AEB1.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20251211/8F670FD45C86078E55DD69FC9AD2AEB1.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": "X7R",
+      "structured_evidence_path": "/paramLinkedMap/温度系数",
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [
+        "structured"
+      ],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C36911401",
+    "mpn": "CGA0603X7R104J250JT",
+    "brand": "HRE(芯声)",
+    "package": "0603",
+    "stock": 7598,
+    "detail": "https://item.szlcsc.com/38636289.html",
+    "parameters": {
+      "容值": "100nF",
+      "精度": "±5%",
+      "额定电压": "25V",
+      "温度系数": "X7R"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj1206610.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20240730/E94BAB107EA1F61F507B6AAAE4189F20.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20240730/E94BAB107EA1F61F507B6AAAE4189F20.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "MLCC X7R_X7S系列_RoHS认证@@HF(无卤素)认证(中文版)_HRE(芯声).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250714/90D26F655BD63F35A35A6889DCC10759.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250714/90D26F655BD63F35A35A6889DCC10759.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "多层陶瓷电容器X7R/X7S_REACH认证(英文版)_HRE(芯声).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250714/248AF68A8DE15E201285A5630A3C3E95.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250714/248AF68A8DE15E201285A5630A3C3E95.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [
+        "X7R",
+        "X7S"
+      ],
+      "evidence": [
+        {
+          "source": "filename",
+          "filename": "MLCC X7R_X7S系列_RoHS认证@@HF(无卤素)认证(中文版)_HRE(芯声).pdf",
+          "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0/fileName",
+          "values": [
+            "X7R",
+            "X7S"
+          ]
+        },
+        {
+          "source": "filename",
+          "filename": "多层陶瓷电容器X7R/X7S_REACH认证(英文版)_HRE(芯声).pdf",
+          "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1/fileName",
+          "values": [
+            "X7R",
+            "X7S"
+          ]
+        }
+      ],
+      "structured_source": "structured",
+      "structured_value": "X7R",
+      "structured_evidence_path": "/paramLinkedMap/温度系数",
+      "ambiguous": true,
+      "family_ambiguity": true,
+      "fast_screen_supported": true,
+      "fast_screen_status": "supported",
+      "fast_screen_sources": [
+        "filename",
+        "structured"
+      ],
+      "parameter_conflict": false,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C6119854",
+    "mpn": "CGA0603X7R104J500JT",
+    "brand": "HRE(芯声)",
+    "package": "0603",
+    "stock": 5278,
+    "detail": "https://item.szlcsc.com/7062560.html",
+    "parameters": {
+      "容值": "100nF",
+      "精度": "±5%",
+      "额定电压": "50V",
+      "温度系数": "X7R"
+    },
+    "datasheets": [
+      {
+        "fileName": "CGA0603X7R104J500JT.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250915/D22A7BFAD3673EC1CD179B9489235EAE.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250915/D22A7BFAD3673EC1CD179B9489235EAE.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "MLCC X7R_X7S系列_RoHS认证@@HF(无卤素)认证(中文版)_HRE(芯声).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250714/90D26F655BD63F35A35A6889DCC10759.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250714/90D26F655BD63F35A35A6889DCC10759.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "多层陶瓷电容器X7R/X7S_REACH认证(英文版)_HRE(芯声).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250714/248AF68A8DE15E201285A5630A3C3E95.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250714/248AF68A8DE15E201285A5630A3C3E95.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [
+        "X7R",
+        "X7S"
+      ],
+      "evidence": [
+        {
+          "source": "filename",
+          "filename": "MLCC X7R_X7S系列_RoHS认证@@HF(无卤素)认证(中文版)_HRE(芯声).pdf",
+          "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0/fileName",
+          "values": [
+            "X7R",
+            "X7S"
+          ]
+        },
+        {
+          "source": "filename",
+          "filename": "多层陶瓷电容器X7R/X7S_REACH认证(英文版)_HRE(芯声).pdf",
+          "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1/fileName",
+          "values": [
+            "X7R",
+            "X7S"
+          ]
+        }
+      ],
+      "structured_source": "structured",
+      "structured_value": "X7R",
+      "structured_evidence_path": "/paramLinkedMap/温度系数",
+      "ambiguous": true,
+      "family_ambiguity": true,
+      "fast_screen_supported": true,
+      "fast_screen_status": "supported",
+      "fast_screen_sources": [
+        "filename",
+        "structured"
+      ],
+      "parameter_conflict": false,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C17702748",
+    "mpn": "C0603B104J500NT",
+    "brand": "TORCH(火炬)",
+    "package": "0603",
+    "stock": 59675,
+    "detail": "https://item.szlcsc.com/18841957.html",
+    "parameters": {
+      "容值": "100nF",
+      "精度": "±5%",
+      "额定电压": "50V",
+      "温度系数": "X7R"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj497986.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20230927/0E50D64F4D2F311F509CBC9B8B2C0B7B.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20230927/0E50D64F4D2F311F509CBC9B8B2C0B7B.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "贴片电容(MLCC)_ROHS认证@@HF (无卤素)认证(英文)_TORCH(火炬).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260320/565D928A7CEBA48E09388340300DCF78.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260320/565D928A7CEBA48E09388340300DCF78.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "贴片电容(MLCC)_REACH认证(英文)_TORCH(火炬).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260320/B367772FE01746DFF9471F9E3375EAC6.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260320/B367772FE01746DFF9471F9E3375EAC6.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "多层瓷介电容器_ROHS认证(中文版)_TORCH(火炬).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250210/741BF57382EB094BA0C8502A96F40EB9.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250210/741BF57382EB094BA0C8502A96F40EB9.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": "X7R",
+      "structured_evidence_path": "/paramLinkedMap/温度系数",
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [
+        "structured"
+      ],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C2991729",
+    "mpn": "0603B104J250NT",
+    "brand": "FH(风华)",
+    "package": "0603",
+    "stock": 15508,
+    "detail": "https://item.szlcsc.com/3454296.html",
+    "parameters": {
+      "容值": "100nF",
+      "精度": "±5%",
+      "额定电压": "25V",
+      "温度系数": "X7R"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj1946456.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260730/02F3503A6D76391150EDFB346112EFA5.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260730/02F3503A6D76391150EDFB346112EFA5.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "贴片电容(MLCC)_ROHS认证@@TSCA认证@@REACH认证@@HF (无卤素)认证_ FH(风华).zip",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260410/37076E8496CE3C78BCBAAFC84FDB7001.zip",
+        "raw_file_url": "/upload/public/pdf/source/20260410/37076E8496CE3C78BCBAAFC84FDB7001.zip",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/0"
+      },
+      {
+        "fileName": "贴片电容(MLCC)_ROHS认证(英文版)_FH(风华).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231123/FBA300D05E5E4780E1D95D698C84F37D.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231123/FBA300D05E5E4780E1D95D698C84F37D.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/1"
+      },
+      {
+        "fileName": "贴片电容_TSCA认证_FH(风华).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231123/23F9F2C3A5416D5E676BF9D6C4A6ACA3.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231123/23F9F2C3A5416D5E676BF9D6C4A6ACA3.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/2"
+      },
+      {
+        "fileName": "贴片电容_REACH认证(英文版)_FH(风华).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231123/73BCA3E5A3772CEA418EDD6B0A35E252.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231123/73BCA3E5A3772CEA418EDD6B0A35E252.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/3"
+      },
+      {
+        "fileName": "贴片电容器_HF(无卤素)认证(英文版)_FH(风华).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231123/2F03A352AE9BF342C432D57DFC7C2EB5.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231123/2F03A352AE9BF342C432D57DFC7C2EB5.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/4"
+      },
+      {
+        "fileName": "片式陶瓷电容器_MSDS认证(中文版)_FH(风华).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250514/2F6B21D1FF145731E6E0A52729D084F0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250514/2F6B21D1FF145731E6E0A52729D084F0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/5"
+      },
+      {
+        "fileName": "ROHS认证_贴片电容(MLCC)全系列通用_FH(风华).zip",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250514/3C76E3764B9AA9A920CDE5F2164E4F9D.zip",
+        "raw_file_url": "/upload/public/pdf/source/20250514/3C76E3764B9AA9A920CDE5F2164E4F9D.zip",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/6"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": "X7R",
+      "structured_evidence_path": "/paramLinkedMap/温度系数",
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [
+        "structured"
+      ],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C20627078",
+    "mpn": "0603B104J500AT",
+    "brand": "FH(风华)",
+    "package": "0603",
+    "stock": 3164,
+    "detail": "https://item.szlcsc.com/22039244.html",
+    "parameters": {
+      "容值": "100nF",
+      "精度": "±5%",
+      "额定电压": "50V",
+      "温度系数": "X7R"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj1946456.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260730/02F3503A6D76391150EDFB346112EFA5.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260730/02F3503A6D76391150EDFB346112EFA5.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "贴片电容(MLCC)_ROHS认证@@TSCA认证@@REACH认证@@HF (无卤素)认证_ FH(风华).zip",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260410/37076E8496CE3C78BCBAAFC84FDB7001.zip",
+        "raw_file_url": "/upload/public/pdf/source/20260410/37076E8496CE3C78BCBAAFC84FDB7001.zip",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/0"
+      },
+      {
+        "fileName": "片式陶瓷电容器_MSDS认证(中文版)_FH(风华).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250514/2F6B21D1FF145731E6E0A52729D084F0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250514/2F6B21D1FF145731E6E0A52729D084F0.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/1"
+      },
+      {
+        "fileName": "ROHS认证_贴片电容(MLCC)全系列通用_FH(风华).zip",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250514/3C76E3764B9AA9A920CDE5F2164E4F9D.zip",
+        "raw_file_url": "/upload/public/pdf/source/20250514/3C76E3764B9AA9A920CDE5F2164E4F9D.zip",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/2/detailVOList/2"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": "X7R",
+      "structured_evidence_path": "/paramLinkedMap/温度系数",
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [
+        "structured"
+      ],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C54824973",
+    "mpn": "2F01MC104X3J9D0",
+    "brand": "GYZ(昀冢科技)",
+    "package": "0603",
+    "stock": 16669,
+    "detail": "https://item.szlcsc.com/58299077.html",
+    "parameters": {
+      "容值": "100nF",
+      "精度": "±5%",
+      "额定电压": "50V",
+      "温度系数": "X7R"
+    },
+    "datasheets": [
+      {
+        "fileName": "昀冢电容规格书.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260423/9417DE7F6818A2669A68C7BED39B4F40.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260423/9417DE7F6818A2669A68C7BED39B4F40.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": "X7R",
+      "structured_evidence_path": "/paramLinkedMap/温度系数",
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [
+        "structured"
+      ],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C18185760",
+    "mpn": "TCC0603X7R104J101CT",
+    "brand": "CCTC(三环)",
+    "package": "0603",
+    "stock": 7824,
+    "detail": "https://item.szlcsc.com/19332534.html",
+    "parameters": {
+      "容值": "100nF",
+      "精度": "±5%",
+      "额定电压": "100V",
+      "温度系数": "X7R"
+    },
+    "datasheets": [
+      {
+        "fileName": "2025版--三环电容通用产品承认书.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250930/B0241BFA3407E11297D5699815C0E3D0.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250930/B0241BFA3407E11297D5699815C0E3D0.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "贴片电容(MLCC)_ROHS认证_ CCTC(三环).rar",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260626/62A4611B21A4120135876FCA9B9265AB.rar",
+        "raw_file_url": "/upload/public/pdf/source/20260626/62A4611B21A4120135876FCA9B9265AB.rar",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": " 贴片电容(MLCC)全量通用_MSDS认证_CCTC(三环).rar",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250626/78B558CAA78B774FDA3EA4D10BD70F57.rar",
+        "raw_file_url": "/upload/public/pdf/source/20250626/78B558CAA78B774FDA3EA4D10BD70F57.rar",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "贴片电容(MLCC)_REACH认证_CCTC(三环).rar",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260428/480DDA8865C8C4473097D27286FCE134.rar",
+        "raw_file_url": "/upload/public/pdf/source/20260428/480DDA8865C8C4473097D27286FCE134.rar",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      },
+      {
+        "fileName": " 贴片电容(MLCC)_REACH认证_CCTC(三环).zip",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260304/29D20C0513726F996D7A89E60557E5B6.zip",
+        "raw_file_url": "/upload/public/pdf/source/20260304/29D20C0513726F996D7A89E60557E5B6.zip",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/3"
+      },
+      {
+        "fileName": " 贴片电容(MLCC)_ROHS认证@@HF (无卤素)认证_CCTC(三环).rar",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260304/45291758169A609FC2EBFAEE1A3632F4.rar",
+        "raw_file_url": "/upload/public/pdf/source/20260304/45291758169A609FC2EBFAEE1A3632F4.rar",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/4"
+      },
+      {
+        "fileName": "多层陶瓷电容器(COG)_REACH认证(英文版)_CCTC(三环).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231211/C702AB6D6C002530F9ED7E30D39A4CEF.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231211/C702AB6D6C002530F9ED7E30D39A4CEF.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/5"
+      },
+      {
+        "fileName": "多层陶瓷电容器(HQ)_REACH认证(英文版)_CCTC(三环).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231211/24A1B06708CA16440F014E0CE051C5C7.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231211/24A1B06708CA16440F014E0CE051C5C7.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/6"
+      },
+      {
+        "fileName": "多层陶瓷电容器(M3L)_REACH认证(英文版)_CCTC(三环).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231211/2E6C8C1423FA1F6E008505CA74FD9AB2.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231211/2E6C8C1423FA1F6E008505CA74FD9AB2.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/7"
+      },
+      {
+        "fileName": "多层陶瓷电容器(S)_REACH认证(英文版)_CCTC(三环).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231211/47A004EC1214FA76941FC0856B179583.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231211/47A004EC1214FA76941FC0856B179583.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/8"
+      },
+      {
+        "fileName": "多层陶瓷电容器(U2J)_REACH认证(英文版)_CCTC(三环).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231211/8AE1CD8204E8CEAE7ED669ECC6E44539.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231211/8AE1CD8204E8CEAE7ED669ECC6E44539.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/9"
+      },
+      {
+        "fileName": "多层陶瓷电容器(X5P)_REACH认证(英文版)_CCTC(三环).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20231211/3AEB405FEAD613256D5E25356F342E95.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20231211/3AEB405FEAD613256D5E25356F342E95.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/10"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [
+        "COG",
+        "X5P"
+      ],
+      "evidence": [
+        {
+          "source": "filename",
+          "filename": "多层陶瓷电容器(COG)_REACH认证(英文版)_CCTC(三环).pdf",
+          "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/5/fileName",
+          "values": [
+            "COG"
+          ]
+        },
+        {
+          "source": "filename",
+          "filename": "多层陶瓷电容器(X5P)_REACH认证(英文版)_CCTC(三环).pdf",
+          "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/10/fileName",
+          "values": [
+            "X5P"
+          ]
+        }
+      ],
+      "structured_source": "structured",
+      "structured_value": "X7R",
+      "structured_evidence_path": "/paramLinkedMap/温度系数",
+      "ambiguous": true,
+      "family_ambiguity": true,
+      "fast_screen_supported": false,
+      "fast_screen_status": "conflict",
+      "fast_screen_sources": [
+        "filename",
+        "structured"
+      ],
+      "parameter_conflict": true,
+      "conflict": true,
+      "conflict_reasons": [
+        "structured_parameter_mismatch"
+      ]
+    }
+  },
+  {
+    "c": "C17702746",
+    "mpn": "C0603B104J160NT",
+    "brand": "TORCH(火炬)",
+    "package": "0603",
+    "stock": 0,
+    "detail": "https://item.szlcsc.com/18841955.html",
+    "parameters": {
+      "容值": "100nF",
+      "精度": "±5%",
+      "额定电压": "16V",
+      "温度系数": "X7R"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj497986.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20230927/0E50D64F4D2F311F509CBC9B8B2C0B7B.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20230927/0E50D64F4D2F311F509CBC9B8B2C0B7B.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "贴片电容(MLCC)_ROHS认证@@HF (无卤素)认证(英文)_TORCH(火炬).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260320/565D928A7CEBA48E09388340300DCF78.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260320/565D928A7CEBA48E09388340300DCF78.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "贴片电容(MLCC)_REACH认证(英文)_TORCH(火炬).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260320/B367772FE01746DFF9471F9E3375EAC6.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260320/B367772FE01746DFF9471F9E3375EAC6.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "多层瓷介电容器_ROHS认证(中文版)_TORCH(火炬).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250210/741BF57382EB094BA0C8502A96F40EB9.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250210/741BF57382EB094BA0C8502A96F40EB9.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": "X7R",
+      "structured_evidence_path": "/paramLinkedMap/温度系数",
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [
+        "structured"
+      ],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  },
+  {
+    "c": "C17702747",
+    "mpn": "C0603B104J250NT",
+    "brand": "TORCH(火炬)",
+    "package": "0603",
+    "stock": 45,
+    "detail": "https://item.szlcsc.com/18841956.html",
+    "parameters": {
+      "容值": "100nF",
+      "精度": "±5%",
+      "额定电压": "25V",
+      "温度系数": "X7R"
+    },
+    "datasheets": [
+      {
+        "fileName": "wj497986.pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20230927/0E50D64F4D2F311F509CBC9B8B2C0B7B.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20230927/0E50D64F4D2F311F509CBC9B8B2C0B7B.pdf",
+        "url_status": "accepted",
+        "file_type": "pdf_property",
+        "evidence_path": "/productVO/fileTypeVOList/0/detailVOList/0"
+      }
+    ],
+    "certificates": [
+      {
+        "fileName": "贴片电容(MLCC)_ROHS认证@@HF (无卤素)认证(英文)_TORCH(火炬).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260320/565D928A7CEBA48E09388340300DCF78.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260320/565D928A7CEBA48E09388340300DCF78.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/0"
+      },
+      {
+        "fileName": "贴片电容(MLCC)_REACH认证(英文)_TORCH(火炬).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20260320/B367772FE01746DFF9471F9E3375EAC6.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20260320/B367772FE01746DFF9471F9E3375EAC6.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/1"
+      },
+      {
+        "fileName": "多层瓷介电容器_ROHS认证(中文版)_TORCH(火炬).pdf",
+        "fileUrl": "https://atta.szlcsc.com/upload/public/pdf/source/20250210/741BF57382EB094BA0C8502A96F40EB9.pdf",
+        "raw_file_url": "/upload/public/pdf/source/20250210/741BF57382EB094BA0C8502A96F40EB9.pdf",
+        "url_status": "accepted",
+        "file_type": "certification_data_property",
+        "evidence_path": "/productVO/fileTypeVOList/1/detailVOList/2"
+      }
+    ],
+    "dielectric": {
+      "source": "filename",
+      "usage": "screening_only",
+      "values": [],
+      "evidence": [],
+      "structured_source": "structured",
+      "structured_value": "X7R",
+      "structured_evidence_path": "/paramLinkedMap/温度系数",
+      "ambiguous": false,
+      "family_ambiguity": false,
+      "fast_screen_supported": null,
+      "fast_screen_status": "unknown",
+      "fast_screen_sources": [
+        "structured"
+      ],
+      "parameter_conflict": null,
+      "conflict": false,
+      "conflict_reasons": []
+    }
+  }
+]

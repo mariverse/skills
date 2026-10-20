@@ -1,0 +1,26 @@
+[
+  {
+    "path": "SKILL.md",
+    "sha256": "7eee6f6d5d992f5a4358d19ab1a6ed8f05aab75ab50459d5e8580f75c573a5e9"
+  },
+  {
+    "path": "references/sourcing.md",
+    "sha256": "ae1ad7524b0be444ee6ad7bfa8f65aa36ec38375ac65a6d5b9c0b6fbe88d0011"
+  },
+  {
+    "path": "references/szlcsc-parameters.md",
+    "sha256": "bdb5c9f08268cb4e30a00adedbc6ef17354f57645f874d3180fae3ecb0e81d5a"
+  },
+  {
+    "path": "references/szlcsc-filter-schema.json",
+    "sha256": "144f5efa6f1431cb5f02e3cc4ab28743d58c77b9a086359b897bbe9f76502228"
+  },
+  {
+    "path": "scripts/szlcsc-search.mjs",
+    "sha256": "7a0bbdbd9690e3c8b4a974ec69ec751a1d81875c7d51f41052a7eefae65926ed"
+  },
+  {
+    "path": "scripts/szlcsc-products.mjs",
+    "sha256": "c6eaf82cba2c929995910c7334493c314454adef20473a4608c2487c38abf4d9"
+  }
+]

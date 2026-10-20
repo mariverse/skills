@@ -1,0 +1,43 @@
+{
+  "date": "2026-10-20",
+  "timezone": "Asia/Shanghai",
+  "version": "1.5.0",
+  "metadata_fields": 32,
+  "catalogs": [
+    "313",
+    "381",
+    "387",
+    "439",
+    "614"
+  ],
+  "all_keyword_blank": true,
+  "discovery_counts": {
+    "A": 13,
+    "B": 29,
+    "C_mainland": 30,
+    "C_taiwan": 30,
+    "D": 9,
+    "E": 30
+  },
+  "live_phase": "A-E queried before review fixes; final request bodies identical by offline replay. Fresh final-source forward run archived separately.",
+  "mcp_preserved": true,
+  "node_tests": 40,
+  "harness_tests": 6,
+  "scope": "parameter metadata and catalog screening; not full electrical certification",
+  "independent_forward": {
+    "model": "gpt-6-astra",
+    "reasoning_effort": "high",
+    "mlcc_distinct": 13,
+    "pmos_distinct": 30,
+    "total_distinct": 43,
+    "report": "independent-forward.md"
+  },
+  "independent_review": {
+    "model": "gpt-6-astra",
+    "reasoning_effort": "high",
+    "score": 97,
+    "checks": "7/7",
+    "report": "final-review.md"
+  },
+  "final_source_frozen": true
+}

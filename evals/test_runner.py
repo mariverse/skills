@@ -8,6 +8,19 @@ from run_sessions import inspect_trace, runtime_sha, sha
 
 
 class RunnerEvidenceTests(unittest.TestCase):
+    def test_json_filter_metadata_change_is_runtime_drift(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root/'agents').mkdir()
+            (root/'references').mkdir()
+            (root/'SKILL.md').write_text('# Embedded Developer\n', encoding='utf-8')
+            (root/'agents/openai.yaml').write_text('interface: {}\n', encoding='utf-8')
+            cache = root/'references/szlcsc-filter-schema.json'
+            cache.write_text('{"field":"old"}\n', encoding='utf-8')
+            snapshot = runtime_sha(root)
+            cache.write_text('{"field":"new"}\n', encoding='utf-8')
+            self.assertNotEqual(runtime_sha(root), snapshot)
+
     def test_script_change_invalidates_runtime_fingerprint(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

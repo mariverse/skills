@@ -1,0 +1,90 @@
+[
+  {
+    "path": "SKILL.md",
+    "sha256": "052a36cd4b9e4a33f27d022cd7cf61b121a0e12a4bbb465c67a77a515a3ae0cf"
+  },
+  {
+    "path": "agents/openai.yaml",
+    "sha256": "61995d7eddd1cb8f6a445a91accd215731570521b56848a7727a2db13f703182"
+  },
+  {
+    "path": "references/connectivity-lifecycle.md",
+    "sha256": "e0d4153abbde537a8a2d362f18f76d72b278129bb3e409f00a5739fb2cae3d77"
+  },
+  {
+    "path": "references/embedded-linux.md",
+    "sha256": "979786f5f05aacd25c0d60e931c0e0c31d5c7ec564c56e55d5b607f4c11838ca"
+  },
+  {
+    "path": "references/hardware.md",
+    "sha256": "701ca81817f31456e754ecc3f1f659265125ab7d632cf6dc05a5a983d92b1322"
+  },
+  {
+    "path": "references/lcsc-mcp.md",
+    "sha256": "19b86fa1f5ade04e15ca59683ba77cf182450593f3d717354ff717cee76919cd"
+  },
+  {
+    "path": "references/mcu-memory.md",
+    "sha256": "a86fa8512654c6758071211829b9a20998676e33dc325a41ba87e14891ab7467"
+  },
+  {
+    "path": "references/peripherals.md",
+    "sha256": "c0f9ffff7e60ca4b9c22b9569473169a4b4364ba69ff1d9018b91bff98bf762c"
+  },
+  {
+    "path": "references/platforms.md",
+    "sha256": "36ccc648c744d701acf25c2d0337dda8797df6c78bae5d8474c67709f6a5027c"
+  },
+  {
+    "path": "references/power.md",
+    "sha256": "010d352bdfe639c389ce7f753bb7c571d6568972540653a521658c2bc8ebb6f2"
+  },
+  {
+    "path": "references/realtime.md",
+    "sha256": "e80a6700bbd6fc870727a86486d31b9e6b99c7bd2ade20ff16a427c6b194d531"
+  },
+  {
+    "path": "references/sensors-analog.md",
+    "sha256": "4b296fafa70bcf8dfbfc44702dd1272648939f4d85bd90ce2b336f1a8d581c5f"
+  },
+  {
+    "path": "references/sources.md",
+    "sha256": "719426836fcc1537e1420039b3891ffc94d286037855a1ca58c276cb200cf967"
+  },
+  {
+    "path": "references/sourcing.md",
+    "sha256": "ae1ad7524b0be444ee6ad7bfa8f65aa36ec38375ac65a6d5b9c0b6fbe88d0011"
+  },
+  {
+    "path": "references/system-design.md",
+    "sha256": "54e15a0ae2329bf674e41898525ffe4c3284b4267be6e5c557fe6f8809ad73b7"
+  },
+  {
+    "path": "references/szlcsc-catalog.md",
+    "sha256": "14bd3ae0f8b01977751de952cfc949368971bde06256758948e339ce8de3dc91"
+  },
+  {
+    "path": "references/szlcsc-filter-schema.json",
+    "sha256": "144f5efa6f1431cb5f02e3cc4ab28743d58c77b9a086359b897bbe9f76502228"
+  },
+  {
+    "path": "references/szlcsc-parameters.md",
+    "sha256": "aa1d74d0a2f65d4b286ef4c1b5b55171e1cf5b2706995e7995350c65f887a7bf"
+  },
+  {
+    "path": "references/validation.md",
+    "sha256": "a8d81869e0fe228688c3766a84fd610c170b6ac5bddadaf7b912dcb8c4b902ae"
+  },
+  {
+    "path": "scripts/lcsc.mjs",
+    "sha256": "3e9440e4d22777432af25c937e480dc9f2a294bf57593fd1c52e8d506501e149"
+  },
+  {
+    "path": "scripts/szlcsc-products.mjs",
+    "sha256": "737728f5a3b8af02eca135b33acfff3aff6f68b5bfed4a7f09ece6cfb7f7c7dc"
+  },
+  {
+    "path": "scripts/szlcsc-search.mjs",
+    "sha256": "3bbd81c41ac6afb553ceb42571122b9774b0855a37749e269e63ad91ff6915be"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-20",
+  "kind": "offline replay, no new network requests",
+  "checks": [
+    {
+      "case": "A",
+      "request_matches_recorded_live_request": true,
+      "current_normalizer_distinct_count": 13,
+      "input_sha256": "9b95bec5889946fdd436540a40603192914240d5fac6eeced400925162a625bc"
+    },
+    {
+      "case": "B",
+      "request_matches_recorded_live_request": true,
+      "current_normalizer_distinct_count": 29,
+      "input_sha256": "58520a366683283284d2d0ee53116ac5c4764840f800fa0cff3139adbbac0a46"
+    },
+    {
+      "case": "C_mainland",
+      "request_matches_recorded_live_request": true,
+      "current_normalizer_distinct_count": 30,
+      "input_sha256": "0dc7727d72354f015ebea481c1546ca9061568b977527186e68bc10bbfa2cada"
+    },
+    {
+      "case": "C_taiwan",
+      "request_matches_recorded_live_request": true,
+      "current_normalizer_distinct_count": 30,
+      "input_sha256": "9108b28f7bbfc446bfb27fb2180a0f9868d63d4c216693e765995249288ae473"
+    },
+    {
+      "case": "D",
+      "request_matches_recorded_live_request": true,
+      "current_normalizer_distinct_count": 9,
+      "input_sha256": "cbe1fa502df6e1d7a97dc4de2938755162b890203880bd17131073f122f43c66"
+    },
+    {
+      "case": "E",
+      "request_matches_recorded_live_request": true,
+      "current_normalizer_distinct_count": 30,
+      "input_sha256": "e320882c4db332ed20e1062bbdd921fc84b4c2b947fb60e7e7ddcf7fa02da3e0"
+    }
+  ],
+  "fingerprints": [
+    {
+      "path": "scripts/szlcsc-search.mjs",
+      "sha256": "3bbd81c41ac6afb553ceb42571122b9774b0855a37749e269e63ad91ff6915be"
+    },
+    {
+      "path": "scripts/szlcsc-products.mjs",
+      "sha256": "737728f5a3b8af02eca135b33acfff3aff6f68b5bfed4a7f09ece6cfb7f7c7dc"
+    },
+    {
+      "path": "references/szlcsc-filter-schema.json",
+      "sha256": "144f5efa6f1431cb5f02e3cc4ab28743d58c77b9a086359b897bbe9f76502228"
+    }
+  ]
+}

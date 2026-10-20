@@ -1,0 +1,78 @@
+{
+  "observed_at_utc": "2026-10-20T03:17:09.5669033Z",
+  "reason": "Final source hash after frozen evidence queries; no parent runtime edits planned",
+  "files": [
+    {
+      "path": "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\SKILL.md",
+      "sha256": "052A36CD4B9E4A33F27D022CD7CF61B121A0E12A4BBB465C67A77A515A3AE0CF",
+      "bytes": 7241,
+      "initial_sha256": "052A36CD4B9E4A33F27D022CD7CF61B121A0E12A4BBB465C67A77A515A3AE0CF",
+      "frozen_baseline_sha256": "052A36CD4B9E4A33F27D022CD7CF61B121A0E12A4BBB465C67A77A515A3AE0CF",
+      "changed_since_initial": false,
+      "changed_since_frozen_baseline": false
+    },
+    {
+      "path": "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\references\\hardware.md",
+      "sha256": "701CA81817F31456E754ECC3F1F659265125AB7D632CF6DC05A5A983D92B1322",
+      "bytes": 4830,
+      "initial_sha256": "701CA81817F31456E754ECC3F1F659265125AB7D632CF6DC05A5A983D92B1322",
+      "frozen_baseline_sha256": "701CA81817F31456E754ECC3F1F659265125AB7D632CF6DC05A5A983D92B1322",
+      "changed_since_initial": false,
+      "changed_since_frozen_baseline": false
+    },
+    {
+      "path": "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\references\\sourcing.md",
+      "sha256": "AE1AD7524B0BE444EE6AD7BFA8F65AA36EC38375AC65A6D5B9C0B6FBE88D0011",
+      "bytes": 11039,
+      "initial_sha256": "AE1AD7524B0BE444EE6AD7BFA8F65AA36EC38375AC65A6D5B9C0B6FBE88D0011",
+      "frozen_baseline_sha256": "AE1AD7524B0BE444EE6AD7BFA8F65AA36EC38375AC65A6D5B9C0B6FBE88D0011",
+      "changed_since_initial": false,
+      "changed_since_frozen_baseline": false
+    },
+    {
+      "path": "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\references\\szlcsc-catalog.md",
+      "sha256": "1ABDBA2E54AB2BCF111369F0B0B91115BA2D244C4F3FF4915C7B5EE8140436E8",
+      "bytes": 11664,
+      "initial_sha256": "14BD3AE0F8B01977751DE952CFC949368971BDE06256758948E339CE8DE3DC91",
+      "frozen_baseline_sha256": "1ABDBA2E54AB2BCF111369F0B0B91115BA2D244C4F3FF4915C7B5EE8140436E8",
+      "changed_since_initial": true,
+      "changed_since_frozen_baseline": false
+    },
+    {
+      "path": "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\references\\szlcsc-parameters.md",
+      "sha256": "F65395238426965073BEF262FCA02A224A1392F084CD4313EB89BF94DFFABBB1",
+      "bytes": 12159,
+      "initial_sha256": "AA1D74D0A2F65D4B286EF4C1B5B55171E1CF5B2706995E7995350C65F887A7BF",
+      "frozen_baseline_sha256": "F65395238426965073BEF262FCA02A224A1392F084CD4313EB89BF94DFFABBB1",
+      "changed_since_initial": true,
+      "changed_since_frozen_baseline": false
+    },
+    {
+      "path": "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\references\\szlcsc-filter-schema.json",
+      "sha256": "144F5EFA6F1431CB5F02E3CC4AB28743D58C77B9A086359B897BBE9F76502228",
+      "bytes": 128107,
+      "initial_sha256": "144F5EFA6F1431CB5F02E3CC4AB28743D58C77B9A086359B897BBE9F76502228",
+      "frozen_baseline_sha256": "144F5EFA6F1431CB5F02E3CC4AB28743D58C77B9A086359B897BBE9F76502228",
+      "changed_since_initial": false,
+      "changed_since_frozen_baseline": false
+    },
+    {
+      "path": "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\scripts\\szlcsc-search.mjs",
+      "sha256": "3BBD81C41AC6AFB553CEB42571122B9774B0855A37749E269E63AD91FF6915BE",
+      "bytes": 11261,
+      "initial_sha256": "3BBD81C41AC6AFB553CEB42571122B9774B0855A37749E269E63AD91FF6915BE",
+      "frozen_baseline_sha256": "3BBD81C41AC6AFB553CEB42571122B9774B0855A37749E269E63AD91FF6915BE",
+      "changed_since_initial": false,
+      "changed_since_frozen_baseline": false
+    },
+    {
+      "path": "C:\\Users\\Admin\\.agents\\skills\\embedded-developer\\scripts\\szlcsc-products.mjs",
+      "sha256": "737728F5A3B8AF02ECA135B33ACFFF3AFF6F68B5BFED4A7F09ECE6CFB7F7C7DC",
+      "bytes": 8029,
+      "initial_sha256": "737728F5A3B8AF02ECA135B33ACFFF3AFF6F68B5BFED4A7F09ECE6CFB7F7C7DC",
+      "frozen_baseline_sha256": "737728F5A3B8AF02ECA135B33ACFFF3AFF6F68B5BFED4A7F09ECE6CFB7F7C7DC",
+      "changed_since_initial": false,
+      "changed_since_frozen_baseline": false
+    }
+  ]
+}

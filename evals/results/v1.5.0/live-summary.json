@@ -1,0 +1,655 @@
+{
+  "checked_date": "2026-10-20",
+  "all_keyword_blank": true,
+  "scope": "catalog initial screening, not final design approval",
+  "cases": {
+    "A": {
+      "exit_code": 0,
+      "total": 13,
+      "returned": 13,
+      "request": {
+        "currentPage": 1,
+        "pageSize": 30,
+        "catalogIdFilter": 313,
+        "brandIdFilter": "",
+        "standardFilter": "0603",
+        "arrangeFilter": "",
+        "labelFilter": "",
+        "authenticationFilter": "",
+        "keyword": "",
+        "sortNumber": 0,
+        "satisfyStockType": "",
+        "startPrice": "",
+        "endPrice": "",
+        "demandNumber": "",
+        "spotFilter": 1,
+        "discountFilter": 1,
+        "hasDataFile": false,
+        "brandPlaceFilter": "中国大陆",
+        "secondKeyword": "",
+        "queryParameterValue": "100nF%40param_10951_n%24%C2%B15%25%40param_10952_s%24%C2%B12.5%25%40param_10952_s%24%C2%B12%25%40param_10952_s%24%C2%B11%25%40param_10952_s%2416V%40param_10953_n%2420V%40param_10953_n%2425V%40param_10953_n%2435V%40param_10953_n%2450V%40param_10953_n%2463V%40param_10953_n%2475V%40param_10953_n%2480V%40param_10953_n%24100V%40param_10953_n%24150V%40param_10953_n%24200V%40param_10953_n%24250V%40param_10953_n%24251V%40param_10953_n%24300V%40param_10953_n%24305V%40param_10953_n%24350V%40param_10953_n%24440V%40param_10953_n%24450V%40param_10953_n%24500V%40param_10953_n%24630V%40param_10953_n%24650V%40param_10953_n%24700V%40param_10953_n%24900V%40param_10953_n%241kV%40param_10953_n%241.2kV%40param_10953_n%241.25kV%40param_10953_n%241.5kV%40param_10953_n%241.7kV%40param_10953_n%241.8kV%40param_10953_n%242kV%40param_10953_n%242.5kV%40param_10953_n%242.8kV%40param_10953_n%243kV%40param_10953_n%243.15kV%40param_10953_n%243.5kV%40param_10953_n%243.6kV%40param_10953_n%244kV%40param_10953_n%245kV%40param_10953_n%246kV%40param_10953_n%247kV%40param_10953_n%247.2kV%40param_10953_n%248kV%40param_10953_n%2410kV%40param_10953_n%2411kV%40param_10953_n%2412kV%40param_10953_n%2413kV%40param_10953_n%2414kV%40param_10953_n%2415kV%40param_10953_n%2420kV%40param_10953_n%24X5R%40param_10954%24X7R%40param_10954",
+        "lastParamName": "param_10954",
+        "brandOriginFilter": "",
+        "smtLabelFilter": ""
+      },
+      "keyword_used": false,
+      "items": [
+        {
+          "c_number": "C88136",
+          "product_id": "89314",
+          "mpn": "0603B104J500NT",
+          "brand": "FH(风华)",
+          "package": "0603",
+          "parameters": {
+            "容值": "100nF",
+            "精度": "±5%",
+            "额定电压": "50V",
+            "温度系数": "X7R"
+          },
+          "detail_url": "https://item.szlcsc.com/89314.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260730/02F3503A6D76391150EDFB346112EFA5.pdf"
+        },
+        {
+          "c_number": "C282518",
+          "product_id": "268638",
+          "mpn": "TCC0603X7R104J500CT",
+          "brand": "CCTC(三环)",
+          "package": "0603",
+          "parameters": {
+            "容值": "100nF",
+            "精度": "±5%",
+            "额定电压": "50V",
+            "温度系数": "X7R"
+          },
+          "detail_url": "https://item.szlcsc.com/268638.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250930/B0241BFA3407E11297D5699815C0E3D0.pdf"
+        },
+        {
+          "c_number": "C7467151",
+          "product_id": "8513688",
+          "mpn": "FCC0603B104J500CT",
+          "brand": "FOJAN(富捷)",
+          "package": "0603",
+          "parameters": {
+            "容值": "100nF",
+            "精度": "±5%",
+            "额定电压": "50V",
+            "温度系数": "X7R"
+          },
+          "detail_url": "https://item.szlcsc.com/8513688.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260824/C7059AD86670CB03FD643668122C4D10.pdf"
+        },
+        {
+          "c_number": "C52711266",
+          "product_id": "55588154",
+          "mpn": "CGA0603X7R104J160JT",
+          "brand": "HRE(芯声)",
+          "package": "0603",
+          "parameters": {
+            "容值": "100nF",
+            "精度": "±5%",
+            "额定电压": "16V",
+            "温度系数": "X7R"
+          },
+          "detail_url": "https://item.szlcsc.com/55588154.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20251211/8F670FD45C86078E55DD69FC9AD2AEB1.pdf"
+        },
+        {
+          "c_number": "C36911401",
+          "product_id": "38636289",
+          "mpn": "CGA0603X7R104J250JT",
+          "brand": "HRE(芯声)",
+          "package": "0603",
+          "parameters": {
+            "容值": "100nF",
+            "精度": "±5%",
+            "额定电压": "25V",
+            "温度系数": "X7R"
+          },
+          "detail_url": "https://item.szlcsc.com/38636289.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20240730/E94BAB107EA1F61F507B6AAAE4189F20.pdf"
+        }
+      ]
+    },
+    "B": {
+      "exit_code": 0,
+      "total": 29,
+      "returned": 29,
+      "request": {
+        "currentPage": 1,
+        "pageSize": 30,
+        "catalogIdFilter": 439,
+        "brandIdFilter": "",
+        "standardFilter": "0402$0603$0805",
+        "arrangeFilter": "",
+        "labelFilter": "车规级",
+        "authenticationFilter": "",
+        "keyword": "",
+        "sortNumber": 0,
+        "satisfyStockType": "",
+        "startPrice": "",
+        "endPrice": "",
+        "demandNumber": "",
+        "spotFilter": 1,
+        "discountFilter": 1,
+        "hasDataFile": false,
+        "brandPlaceFilter": "中国大陆",
+        "secondKeyword": "",
+        "queryParameterValue": "1k%CE%A9%40param_10835_n%24%C2%B15%25%40param_10836_s%24%C2%B13%25%40param_10836_s%24%C2%B12%25%40param_10836_s%24%C2%B11%25%40param_10836_s%24%C2%B10.5%25%40param_10836_s%24%C2%B10.25%25%40param_10836_s%24%C2%B10.2%25%40param_10836_s%24%C2%B10.1%25%40param_10836_s%24%C2%B10.05%25%40param_10836_s%24%C2%B10.02%25%40param_10836_s%24%C2%B10.01%25%40param_10836_s%24%C2%B10.005%25%40param_10836_s",
+        "lastParamName": "param_10836_s",
+        "brandOriginFilter": "",
+        "smtLabelFilter": ""
+      },
+      "keyword_used": false,
+      "items": [
+        {
+          "c_number": "C394536",
+          "product_id": "373961",
+          "mpn": "PTFR0603B1K00N9",
+          "brand": "RESI(开步睿思)",
+          "package": "0603",
+          "parameters": {
+            "电阻类型": "薄膜电阻",
+            "阻值": "1kΩ",
+            "精度": "±0.1%",
+            "功率": "100mW"
+          },
+          "detail_url": "https://item.szlcsc.com/373961.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+        },
+        {
+          "c_number": "C328437",
+          "product_id": "308339",
+          "mpn": "PTFR0805B1K00N9",
+          "brand": "RESI(开步睿思)",
+          "package": "0805",
+          "parameters": {
+            "电阻类型": "薄膜电阻",
+            "阻值": "1kΩ",
+            "精度": "±0.1%",
+            "功率": "130mW"
+          },
+          "detail_url": "https://item.szlcsc.com/308339.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+        },
+        {
+          "c_number": "C328418",
+          "product_id": "308320",
+          "mpn": "PTFR0402B1K00N9",
+          "brand": "RESI(开步睿思)",
+          "package": "0402",
+          "parameters": {
+            "电阻类型": "薄膜电阻",
+            "阻值": "1kΩ",
+            "精度": "±0.1%",
+            "功率": "60mW"
+          },
+          "detail_url": "https://item.szlcsc.com/308320.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+        },
+        {
+          "c_number": "C328422",
+          "product_id": "308324",
+          "mpn": "PTFR0603B1K00P9",
+          "brand": "RESI(开步睿思)",
+          "package": "0603",
+          "parameters": {
+            "电阻类型": "薄膜电阻",
+            "阻值": "1kΩ",
+            "精度": "±0.1%",
+            "功率": "100mW"
+          },
+          "detail_url": "https://item.szlcsc.com/308324.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+        },
+        {
+          "c_number": "C7468527",
+          "product_id": "8515154",
+          "mpn": "FRQ0603F1001TS",
+          "brand": "FOJAN(富捷)",
+          "package": "0603",
+          "parameters": {
+            "电阻类型": "厚膜电阻",
+            "阻值": "1kΩ",
+            "精度": "±1%",
+            "功率": "100mW"
+          },
+          "detail_url": "https://item.szlcsc.com/8515154.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260115/42B23117188267A2502738BFF4FB563B.pdf"
+        }
+      ]
+    },
+    "C_mainland": {
+      "exit_code": 0,
+      "total": 294,
+      "returned": 30,
+      "request": {
+        "currentPage": 1,
+        "pageSize": 30,
+        "catalogIdFilter": 387,
+        "brandIdFilter": "",
+        "standardFilter": "",
+        "arrangeFilter": "",
+        "labelFilter": "",
+        "authenticationFilter": "",
+        "keyword": "",
+        "sortNumber": 0,
+        "satisfyStockType": "",
+        "startPrice": "",
+        "endPrice": "",
+        "demandNumber": "",
+        "spotFilter": 1,
+        "discountFilter": 1,
+        "hasDataFile": false,
+        "brandPlaceFilter": "中国大陆",
+        "secondKeyword": "",
+        "queryParameterValue": "%E5%9B%BA%E5%AE%9A%40param_10849%243.3V%40param_13306_s%241A%40param_13311_n%241.05A%40param_13311_n%241.1A%40param_13311_n%241.2A%40param_13311_n%241.25A%40param_13311_n%241.3A%40param_13311_n%241.35A%40param_13311_n%241.4A%40param_13311_n%241.5A%40param_13311_n%241.62A%40param_13311_n%241.7A%40param_13311_n%241.75A%40param_13311_n%241.8A%40param_13311_n%242A%40param_13311_n%242.1A%40param_13311_n%242.2A%40param_13311_n%242.4A%40param_13311_n%242.5A%40param_13311_n%243A%40param_13311_n%243.2A%40param_13311_n%243.5A%40param_13311_n%244A%40param_13311_n%244.5A%40param_13311_n%244.6A%40param_13311_n%245A%40param_13311_n%245.5A%40param_13311_n%246A%40param_13311_n%246.5A%40param_13311_n%247A%40param_13311_n%247.5A%40param_13311_n%2410A%40param_13311_n",
+        "lastParamName": "param_13311_n",
+        "brandOriginFilter": "",
+        "smtLabelFilter": ""
+      },
+      "keyword_used": false,
+      "items": [
+        {
+          "c_number": "C54560864",
+          "product_id": "57930308",
+          "mpn": "HR1117V-3.3",
+          "brand": "R+O(宏嘉诚)",
+          "package": "SOT-89",
+          "parameters": {
+            "输出极性": "正极",
+            "工作电压": "15V",
+            "输出电压": "3.3V",
+            "输出电流": "1A"
+          },
+          "detail_url": "https://item.szlcsc.com/57930308.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260331/A1E9C256B37C331608451646C3790E4C.pdf"
+        },
+        {
+          "c_number": "C347222",
+          "product_id": "323882",
+          "mpn": "AMS1117-3.3",
+          "brand": "UMW(友台半导体)",
+          "package": "SOT-223",
+          "parameters": {
+            "输出极性": "正极",
+            "工作电压": "12V",
+            "输出电压": "3.3V",
+            "输出电流": "1A"
+          },
+          "detail_url": "https://item.szlcsc.com/323882.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260613/76FB91349B1A0FCE3A6294678754FEA6.pdf"
+        },
+        {
+          "c_number": "C5120796",
+          "product_id": "5706251",
+          "mpn": "AMS1117-3.3V",
+          "brand": "MSKSEMI(美森科)",
+          "package": "SOT-89",
+          "parameters": {
+            "输出极性": "正极",
+            "工作电压": "15V",
+            "输出电压": "3.3V",
+            "输出电流": "1A"
+          },
+          "detail_url": "https://item.szlcsc.com/5706251.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20240731/7960C38D2F7D4AC8FF3CFA386029A4C5.pdf"
+        },
+        {
+          "c_number": "C5120765",
+          "product_id": "5706124",
+          "mpn": "AMS1117-3.3V",
+          "brand": "MSKSEMI(美森科)",
+          "package": "SOT-223",
+          "parameters": {
+            "输出极性": "正极",
+            "工作电压": "15V",
+            "输出电压": "3.3V",
+            "输出电流": "1A"
+          },
+          "detail_url": "https://item.szlcsc.com/5706124.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260815/0775799473F91B374BE04B19F511C3C2.pdf"
+        },
+        {
+          "c_number": "C78777",
+          "product_id": "79914",
+          "mpn": "CJT1117B-3.3",
+          "brand": "CJ(江苏长电/长晶)",
+          "package": "SOT-223",
+          "parameters": {
+            "输出极性": "正极",
+            "工作电压": "15V",
+            "输出电压": "3.3V",
+            "输出电流": "1A"
+          },
+          "detail_url": "https://item.szlcsc.com/79914.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210806/C78777_677BC401CF91CFF5173CBBB8BD41D802.pdf"
+        }
+      ]
+    },
+    "C_taiwan": {
+      "exit_code": 0,
+      "total": 32,
+      "returned": 30,
+      "request": {
+        "currentPage": 1,
+        "pageSize": 30,
+        "catalogIdFilter": 387,
+        "brandIdFilter": "",
+        "standardFilter": "",
+        "arrangeFilter": "",
+        "labelFilter": "",
+        "authenticationFilter": "",
+        "keyword": "",
+        "sortNumber": 0,
+        "satisfyStockType": "",
+        "startPrice": "",
+        "endPrice": "",
+        "demandNumber": "",
+        "spotFilter": 1,
+        "discountFilter": 1,
+        "hasDataFile": false,
+        "brandPlaceFilter": "中国台湾",
+        "secondKeyword": "",
+        "queryParameterValue": "%E5%9B%BA%E5%AE%9A%40param_10849%243.3V%40param_13306_s%241A%40param_13311_n%241.05A%40param_13311_n%241.1A%40param_13311_n%241.2A%40param_13311_n%241.25A%40param_13311_n%241.3A%40param_13311_n%241.35A%40param_13311_n%241.4A%40param_13311_n%241.5A%40param_13311_n%241.62A%40param_13311_n%241.7A%40param_13311_n%241.75A%40param_13311_n%241.8A%40param_13311_n%242A%40param_13311_n%242.1A%40param_13311_n%242.2A%40param_13311_n%242.4A%40param_13311_n%242.5A%40param_13311_n%243A%40param_13311_n%243.2A%40param_13311_n%243.5A%40param_13311_n%244A%40param_13311_n%244.5A%40param_13311_n%244.6A%40param_13311_n%245A%40param_13311_n%245.5A%40param_13311_n%246A%40param_13311_n%246.5A%40param_13311_n%247A%40param_13311_n%247.5A%40param_13311_n%2410A%40param_13311_n",
+        "lastParamName": "param_13311_n",
+        "brandOriginFilter": "",
+        "smtLabelFilter": ""
+      },
+      "keyword_used": false,
+      "items": [
+        {
+          "c_number": "C71121",
+          "product_id": "72220",
+          "mpn": "LD1117AG-33-AA3-A-R",
+          "brand": "UTC(友顺)",
+          "package": "SOT-223-4",
+          "parameters": {
+            "输出极性": "正极",
+            "工作电压": "15V",
+            "输出电压": "3.3V",
+            "输出电流": "1A"
+          },
+          "detail_url": "https://item.szlcsc.com/72220.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20191223/C474404_30617647DD5134C4CBF4A4999B334A99.pdf"
+        },
+        {
+          "c_number": "C125622",
+          "product_id": "136900",
+          "mpn": "UZ1085L-33-TN3-R",
+          "brand": "UTC(友顺)",
+          "package": "TO-252-2(DPAK)",
+          "parameters": {
+            "输出极性": "正极",
+            "工作电压": "18V",
+            "输出电压": "3.3V",
+            "输出电流": "3A"
+          },
+          "detail_url": "https://item.szlcsc.com/136900.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180905/C281745_F796DDBD7FDDF6134D37DF1C5154ADDE.pdf"
+        },
+        {
+          "c_number": "C75491",
+          "product_id": "76616",
+          "mpn": "UZ1085L-33-TQ3-R",
+          "brand": "UTC(友顺)",
+          "package": "TO-263-3",
+          "parameters": {
+            "输出极性": "正极",
+            "工作电压": "10.3V",
+            "输出电压": "3.3V",
+            "输出电流": "3A"
+          },
+          "detail_url": "https://item.szlcsc.com/76616.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180905/C281745_F796DDBD7FDDF6134D37DF1C5154ADDE.pdf"
+        },
+        {
+          "c_number": "C54899526",
+          "product_id": "58419473",
+          "mpn": "AMS1117-3.3 (AT)",
+          "brand": "AOTE(奥特)",
+          "package": "SOT-223",
+          "parameters": {
+            "输出极性": "正极",
+            "工作电压": "15V",
+            "输出电压": "3.3V",
+            "输出电流": "1A"
+          },
+          "detail_url": "https://item.szlcsc.com/58419473.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260506/DF4B222C25861A7C32B2E73DBB0305D3.pdf"
+        },
+        {
+          "c_number": "C71127",
+          "product_id": "72226",
+          "mpn": "LD1117AG-33-TN3-A-R",
+          "brand": "UTC(友顺)",
+          "package": "TO-252-2(DPAK)",
+          "parameters": {
+            "输出极性": "正极",
+            "工作电压": "15V",
+            "输出电压": "3.3V",
+            "输出电流": "1A"
+          },
+          "detail_url": "https://item.szlcsc.com/72226.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20261010/8156665F9333CCCAC4D65B126FA03420.pdf"
+        }
+      ]
+    },
+    "D": {
+      "exit_code": 0,
+      "total": 9,
+      "returned": 9,
+      "request": {
+        "currentPage": 1,
+        "pageSize": 30,
+        "catalogIdFilter": 614,
+        "brandIdFilter": "",
+        "standardFilter": "DFN-8$DFN-8(2x3)$DFN-8(3x3)$DIP-8$LFCSP-8(2x2)$LFCSP-8(3x3)$MSOP-8$QFN-8(1.5x1.5)$SOP-8$SOP-8-208mil$SOP-8-300mil$SOT-23-8$TSOT-23-8$TSSOP-8$VSSOP-8$WLCSP-8(0.9x1.4)",
+        "arrangeFilter": "",
+        "labelFilter": "",
+        "authenticationFilter": "",
+        "keyword": "",
+        "sortNumber": 0,
+        "satisfyStockType": "",
+        "startPrice": "",
+        "endPrice": "",
+        "demandNumber": "",
+        "spotFilter": 1,
+        "discountFilter": 1,
+        "hasDataFile": false,
+        "brandPlaceFilter": "",
+        "secondKeyword": "",
+        "queryParameterValue": "4%40param_14548_n%2412%40param_14551%2412%E4%BD%8D%40param_14551%2494.4kHz%40param_14550_n%24I2C%40param_14546%24SPI%40param_14546",
+        "lastParamName": "param_14546",
+        "brandOriginFilter": "",
+        "smtLabelFilter": ""
+      },
+      "keyword_used": false,
+      "items": [
+        {
+          "c_number": "C1542555",
+          "product_id": "1633358",
+          "mpn": "MAX1237EUA+",
+          "brand": "ADI(亚德诺)/MAXIM(美信)",
+          "package": "uMAX-8",
+          "parameters": {
+            "分辨率(位)": "12",
+            "采样率": "94.4kHz",
+            "通道数": "4",
+            "工作电压": "2.7V~3.6V"
+          },
+          "detail_url": "https://item.szlcsc.com/1633358.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210605/585E8D5ECBAEE3FC815DEE076D380214.pdf"
+        },
+        {
+          "c_number": "C1542939",
+          "product_id": "1633742",
+          "mpn": "MAX1236EUA+",
+          "brand": "ADI(亚德诺)/MAXIM(美信)",
+          "package": "uMAX-8",
+          "parameters": {
+            "分辨率(位)": "12",
+            "采样率": "94.4kHz",
+            "通道数": "4",
+            "工作电压": "4.5V~5.5V"
+          },
+          "detail_url": "https://item.szlcsc.com/1633742.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210605/585E8D5ECBAEE3FC815DEE076D380214.pdf"
+        },
+        {
+          "c_number": "C2669914",
+          "product_id": "2761828",
+          "mpn": "MAX11612EUA+T",
+          "brand": "ADI(亚德诺)/MAXIM(美信)",
+          "package": "uMAX-8",
+          "parameters": {
+            "分辨率(位)": "12位",
+            "采样率": "94.4kHz",
+            "通道数": "4",
+            "工作电压": "4.5V~5.5V"
+          },
+          "detail_url": "https://item.szlcsc.com/2761828.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210607/125117ED19F3EA5A0740FC7488881D9A.pdf"
+        },
+        {
+          "c_number": "C2651319",
+          "product_id": "2743228",
+          "mpn": "MAX11613EUA+T",
+          "brand": "ADI(亚德诺)/MAXIM(美信)",
+          "package": "uMAX-8",
+          "parameters": {
+            "分辨率(位)": "12",
+            "采样率": "94.4kHz",
+            "通道数": "4",
+            "工作电压": "2.7V~3.6V"
+          },
+          "detail_url": "https://item.szlcsc.com/2743228.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210607/125117ED19F3EA5A0740FC7488881D9A.pdf"
+        },
+        {
+          "c_number": "C490220",
+          "product_id": "500542",
+          "mpn": "MAX11612EUA+",
+          "brand": "ADI(亚德诺)/MAXIM(美信)",
+          "package": "uMAX-8",
+          "parameters": {
+            "分辨率(位)": "12",
+            "采样率": "94.4kHz",
+            "通道数": "4",
+            "工作电压": "4.5V~5.5V"
+          },
+          "detail_url": "https://item.szlcsc.com/500542.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20210607/125117ED19F3EA5A0740FC7488881D9A.pdf"
+        }
+      ]
+    },
+    "E": {
+      "exit_code": 0,
+      "total": 1500,
+      "returned": 30,
+      "request": {
+        "currentPage": 1,
+        "pageSize": 30,
+        "catalogIdFilter": 381,
+        "brandIdFilter": "",
+        "standardFilter": "",
+        "arrangeFilter": "",
+        "labelFilter": "",
+        "authenticationFilter": "",
+        "keyword": "",
+        "sortNumber": 0,
+        "satisfyStockType": "",
+        "startPrice": "",
+        "endPrice": "",
+        "demandNumber": "",
+        "spotFilter": 1,
+        "discountFilter": 1,
+        "hasDataFile": false,
+        "brandPlaceFilter": "中国大陆",
+        "secondKeyword": "",
+        "queryParameterValue": "P%E6%B2%9F%E9%81%93%40param_31730%241%E4%B8%AAP%E6%B2%9F%E9%81%93%40param_11379",
+        "lastParamName": "param_11379",
+        "brandOriginFilter": "",
+        "smtLabelFilter": ""
+      },
+      "keyword_used": false,
+      "items": [
+        {
+          "c_number": "C8547",
+          "product_id": "9042",
+          "mpn": "CJ2301 S1",
+          "brand": "CJ(江苏长电/长晶)",
+          "package": "SOT-23",
+          "parameters": {
+            "数量": "1个P沟道",
+            "漏源电压(Vdss)": "20V",
+            "连续漏极电流(Id)": "2.3A",
+            "导通电阻(RDS(on))": "142mΩ@2.5V"
+          },
+          "detail_url": "https://item.szlcsc.com/9042.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20140815/1457707224119.pdf"
+        },
+        {
+          "c_number": "C347476",
+          "product_id": "324136",
+          "mpn": "AO3401A",
+          "brand": "UMW(友台半导体)",
+          "package": "SOT-23",
+          "parameters": {
+            "数量": "1个P沟道",
+            "漏源电压(Vdss)": "30V",
+            "连续漏极电流(Id)": "4.2A",
+            "导通电阻(RDS(on))": "50mΩ@10V"
+          },
+          "detail_url": "https://item.szlcsc.com/324136.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20251224/373C5E6D175E634AE975FCA08F44600C.pdf"
+        },
+        {
+          "c_number": "C15903",
+          "product_id": "16585",
+          "mpn": "CJ3407",
+          "brand": "CJ(江苏长电/长晶)",
+          "package": "SOT-23",
+          "parameters": {
+            "数量": "1个P沟道",
+            "漏源电压(Vdss)": "30V",
+            "连续漏极电流(Id)": "4.1A",
+            "导通电阻(RDS(on))": "87mΩ@4.5V"
+          },
+          "detail_url": "https://item.szlcsc.com/16585.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20130726/1457706626832.pdf"
+        },
+        {
+          "c_number": "C8549",
+          "product_id": "9044",
+          "mpn": "CJ2305",
+          "brand": "CJ(江苏长电/长晶)",
+          "package": "SOT-23",
+          "parameters": {
+            "数量": "1个P沟道",
+            "漏源电压(Vdss)": "12V",
+            "连续漏极电流(Id)": "4.1A",
+            "导通电阻(RDS(on))": "90mΩ@1.8V"
+          },
+          "detail_url": "https://item.szlcsc.com/9044.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20161104/1478252660068.pdf"
+        },
+        {
+          "c_number": "C727156",
+          "product_id": "774261",
+          "mpn": "AO3401",
+          "brand": "TWGMC(迪嘉)",
+          "package": "SOT-23",
+          "parameters": {
+            "数量": "1个P沟道",
+            "漏源电压(Vdss)": "30V",
+            "连续漏极电流(Id)": "4.2A",
+            "导通电阻(RDS(on))": "65mΩ@10V"
+          },
+          "detail_url": "https://item.szlcsc.com/774261.html",
+          "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200827/C727156_6E081BBEEFBC6B8FEE164CB196B0AF30.pdf"
+        }
+      ]
+    }
+  }
+}
