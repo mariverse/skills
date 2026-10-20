@@ -1,0 +1,602 @@
+{
+  "date": "2026-10-20",
+  "timezone": "Asia/Shanghai",
+  "test": "final resistor result check",
+  "source": "work/resistor-final-2026-10-20/resistors-final.json",
+  "requirements": {
+    "catalog_id": 439,
+    "keyword": "",
+    "brand_place": "中国大陆",
+    "package": [
+      "0402",
+      "0603",
+      "0805"
+    ],
+    "label": "车规级",
+    "resistance": "1kΩ",
+    "tolerance": "≤±5%",
+    "brand_origin": "trusted szlcsc storefront classification"
+  },
+  "request": {
+    "currentPage": 1,
+    "pageSize": 30,
+    "catalogIdFilter": 439,
+    "brandIdFilter": "",
+    "standardFilter": "0402$0603$0805",
+    "arrangeFilter": "",
+    "labelFilter": "车规级",
+    "authenticationFilter": "",
+    "keyword": "",
+    "sortNumber": 0,
+    "satisfyStockType": "",
+    "startPrice": "",
+    "endPrice": "",
+    "demandNumber": "",
+    "spotFilter": 1,
+    "discountFilter": 1,
+    "hasDataFile": false,
+    "brandPlaceFilter": "中国大陆",
+    "secondKeyword": "",
+    "queryParameterValue": "1k%CE%A9%40param_10835_n%24%C2%B15%25%40param_10836_s%24%C2%B13%25%40param_10836_s%24%C2%B12%25%40param_10836_s%24%C2%B11%25%40param_10836_s%24%C2%B10.5%25%40param_10836_s%24%C2%B10.25%25%40param_10836_s%24%C2%B10.2%25%40param_10836_s%24%C2%B10.1%25%40param_10836_s%24%C2%B10.05%25%40param_10836_s%24%C2%B10.02%25%40param_10836_s%24%C2%B10.01%25%40param_10836_s%24%C2%B10.005%25%40param_10836_s",
+    "lastParamName": "param_10836_s",
+    "brandOriginFilter": "",
+    "smtLabelFilter": ""
+  },
+  "exit_code": 0,
+  "http_status": 200,
+  "business_code": 200,
+  "total": 29,
+  "returned": 29,
+  "distinct_c_numbers": 29,
+  "minimum_distinct_passed": true,
+  "request_predicates_passed": true,
+  "visible_noncontradiction_passed": true,
+  "visible_tolerance_count": 29,
+  "missing_tolerance_rows": [],
+  "missing_label_rows": [
+    "C394536",
+    "C328437",
+    "C328418",
+    "C328422",
+    "C7468527",
+    "C478866",
+    "C7471239",
+    "C2758735",
+    "C7468508",
+    "C479089",
+    "C23067434",
+    "C42404612",
+    "C19696661",
+    "C7603207",
+    "C328340",
+    "C2692723",
+    "C18222264",
+    "C5713452",
+    "C328385",
+    "C2934391",
+    "C2791316",
+    "C2792238",
+    "C374884",
+    "C375969",
+    "C369944",
+    "C2791783",
+    "C2792234",
+    "C328304",
+    "C270382"
+  ],
+  "contradictory_rows": [],
+  "first_five": [
+    {
+      "c_number": "C394536",
+      "mpn": "PTFR0603B1K00N9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0603",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.1%",
+        "功率": "100mW"
+      },
+      "detail_url": "https://item.szlcsc.com/373961.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C328437",
+      "mpn": "PTFR0805B1K00N9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0805",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.1%",
+        "功率": "130mW"
+      },
+      "detail_url": "https://item.szlcsc.com/308339.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C328418",
+      "mpn": "PTFR0402B1K00N9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0402",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.1%",
+        "功率": "60mW"
+      },
+      "detail_url": "https://item.szlcsc.com/308320.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C328422",
+      "mpn": "PTFR0603B1K00P9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0603",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.1%",
+        "功率": "100mW"
+      },
+      "detail_url": "https://item.szlcsc.com/308324.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C7468527",
+      "mpn": "FRQ0603F1001TS",
+      "brand": "FOJAN(富捷)",
+      "brand_id": "13046",
+      "package": "0603",
+      "parameters": {
+        "电阻类型": "厚膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±1%",
+        "功率": "100mW"
+      },
+      "detail_url": "https://item.szlcsc.com/8515154.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260115/42B23117188267A2502738BFF4FB563B.pdf"
+    }
+  ],
+  "all_products": [
+    {
+      "c_number": "C394536",
+      "mpn": "PTFR0603B1K00N9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0603",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.1%",
+        "功率": "100mW"
+      },
+      "detail_url": "https://item.szlcsc.com/373961.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C328437",
+      "mpn": "PTFR0805B1K00N9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0805",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.1%",
+        "功率": "130mW"
+      },
+      "detail_url": "https://item.szlcsc.com/308339.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C328418",
+      "mpn": "PTFR0402B1K00N9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0402",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.1%",
+        "功率": "60mW"
+      },
+      "detail_url": "https://item.szlcsc.com/308320.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C328422",
+      "mpn": "PTFR0603B1K00P9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0603",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.1%",
+        "功率": "100mW"
+      },
+      "detail_url": "https://item.szlcsc.com/308324.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C7468527",
+      "mpn": "FRQ0603F1001TS",
+      "brand": "FOJAN(富捷)",
+      "brand_id": "13046",
+      "package": "0603",
+      "parameters": {
+        "电阻类型": "厚膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±1%",
+        "功率": "100mW"
+      },
+      "detail_url": "https://item.szlcsc.com/8515154.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260115/42B23117188267A2502738BFF4FB563B.pdf"
+    },
+    {
+      "c_number": "C478866",
+      "mpn": "PTFR0402B1K00P9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0402",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.1%",
+        "功率": "60mW"
+      },
+      "detail_url": "https://item.szlcsc.com/486435.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C7471239",
+      "mpn": "FRQ0402J102 TS",
+      "brand": "FOJAN(富捷)",
+      "brand_id": "13046",
+      "package": "0402",
+      "parameters": {
+        "电阻类型": "厚膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±5%",
+        "功率": "62.5mW"
+      },
+      "detail_url": "https://item.szlcsc.com/8524391.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260115/42B23117188267A2502738BFF4FB563B.pdf"
+    },
+    {
+      "c_number": "C2758735",
+      "mpn": "NQ03WAF1001T5E",
+      "brand": "UNI-ROYAL(厚声)",
+      "brand_id": "99",
+      "package": "0603",
+      "parameters": {
+        "电阻类型": "厚膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±1%",
+        "功率": "100mW"
+      },
+      "detail_url": "https://item.szlcsc.com/2877814.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250616/CBD5E2F5F70C9088A28191821BAD0EB6.pdf"
+    },
+    {
+      "c_number": "C7468508",
+      "mpn": "FRQ0805F1001TS",
+      "brand": "FOJAN(富捷)",
+      "brand_id": "13046",
+      "package": "0805",
+      "parameters": {
+        "电阻类型": "厚膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±1%",
+        "功率": "125mW"
+      },
+      "detail_url": "https://item.szlcsc.com/8515135.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260115/42B23117188267A2502738BFF4FB563B.pdf"
+    },
+    {
+      "c_number": "C479089",
+      "mpn": "PTFR0805B1K00P9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0805",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.1%",
+        "功率": "130mW"
+      },
+      "detail_url": "https://item.szlcsc.com/486458.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C23067434",
+      "mpn": "PTFR0603Q1K00N9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0603",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.02%",
+        "功率": "100mW"
+      },
+      "detail_url": "https://item.szlcsc.com/24793907.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C42404612",
+      "mpn": "PTFR0603Q1K00P9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0603",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.02%",
+        "功率": "100mW"
+      },
+      "detail_url": "https://item.szlcsc.com/44369417.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C19696661",
+      "mpn": "PTFR0805A1K00N9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0805",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.05%",
+        "功率": "130mW"
+      },
+      "detail_url": "https://item.szlcsc.com/21004162.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C7603207",
+      "mpn": "PTFR0805Q1K00N9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0805",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.02%",
+        "功率": "130mW"
+      },
+      "detail_url": "https://item.szlcsc.com/8728761.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C328340",
+      "mpn": "AECR0603F1K00K9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0603",
+      "parameters": {
+        "电阻类型": "厚膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±1%",
+        "功率": "100mW"
+      },
+      "detail_url": "https://item.szlcsc.com/308242.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20181212/C352486_55819DC58ECB15BFA3B0F11121E3606D.pdf"
+    },
+    {
+      "c_number": "C2692723",
+      "mpn": "PTFR0805Q1K00P9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0805",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.02%",
+        "功率": "130mW"
+      },
+      "detail_url": "https://item.szlcsc.com/2806212.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C18222264",
+      "mpn": "FRQ0402F1001TS",
+      "brand": "FOJAN(富捷)",
+      "brand_id": "13046",
+      "package": "0402",
+      "parameters": {
+        "电阻类型": "厚膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±1%",
+        "功率": "62.5mW"
+      },
+      "detail_url": "https://item.szlcsc.com/19405973.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260115/42B23117188267A2502738BFF4FB563B.pdf"
+    },
+    {
+      "c_number": "C5713452",
+      "mpn": "FRQ0805J102 TS",
+      "brand": "FOJAN(富捷)",
+      "brand_id": "13046",
+      "package": "0805",
+      "parameters": {
+        "电阻类型": "厚膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±5%",
+        "功率": "125mW"
+      },
+      "detail_url": "https://item.szlcsc.com/6637174.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260115/42B23117188267A2502738BFF4FB563B.pdf"
+    },
+    {
+      "c_number": "C328385",
+      "mpn": "AECR0805F1K00K9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0805",
+      "parameters": {
+        "电阻类型": "厚膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±1%",
+        "功率": "125mW"
+      },
+      "detail_url": "https://item.szlcsc.com/308287.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20181212/C352486_55819DC58ECB15BFA3B0F11121E3606D.pdf"
+    },
+    {
+      "c_number": "C2934391",
+      "mpn": "FRQ0603J102 TS",
+      "brand": "FOJAN(富捷)",
+      "brand_id": "13046",
+      "package": "0603",
+      "parameters": {
+        "电阻类型": "厚膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±5%",
+        "功率": "100mW"
+      },
+      "detail_url": "https://item.szlcsc.com/3280493.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20260115/42B23117188267A2502738BFF4FB563B.pdf"
+    },
+    {
+      "c_number": "C2791316",
+      "mpn": "HQ02WAF1001TCE",
+      "brand": "UNI-ROYAL(厚声)",
+      "brand_id": "99",
+      "package": "0402",
+      "parameters": {
+        "阻值": "1kΩ",
+        "精度": "±1%",
+        "功率": "100mW",
+        "工作电压": "50V"
+      },
+      "detail_url": "https://item.szlcsc.com/2929776.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250917/FB799F7A765F4230017C2D4B5BB7ABC1.pdf"
+    },
+    {
+      "c_number": "C2792238",
+      "mpn": "HQ05W3F1001T5E",
+      "brand": "UNI-ROYAL(厚声)",
+      "brand_id": "99",
+      "package": "0805",
+      "parameters": {
+        "阻值": "1kΩ",
+        "精度": "±1%",
+        "功率": "333mW",
+        "工作电压": "150V"
+      },
+      "detail_url": "https://item.szlcsc.com/2930698.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250917/FB799F7A765F4230017C2D4B5BB7ABC1.pdf"
+    },
+    {
+      "c_number": "C374884",
+      "mpn": "PTFR0805D1K00P9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0805",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.5%",
+        "功率": "130mW"
+      },
+      "detail_url": "https://item.szlcsc.com/347086.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C375969",
+      "mpn": "PTFR0402D1K00P9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0402",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.5%",
+        "功率": "60mW"
+      },
+      "detail_url": "https://item.szlcsc.com/348239.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C369944",
+      "mpn": "PTFR0603D1K00P9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0603",
+      "parameters": {
+        "电阻类型": "薄膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±0.5%",
+        "功率": "100mW"
+      },
+      "detail_url": "https://item.szlcsc.com/343681.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250401/FF0B2EF5B31106388F28E532ECCD4B84.pdf"
+    },
+    {
+      "c_number": "C2791783",
+      "mpn": "HQ03W5D1001T5E",
+      "brand": "UNI-ROYAL(厚声)",
+      "brand_id": "99",
+      "package": "0603",
+      "parameters": {
+        "阻值": "1kΩ",
+        "精度": "±0.5%",
+        "功率": "200mW",
+        "工作电压": "75V"
+      },
+      "detail_url": "https://item.szlcsc.com/2930243.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250917/FB799F7A765F4230017C2D4B5BB7ABC1.pdf"
+    },
+    {
+      "c_number": "C2792234",
+      "mpn": "HQ05W3D1001T5E",
+      "brand": "UNI-ROYAL(厚声)",
+      "brand_id": "99",
+      "package": "0805",
+      "parameters": {
+        "阻值": "1kΩ",
+        "精度": "±0.5%",
+        "功率": "333mW",
+        "工作电压": "150V"
+      },
+      "detail_url": "https://item.szlcsc.com/2930694.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20250917/FB799F7A765F4230017C2D4B5BB7ABC1.pdf"
+    },
+    {
+      "c_number": "C328304",
+      "mpn": "AECR0402F1K00K9",
+      "brand": "RESI(开步睿思)",
+      "brand_id": "11761",
+      "package": "0402",
+      "parameters": {
+        "电阻类型": "厚膜电阻",
+        "阻值": "1kΩ",
+        "精度": "±1%",
+        "功率": "63mW"
+      },
+      "detail_url": "https://item.szlcsc.com/308206.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20181212/C352486_55819DC58ECB15BFA3B0F11121E3606D.pdf"
+    },
+    {
+      "c_number": "C270382",
+      "mpn": "NQ02WGF1001TCE",
+      "brand": "UNI-ROYAL(厚声)",
+      "brand_id": "99",
+      "package": "0402",
+      "parameters": {
+        "阻值": "1kΩ",
+        "精度": "±1%",
+        "功率": "62.5mW",
+        "工作电压": "100V"
+      },
+      "detail_url": "https://item.szlcsc.com/259912.html",
+      "datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20180913/C270820_0AD05FD2989E4A94ABFDF09A3685DA36.pdf"
+    }
+  ]
+}
