@@ -1,0 +1,77 @@
+{
+  "date": "2026-10-20",
+  "version": "1.6.0",
+  "scope": "public reusable wording and configurable default sourcing profile",
+  "preserved_defaults": [
+    "domestic szlcsc first when no project/source override",
+    "mainland-China brands preferred",
+    "szlcsc storefront region classification trusted for initial sourcing",
+    "hand-solderable SMD packages preferred",
+    "temperature grade/TCR not imposed without stated operating conditions",
+    "lcsc-mcp optional and environment-specific"
+  ],
+  "removed_personalization": [
+    "this user",
+    "personal installation",
+    "personal local skill",
+    "user-specific local MCP assumptions",
+    "my in UI prompt"
+  ],
+  "historical_reviews": "retained as archival evaluation evidence and excluded from runtime instructions",
+  "tests": {
+    "node": "41 passed",
+    "python_harness": "6 passed",
+    "structure_validator": "passed",
+    "quick_validate": "passed"
+  },
+  "source_hashes": [
+    {
+      "path": "SKILL.md",
+      "sha256": "a421953e32ae705e8b61ff94c363edff0749d49e370ae6dfc5bd35b7bc4604c2"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "0106babc7148b053da7c7f7261c2cbc78e5f85477fd09cc6964aba1cf3daee3a"
+    },
+    {
+      "path": "references/hardware.md",
+      "sha256": "043a095c0d33f40b7029c4ca93c3ea28cc67b8144c39f2c6d2c99327d40d6da6"
+    },
+    {
+      "path": "references/lcsc-mcp.md",
+      "sha256": "8ea2aabede745104f06051519d024cb7ef0975359b67cbb68054e1c30001dc06"
+    },
+    {
+      "path": "references/power.md",
+      "sha256": "60c0cc03fb8249353ca0fb241a5cd84f5326371168ba5fbb15676b6b32e47f52"
+    },
+    {
+      "path": "references/sourcing.md",
+      "sha256": "fd0e27cbb34fa3975ef6caf0bae7e852cf9c378704cd8a26977cc81789f757c6"
+    },
+    {
+      "path": "references/system-design.md",
+      "sha256": "e66a1b7c951793161f42ff092238fc6b40a084d44c7ec17cdd6819bfd29a75d2"
+    },
+    {
+      "path": "references/szlcsc-catalog.md",
+      "sha256": "ee227638a7a3f72d6ebfe590e9691fbf87656d42898e33cc00b1cb6298a543aa"
+    },
+    {
+      "path": "references/szlcsc-parameters.md",
+      "sha256": "22b76a1a4ed21cc9b5b8ddda798796cc01693ab74e1f52e1a9d420c14f01b0a5"
+    },
+    {
+      "path": "evals/README.md",
+      "sha256": "d30ba75ddb9b4c544c2198dbce95dbbc284eee7f324fded5fd92ead0d166cd04"
+    },
+    {
+      "path": "evals/provenance.md",
+      "sha256": "ed4e705a8331648432ec088b19a47abfafb40c1df3ff6ce37cbb5af80f9e8b11"
+    },
+    {
+      "path": "evals/test_szlcsc_products.mjs",
+      "sha256": "955ab748c4425a9311cb6636a085d0d3590ccf192906c67daae141d9a2122ca6"
+    }
+  ]
+}

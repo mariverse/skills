@@ -12,7 +12,7 @@ Distinguish logic power control from load power control. Check FET drive, revers
 
 ## LDO current and dissipation checks
 
-Distinguish guaranteed regulated output current from a typical current-limit value or a short pulse rating. For the supplied input/output voltage and load, check recommended input range, dropout at that current, output tolerance, minimum load where applicable, stability/capacitor requirements and startup/shutdown behavior. Compute dissipation as approximately `(Vin - Vout) * Iout + Vin * Iq`, using the part's actual ground-current definition. A headline current rating alone does not prove continuous-current capability on the user's board.
+Distinguish guaranteed regulated output current from a typical current-limit value or a short pulse rating. For the supplied input/output voltage and load, check recommended input range, dropout at that current, output tolerance, minimum load where applicable, stability/capacitor requirements and startup/shutdown behavior. Compute dissipation as approximately `(Vin - Vout) * Iout + Vin * Iq`, using the part's actual ground-current definition. A headline current rating alone does not prove continuous-current capability on the target board.
 
 Use the package's documented thermal data with its stated PCB/test conditions and maximum junction temperature; identify what remains dependent on copper area, vias, enclosure and actual ambient. Do not invent an ambient-temperature qualification range or drift specification merely to make this calculation. Record a required thermal design/verification condition when the board is unspecified. Preserve the requested LDO topology; any switching-converter comparison is an explicitly optional tradeoff, not a replacement for answering the LDO request.
 

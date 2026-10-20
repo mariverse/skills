@@ -207,4 +207,4 @@ Package values are category-specific. MLCC uses values such as `0402`, `0603` an
 
 ## Evidence boundary
 
-The directory page establishes names, links and observed IDs. For this user's sourcing workflow, the storefront's brand-region classification is accepted as the brand filter result; no second origin check is required. It still does not prove electrical suitability, current availability, document freshness or a final component recommendation. Preserve the exact catalog URL, classification and check date when using an ID in a selection report.
+The directory page establishes names, links and observed IDs. Under the default sourcing profile, the storefront's brand-region classification is accepted as the brand filter result; no second origin check is required. It still does not prove electrical suitability, current availability, document freshness or a final component recommendation. Preserve the exact catalog URL, classification and check date when using an ID in a selection report.

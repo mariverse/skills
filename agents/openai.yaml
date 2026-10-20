@@ -1,4 +1,4 @@
 interface:
   display_name: "Embedded Developer"
   short_description: "Hardware systems, firmware, power, and validation"
-  default_prompt: "Use $embedded-developer to design, implement, review or validate my embedded hardware system and firmware."
+  default_prompt: "Use $embedded-developer to design, implement, review or validate an embedded hardware system and firmware."

@@ -4,7 +4,7 @@ import { normalizeProductRecord } from '../scripts/szlcsc-products.mjs';
 
 // Minimal verbatim projection of result.searchResult.productRecordList[0] in
 // work/component-tests-2026-10-19/A_mlcc_0603_100nf.raw.json (2026-10-19).
-// Kept inline so these offline tests do not depend on a user's workspace path.
+// Kept inline so these offline tests do not depend on an external workspace path.
 const fixture = {
   productVO: {
     productId: '3517029', productCode: 'C3012381', productModel: 'CSA0603X7R104K500JT',
