@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # szlcsc catalog and filter metadata
 
 This is a dated routing snapshot for the domestic `szlcsc.com` catalog. It was extracted from the built-in browser DOM at `https://www.szlcsc.com/catalog.html` on 2026-10-19 (Asia/Shanghai), then cross-checked against the already tested search endpoints. It is catalog navigation metadata, not an electrical authority. Revalidate after a storefront redesign or when a link no longer resolves.

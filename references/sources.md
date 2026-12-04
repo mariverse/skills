@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Sources and how to use them
 
 ## Authority and freshness

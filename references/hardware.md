@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Hardware selection, circuit review and bring-up
 
 Use for new devices, hardware-system design reviews, board reviews, component selection and first power-up. Apply the final-candidate documentation gate in `sourcing.md` before accepting a part into a final selection table. This is a review method, not a substitute for the selected components' electrical specifications.

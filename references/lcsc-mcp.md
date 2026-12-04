@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Optional local LCSC MCP adapter
 
 Use this route only when the task needs international LCSC/JLCPCB fallback data, existing MCP tool interoperability, or a supplementary lookup for an already-collected C-number. Domestic `szlcsc.com` discovery uses the dependency-free [direct domestic helper](../scripts/szlcsc-search.mjs) and [catalog metadata](szlcsc-catalog.md) first. The community adapter is optional and must be installed/configured separately in the host environment. Do not auto-install it, assume it is present, or make it a prerequisite for the core skill. This does not authorize ordering or global configuration changes.

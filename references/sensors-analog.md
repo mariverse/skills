@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Sensors, analog interfaces and trustworthy measurements
 
 Use for sensor selection/integration, ADC/DAC configuration, calibration and signal quality. Establish the physical quantity, range, accuracy, resolution, bandwidth, response time, environment and mounting constraints first.

@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Maintenance provenance
 
 For v1.5.0 on 2026-10-20 (Asia/Shanghai), the configured workflow retained lcsc-mcp and adopted category-parameter-first domestic discovery. Live category metadata supplied 32 requested/common field definitions across MLCC 313, chip resistor 439, MOSFET 381, ADC 614 and LDO 387. Built-in-browser requests established that electrical predicates use repeated value@field pairs joined by dollar signs and URL-encoded once; numeric text-box entry alone did not add a server predicate. The direct helper now accepts blank keywords with category IDs, named/ID electrical selectors and facet inspection, with a full-body timeout, serialized CLI spacing and output preflight. Product normalization implements productId page links, atta.szlcsc.com attachment resolution, structured paramLinkedMap preservation and explicit certificate-filename dielectric screening. Matching X7R/X7S family filenames support the initial grade screen without another lookup for that fact; family ambiguity is distinguished from actual conflict. Six serial regressions with blank keywords returned 13/29/30/30/9/30 distinct first-page products and passed visible-parameter assertions, including the Taiwan LDO branch. Evidence, source fingerprints and independent reviews are archived under evals/results/v1.5.0; none of these discovery counts claims final electrical approval. Existing MCP code, configuration and history are preserved.

@@ -2,7 +2,9 @@
 name: embedded-developer
 description: "Embedded device and hardware-system engineering (嵌入式): system architecture, MCU/component selection, board bring-up, sensors/peripherals, RTOS faults, power/battery budgets, and embedded Linux/BSP. Use for analysis, calculations, review, system design or implementation, including device-facing host tools. Excludes ordinary desktop/backend work and standalone HDL."
 metadata:
-  version: "1.6.0"
+  version: "1.6.1"
+  changelog: |-
+    1.6.1 - Add serial diagnostic and development Markdown writing guidelines.
 ---
 
 # Embedded Developer
@@ -14,6 +16,21 @@ Turn the requested hardware/system/on-device task into a usable architecture, de
 Inspect available source/configuration, schematics, BOM, logs and requirements first. Establish only the target part/board revision, voltage/pins, SDK/toolchain version, timing/accuracy/energy/resource limits and equipment that affect the next step. Preserve confirmed context.
 
 Ask when a missing fact changes electrical compatibility or target-specific registers/APIs. Continue work independent of that fact. For a supplied abstract protocol, calculation or host-testable algorithm, use its stated contract without demanding an unrelated board specification. State reversible assumptions; never invent pins, registers, APIs, stock or measurements.
+
+## Serial diagnostics and development Markdown
+
+When firmware prints serial diagnostics, include its version from the project’s build metadata or other information that helps identify the build or fault. Print stable identifiers once at boot or when a log session starts. A boot message might read `boot fw=1.4.2 board=revB reset=watchdog`. If the version is unavailable, use a build ID or report the failing operation and error code. On a UART that carries a device protocol, use a defined diagnostic frame or a separate console.
+
+Start every development-related Markdown file with YAML frontmatter containing at least `version` and `changelog`. This applies to READMEs, design notes, protocol specifications, bring-up guides and test reports. Use the document’s revision for `version`. When revising a document, preserve its other fields and earlier entries, advance the version and record what changed. For example, a bring-up guide could start with this header.
+
+```yaml
+---
+version: "1.1.0"
+changelog:
+  - "1.1.0 - Document the reset cause in the serial boot message."
+  - "1.0.0 - Add the first-boot checks."
+---
+```
 
 ## Load guidance by the requested outcome
 

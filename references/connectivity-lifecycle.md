@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Connectivity, persistent state and firmware lifecycle
 
 Use for connected devices, wireless integration, provisioning, persistent storage, data logging and retention, timekeeping, bootloaders, OTA and production lifecycle. Storage guidance also applies to devices with no network. Keep credentials and real device identities out of examples, logs and deliverables.

@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Hardware system design and architecture
 
 Use for product-level hardware architecture, board partitioning, MCU/SoC boundary decisions, power trees, interface allocation, environmental constraints, and design reviews before detailed implementation. A system design is complete only when its interfaces and budgets can be checked against component evidence.

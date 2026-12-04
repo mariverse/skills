@@ -1,8 +1,16 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Document the frontmatter layout for maintained skill files."
+---
+
 # Skill maintenance and evaluation
 
 This folder supports development; ordinary embedded tasks should load SKILL.md and its routed references, not these evaluation materials. Raw session traces belong in an external temporary workspace and must not contain credentials or real device secrets.
 
 ## Versioning
+
+Maintained Markdown files use top-level `version` and `changelog` fields. The `SKILL.md` manifest stores both as strings under `metadata` to fit the skill schema. Reviews in `evals/reviews/` and results in `evals/results/` preserve evidence from the revisions that produced them.
 
 The skill root is a local Git repository without a remote. `v1.0.0` records the original shared-directory baseline. Keep changes, tests and result summaries in the same history. Candidate tags ending in `-rcN` identify an unaccepted revision with its recorded pending checks; create a release tag only after acceptance evidence is recorded. Do not confuse an authoring/static score with runtime success. Use `git diff v1.0.0..v1.1.0 -- SKILL.md references` to inspect accepted engineering changes and inspect `evals/reviews` plus recorded results to understand why they changed. In this Windows installation, mixed sandbox ownership may require a per-command `-c safe.directory=<exact-repository>`; do not grant global wildcard trust.
 

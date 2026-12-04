@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Component sourcing: domestic 立创 first, manufacturer-document gate
 
 When no task, project or approved-supplier rule specifies another source, use this default sourcing profile: search the domestic 立创商城 (`szlcsc.com`) first, use its mainland-brand filters when available, prefer mainland-China component brands among technically suitable choices, and prefer SMD packages practical for hand soldering. Current task instructions, approved-vendor lists and assembly constraints take precedence. International LCSC is a fallback, not an interchangeable first-choice catalog: label its region, currency, stock and price separately and explain why the domestic source could not be used. These defaults do not authorize ordering or accepting unsuitable parts. Projects may override them explicitly.

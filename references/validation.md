@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add a serial capture check for firmware and fault identification."
+---
+
 # Debugging, validation and production evidence
 
 Use for defects, performance/energy claims, board bring-up failures and acceptance testing. Choose the smallest check that distinguishes the current competing explanations.
@@ -5,6 +11,8 @@ Use for defects, performance/energy claims, board bring-up failures and acceptan
 ## Diagnose from evidence
 
 Capture exact board/part revision, firmware/build/configuration, reproduction steps, reset reason, logs/traces and expected versus actual behavior. State plausible hypotheses and a discriminating observation for each. Change one relevant factor at a time; preserve a failing trace and known-good baseline where useful.
+
+For serial diagnostics, capture the output from reset or session start and compare its version or build ID with the flashed image. If the log identifies a fault by context instead, verify that the reported operation and error code distinguish the failure under test.
 
 Choose the layer indicated by the symptom:
 

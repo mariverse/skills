@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Interrupts, RTOS and real-time behavior
 
 Use for concurrency, task design, missed deadlines, buffer races, watchdogs and low-latency processing. Identify the exact RTOS/port/version, core count, interrupt controller and scheduler configuration.

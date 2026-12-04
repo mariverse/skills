@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Platform and toolchain integration
 
 Use when choosing an implementation path or modifying platform-specific configuration. Match documentation and APIs to the project's pinned versions and exact target. This file provides routing decisions, not frozen installation recipes or universal board pin maps.

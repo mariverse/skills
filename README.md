@@ -1,8 +1,16 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Start tracking document revisions and link the writing guidelines."
+---
+
 # Embedded Developer Skill
 
 Reusable Codex skill for embedded device and hardware-system engineering.
 
 It covers system architecture, MCU and component selection, sensors and analog, peripherals, power and battery budgets, board bring-up, RTOS behavior, embedded Linux/BSP work, validation, and device-facing host tools.
+
+Writing guidelines cover [serial diagnostics and development Markdown](SKILL.md#serial-diagnostics-and-development-markdown).
 
 ## Defaults
 

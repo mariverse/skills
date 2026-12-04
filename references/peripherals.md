@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Peripheral drivers and physical interfaces
 
 Use for buses, timing peripherals and actuator-facing drivers. Establish electrical compatibility, pin mux, kernel clocks, ownership, transaction boundaries, timeouts and error recovery before choosing polling, interrupt or DMA mode.

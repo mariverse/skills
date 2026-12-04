@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Embedded Linux, BSP and kernel-driver work
 
 Use for Linux SoC boards, boot/DTS problems, Yocto/Buildroot integration and kernel-driver lifecycle faults. Identify the pinned kernel/vendor tree and existing subsystem before choosing an API or patch location. Bare-metal register/cache recipes do not transfer to Linux.

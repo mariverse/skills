@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Domestic parametric selection — category filters first
 
 Use the category's actual selectors before keyword search. Cache checked 2026-10-20, Asia/Shanghai, from `POST https://list.szlcsc.com/category/product`, using blank `keyword`. Browser requests on the MLCC page independently established the wire encoding. The full machine-readable fields, units and exact value lists for the five tested categories are in [szlcsc-filter-schema.json](szlcsc-filter-schema.json). Read only the requested catalog's fields; refresh `--facets` if a needed field/value is absent or the response contradicts the cache.

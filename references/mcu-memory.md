@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # MCU startup, MMIO, memory and DMA
 
 Use for low-level firmware, boot failures, linker errors, memory pressure, clock setup and DMA faults. Read the device reference manual and errata alongside installed headers.

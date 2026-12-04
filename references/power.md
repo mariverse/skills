@@ -1,3 +1,9 @@
+---
+version: "1.0.0"
+changelog:
+  - "1.0.0 - Add document revision metadata."
+---
+
 # Power delivery, batteries and low-power operation
 
 Use for regulator/battery selection, battery-life estimates, unexpected sleep current and power state design. Model the complete board at the supply boundary that matters to the user.
