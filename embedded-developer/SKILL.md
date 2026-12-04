@@ -2,8 +2,9 @@
 name: embedded-developer
 description: "Embedded device and hardware-system engineering (嵌入式): system architecture, MCU/component selection, archiving manufacturer documents, board bring-up, sensors/peripherals, RTOS faults, power/battery budgets, and embedded Linux/BSP. Use for analysis, calculations, review, system design or implementation, including device-facing host tools. Excludes ordinary desktop/backend work and standalone HDL."
 metadata:
-  version: "1.7.4"
+  version: "1.7.5"
   changelog: |-
+    1.7.5 - Group small transistor collections together and file NTC thermistors under sensor.
     1.7.4 - Keep established series document sets together within device categories.
     1.7.3 - Prefer broad archive categories for small collections.
     1.7.2 - Keep datasheets, application notes, manuals and errata together by device type.

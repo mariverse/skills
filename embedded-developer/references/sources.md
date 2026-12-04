@@ -1,6 +1,7 @@
 ---
-version: "1.1.4"
+version: "1.1.5"
 changelog:
+  - "1.1.5 - Group MOSFET and BJT documents in small collections and file NTC thermistors under sensor."
   - "1.1.4 - Preserve series document sets when choosing broader device categories."
   - "1.1.3 - Use broad categories for small collections, with power as the shared category for regulators and converters."
   - "1.1.2 - Group manufacturer documents by device type regardless of document kind."
@@ -23,7 +24,7 @@ Use the project's `docs/` directory as the default archive root. Reuse an archiv
 
 1. File by the device type the document covers. Keep datasheets, application notes, manuals and errata together in that type's directory. For example, ST's AN2834 on ADCs built into STM32 MCUs belongs in `docs/mcu/`. File development board schematics in `docs/dev-board/`. Reuse matching type directories and use short, readable lowercase names with hyphens between words.
 
-   Choose category granularity to suit the collection. For a small collection of power-management documents, file LDO and DC-DC references together in `docs/power/`. Introduce more specific categories when they make a larger collection easier to browse. Apply the same rule to other related device types.
+   Choose category granularity to suit the collection. For small collections, keep LDO and DC-DC references together in `docs/power/`, and MOSFET and BJT references together in `docs/transistor/`. File NTC thermistor references in `docs/sensor/`. Keep series folders within these categories, and introduce finer device categories when they make a larger collection easier to browse.
 2. Keep established series or board document sets intact at `docs/<type>/<manufacturer>_<series>/<filename>` even when the parent category is broad. Put the datasheet, application notes, manuals and errata for that set together. Include shared manufacturer notes that support the series in the set where they are used, and link to that copy from other series. Use `docs/<type>/<filename>` for standalone documents and general guides without a natural series home. Use a consistent lowercase manufacturer name and the official spelling of the series or board. Revisions of one publication count as one document when deciding whether to create a series folder.
 3. Prefer the filename from the manufacturer's direct download when it identifies the part, subject or official document number (`esd321.pdf`, `slvaex9b.pdf`). Normalize spaces to hyphens. For an opaque hash or a generic name such as `datasheet.pdf`, use `<manufacturer>_<series-or-part>[-<document-type>].<ext>`, for example `jy-electronics_TT0401TBX.pdf`. Use the same naming pattern for files you name in one folder. Preserve meaningful official identifiers. When names collide, distinguish different publications by part or document ID, and retained revisions by their printed revision or date.
 4. Apply the layout as references are added. When promoting a file into a family folder, or during a requested archive migration, update the links to every moved file and verify that they still open at the cited page. Leave unrelated legacy files for a separate migration.
@@ -35,10 +36,14 @@ docs/mcu/stm32wb05kz.pdf
 docs/mcu/AN2834-how-to-optimize-ADC-accuracy-in-STM32-MCUs.pdf
 docs/power/TMI6050.pdf
 docs/power/XT1861.pdf
+docs/transistor/AO3400A.pdf
+docs/transistor/MMBT3904T.pdf
 docs/dev-board/st_NUCLEO-WB05KZ/DB_nucleo-wb05kz.pdf
 docs/dev-board/st_NUCLEO-WB05KZ/mb2032-wb05-b03-schematic.pdf
 docs/sensor/sensirion_SHT4x/HT_DS_Datasheet_SHT4x_V7.3.pdf
 docs/sensor/sensirion_SHT4x/HT_AN_Heater_Decontamination_SHT4x.pdf
+docs/sensor/semitec_AT/AT-Thermistor-02-103AT-4-050.pdf
+docs/sensor/semitec_AT/AT-Thermistor-xxxAT-x.pdf
 docs/tvs-esd/jy-electronics_TT0401TBX.pdf
 docs/tvs-esd/slvaex9b.pdf
 ```
