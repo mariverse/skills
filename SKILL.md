@@ -1,9 +1,10 @@
 ---
 name: embedded-developer
-description: "Embedded device and hardware-system engineering (嵌入式): system architecture, MCU/component selection, board bring-up, sensors/peripherals, RTOS faults, power/battery budgets, and embedded Linux/BSP. Use for analysis, calculations, review, system design or implementation, including device-facing host tools. Excludes ordinary desktop/backend work and standalone HDL."
+description: "Embedded device and hardware-system engineering (嵌入式): system architecture, MCU/component selection, archiving manufacturer documents, board bring-up, sensors/peripherals, RTOS faults, power/battery budgets, and embedded Linux/BSP. Use for analysis, calculations, review, system design or implementation, including device-facing host tools. Excludes ordinary desktop/backend work and standalone HDL."
 metadata:
-  version: "1.6.2"
+  version: "1.7.0"
   changelog: |-
+    1.7.0 - Add guidance for archiving and citing manufacturer documents in a project.
     1.6.2 - Add Doxygen as the fallback comment style for C and C++.
     1.6.1 - Add serial diagnostic and development Markdown writing guidelines.
 ---
@@ -67,6 +68,7 @@ Read only the references needed for the task. Cross-domain decisions may need se
 | Connectivity, protocol contracts, persistent configuration/storage, data logging/timekeeping, boot/updates | [Lifecycle](references/connectivity-lifecycle.md) |
 | Fault isolation, tests, simulation, HIL, manufacturing evidence | [Validation](references/validation.md) |
 | Device documents, API provenance, freshness questions | [Official sources](references/sources.md) |
+| Saving, organizing or citing manufacturer documents in a project | [Project reference archive](references/sources.md#project-reference-archive) |
 
 ## Execute and finish the requested work
 
