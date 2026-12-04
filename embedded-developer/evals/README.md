@@ -1,6 +1,7 @@
 ---
-version: "1.0.0"
+version: "1.0.1"
 changelog:
+  - "1.0.1 - Use skill-relative paths in the shared repository."
   - "1.0.0 - Document the frontmatter layout for maintained skill files."
 ---
 
@@ -12,7 +13,7 @@ This folder supports development; ordinary embedded tasks should load SKILL.md a
 
 Maintained Markdown files use top-level `version` and `changelog` fields. The `SKILL.md` manifest stores both as strings under `metadata` to fit the skill schema. Reviews in `evals/reviews/` and results in `evals/results/` preserve evidence from the revisions that produced them.
 
-The skill root is a local Git repository without a remote. `v1.0.0` records the original shared-directory baseline. Keep changes, tests and result summaries in the same history. Candidate tags ending in `-rcN` identify an unaccepted revision with its recorded pending checks; create a release tag only after acceptance evidence is recorded. Do not confuse an authoring/static score with runtime success. Use `git diff v1.0.0..v1.1.0 -- SKILL.md references` to inspect accepted engineering changes and inspect `evals/reviews` plus recorded results to understand why they changed. In this Windows installation, mixed sandbox ownership may require a per-command `-c safe.directory=<exact-repository>`; do not grant global wildcard trust.
+The skill lives in `embedded-developer/` in the shared Git repository. `v1.0.0` records the original shared-directory baseline. Keep changes, tests and result summaries in the same history. Candidate tags ending in `-rcN` identify an unaccepted revision with its recorded pending checks; create a release tag only after acceptance evidence is recorded. Do not confuse an authoring/static score with runtime success. From the repository root, use `git diff v1.0.0..v1.1.0 -- SKILL.md references` to inspect historical changes from before the move. Use `embedded-developer/SKILL.md` and `embedded-developer/references` for later revisions. In this Windows installation, mixed sandbox ownership may require a per-command `-c safe.directory=<exact-repository>`; do not grant global wildcard trust.
 
 The user permits skill bundles. There is no one-file or one-entry-point rule. Keep this entry point while its workflows share device constraints and the reference router suffices; split only when concrete tasks demonstrate independently useful, distinguishable triggers and artifact ownership. Retest ambiguous and mixed requests after a split. A plugin namespace is optional packaging; do not install duplicate forms of the same skill.
 

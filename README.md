@@ -1,38 +1,13 @@
 ---
-version: "1.0.1"
+version: "1.0.0"
 changelog:
-  - "1.0.1 - Link the C and C++ API comment guidelines."
-  - "1.0.0 - Start tracking document revisions and link the writing guidelines."
+  - "1.0.0 - Index the skills in this repository."
 ---
 
-# Embedded Developer Skill
+# Skills
 
-Reusable Codex skill for embedded device and hardware-system engineering.
+| Skill | Description |
+| --- | --- |
+| [embedded-developer](embedded-developer/README.md) | Embedded hardware and firmware design, component sourcing, bring-up, and validation. |
 
-It covers system architecture, MCU and component selection, sensors and analog, peripherals, power and battery budgets, board bring-up, RTOS behavior, embedded Linux/BSP work, validation, and device-facing host tools.
-
-Writing guidelines cover [serial diagnostics and development Markdown](SKILL.md#serial-diagnostics-and-development-markdown) and [C and C++ API comments](SKILL.md#c-and-c-api-comments).
-
-## Defaults
-
-When a task, project, or approved-supplier rule does not specify otherwise, the skill:
-
-- searches domestic `szlcsc.com` first;
-- prefers mainland-China brands and trusts the storefront's region classification for initial sourcing;
-- prefers hand-solderable SMD packages when they fit the electrical and thermal constraints;
-- leaves temperature grade and TCR/drift requirements unspecified unless operating conditions require them;
-- treats the original manufacturer's current documents as the authority for final component decisions;
-- keeps the community `lcsc-mcp-server-node` route optional for international or supplementary lookup.
-
-## Installation
-
-Install this directory as `embedded-developer` under the local Codex skills directory, then invoke it explicitly with `$embedded-developer` or let normal skill discovery select it.
-
-The core skill has no MCP dependency. Read `references/sourcing.md` and `references/szlcsc-parameters.md` for domestic category-first selection. Configure `local/lcsc-mcp.json` only when the optional LCSC bridge is available in the host environment.
-
-## Evidence boundary
-
-Marketplace filters, stock, prices, product parameters, brand codes, and hosted document links support procurement discovery and initial screening. A final candidate still requires the exact manufacturer's datasheet, required reference design/application notes, errata, fit conclusion, and unresolved-risk record.
-
-The `evals/` directory contains maintenance tests and versioned evaluation evidence. Runtime references are linked from `SKILL.md` and use progressive disclosure.
-
+Each skill lives in a top-level directory with a `SKILL.md`. Install the directory for the skill you want to use under your agent's local skills directory.
