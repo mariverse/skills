@@ -2,8 +2,9 @@
 name: embedded-developer
 description: "Embedded device and hardware-system engineering (嵌入式): system architecture, MCU/component selection, board bring-up, sensors/peripherals, RTOS faults, power/battery budgets, and embedded Linux/BSP. Use for analysis, calculations, review, system design or implementation, including device-facing host tools. Excludes ordinary desktop/backend work and standalone HDL."
 metadata:
-  version: "1.6.1"
+  version: "1.6.2"
   changelog: |-
+    1.6.2 - Add Doxygen as the fallback comment style for C and C++.
     1.6.1 - Add serial diagnostic and development Markdown writing guidelines.
 ---
 
@@ -30,6 +31,22 @@ changelog:
   - "1.1.0 - Document the reset cause in the serial boot message."
   - "1.0.0 - Add the first-boot checks."
 ---
+```
+
+## C and C++ API comments
+
+Follow the comment rules supplied for the task or project. If they leave the style open, follow the consistent style used by comparable interfaces in the project. When neither supplies a style, default to Doxygen for new interfaces and for existing interfaces whose contracts change.
+
+Write the contract once at the declaration callers see, usually in a header. Use a `/** ... */` block with `@brief`. Describe parameters with `@param[in]`, `@param[out]` or `@param[in,out]` as applicable. Use `@tparam` for template parameters and `@return` or individual `@retval` entries for non-void results. Include units, buffer lifetime, blocking behavior or interrupt-context restrictions when they affect callers. Apply the same guidance to internal helpers with such constraints.
+
+```c
+/**
+ * @brief Read the last completed ADC conversion. Call from task context.
+ * @param[out] millivolts Sample voltage in mV, written only on success.
+ * @retval true A sample was copied.
+ * @retval false No conversion has completed yet.
+ */
+bool adc_try_read_mv(uint16_t *millivolts);
 ```
 
 ## Load guidance by the requested outcome

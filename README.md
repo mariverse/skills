@@ -1,6 +1,7 @@
 ---
-version: "1.0.0"
+version: "1.0.1"
 changelog:
+  - "1.0.1 - Link the C and C++ API comment guidelines."
   - "1.0.0 - Start tracking document revisions and link the writing guidelines."
 ---
 
@@ -10,7 +11,7 @@ Reusable Codex skill for embedded device and hardware-system engineering.
 
 It covers system architecture, MCU and component selection, sensors and analog, peripherals, power and battery budgets, board bring-up, RTOS behavior, embedded Linux/BSP work, validation, and device-facing host tools.
 
-Writing guidelines cover [serial diagnostics and development Markdown](SKILL.md#serial-diagnostics-and-development-markdown).
+Writing guidelines cover [serial diagnostics and development Markdown](SKILL.md#serial-diagnostics-and-development-markdown) and [C and C++ API comments](SKILL.md#c-and-c-api-comments).
 
 ## Defaults
 
