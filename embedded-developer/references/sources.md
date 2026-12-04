@@ -1,6 +1,7 @@
 ---
-version: "1.1.7"
+version: "1.1.8"
 changelog:
+  - "1.1.8 - Keep companion development board documents with the MCU series when they form one project reference set."
   - "1.1.7 - Use power as the shared category for small battery and power-management collections."
   - "1.1.6 - File TVS and ESD protection references under power."
   - "1.1.5 - Group MOSFET and BJT documents in small collections and file NTC thermistors under sensor."
@@ -24,7 +25,7 @@ Use current official sources when researching a new target or an uncertain fact.
 
 Use the project's `docs/` directory as the default archive root. Reuse an archived copy of the same publication and revision when available. Keep manufacturer files intact and write engineering conclusions in the project's design or selection notes.
 
-1. File by the device type the document covers. Keep datasheets, application notes, manuals and errata together in that type's directory. For example, ST's AN2834 on ADCs built into STM32 MCUs belongs in `docs/mcu/`. File development board schematics in `docs/dev-board/`. Reuse matching type directories and use short, readable lowercase names with hyphens between words.
+1. File by the device type the document covers. Keep datasheets, application notes, manuals and errata together in that type's directory. For example, ST's AN2834 on ADCs built into STM32 MCUs belongs in `docs/mcu/`. When a project uses a development board and its MCU as one reference set, keep the chip datasheet and companion board manuals and schematics together in the MCU series folder. Use `docs/dev-board/` for independent board collections. Reuse matching type directories and use short, readable lowercase names with hyphens between words.
 
    Use broad categories for small collections to reduce navigation. Keep battery, LDO, DC-DC and TVS/ESD protection references together in `docs/power/`, and MOSFET and BJT references together in `docs/transistor/`. File NTC thermistor references in `docs/sensor/`. Preserve series folders when merging categories. Split a category only when the collection has grown enough that finer categories make documents easier to find.
 2. Keep established series or board document sets intact at `docs/<type>/<manufacturer>_<series>/<filename>` even when the parent category is broad. Put the datasheet, application notes, manuals and errata for that set together. Include shared manufacturer notes that support the series in the set where they are used, and link to that copy from other series. Use `docs/<type>/<filename>` for standalone documents and general guides without a natural series home. Use a consistent lowercase manufacturer name and the official spelling of the series or board. Revisions of one publication count as one document when deciding whether to create a series folder.
@@ -34,7 +35,9 @@ Use the project's `docs/` directory as the default archive root. Reuse an archiv
 Examples from the project root
 
 ```text
-docs/mcu/stm32wb05kz.pdf
+docs/mcu/st_STM32WB05xZ/stm32wb05kz.pdf
+docs/mcu/st_STM32WB05xZ/DB_nucleo-wb05kz.pdf
+docs/mcu/st_STM32WB05xZ/mb2032-wb05-b03-schematic.pdf
 docs/mcu/AN2834-how-to-optimize-ADC-accuracy-in-STM32-MCUs.pdf
 docs/power/TMI6050.pdf
 docs/power/CR2477.pdf
@@ -43,8 +46,6 @@ docs/power/jy-electronics_TT0401TBX.pdf
 docs/power/slvaex9b.pdf
 docs/transistor/AO3400A.pdf
 docs/transistor/MMBT3904T.pdf
-docs/dev-board/st_NUCLEO-WB05KZ/DB_nucleo-wb05kz.pdf
-docs/dev-board/st_NUCLEO-WB05KZ/mb2032-wb05-b03-schematic.pdf
 docs/sensor/sensirion_SHT4x/HT_DS_Datasheet_SHT4x_V7.3.pdf
 docs/sensor/sensirion_SHT4x/HT_AN_Heater_Decontamination_SHT4x.pdf
 docs/sensor/semitec_AT/AT-Thermistor-02-103AT-4-050.pdf

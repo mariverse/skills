@@ -2,8 +2,9 @@
 name: embedded-developer
 description: "Embedded device and hardware-system engineering (嵌入式): system architecture, MCU/component selection, archiving manufacturer documents, board bring-up, sensors/peripherals, RTOS faults, power/battery budgets, and embedded Linux/BSP. Use for analysis, calculations, review, system design or implementation, including device-facing host tools. Excludes ordinary desktop/backend work and standalone HDL."
 metadata:
-  version: "1.7.7"
+  version: "1.7.8"
   changelog: |-
+    1.7.8 - Keep a project's MCU and its companion board references in one series folder.
     1.7.7 - Group battery, regulator, converter and protection documents under power in small collections.
     1.7.6 - Group TVS and ESD protection references with power-management documents.
     1.7.5 - Group small transistor collections together and file NTC thermistors under sensor.
