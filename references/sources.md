@@ -1,6 +1,7 @@
 ---
-version: "1.1.0"
+version: "1.1.1"
 changelog:
+  - "1.1.1 - Put device types directly under docs and use dev-board for development boards."
   - "1.1.0 - Define a shallow project archive for manufacturer documents and page-level citations."
   - "1.0.0 - Add document revision metadata."
 ---
@@ -15,23 +16,23 @@ Use current official sources when researching a new target or an uncertain fact.
 
 ## Project reference archive
 
-Use the project's existing reference root (such as `docs/reference/`). For a new archive, use `docs/references/`. Reuse an archived copy of the same publication and revision when available. Keep manufacturer files intact and write engineering conclusions in the project's design or selection notes.
+Use the project's `docs/` directory as the default archive root. Reuse an archived copy of the same publication and revision when available. Keep manufacturer files intact and write engineering conclusions in the project's design or selection notes.
 
-1. File by the object the document describes. Reuse an existing type when it fits. Use lowercase names with hyphens between words, such as `mcu`, `development-board`, `sensor`, `thermistor` or `tvs-esd`. An STM32WB05xZ chip erratum belongs under `mcu`. A schematic of the NUCLEO-WB05KZ belongs under `development-board`. File an application note that covers several families once under its technical subject, and link to that copy wherever it applies.
-2. Use `<type>/<filename>` for a single document, including a datasheet that covers a whole family. When a second distinct, complementary document belongs to the same manufacturer's series, group the files at `<type>/<manufacturer>_<series>/<filename>`. Use a consistent lowercase manufacturer name and the official spelling of the series or board. Revisions of one publication count as one document for this decision.
+1. File by the object the document describes. Choose short, recognizable type names in lowercase, with hyphens between words. File chip errata in `mcu` and development board schematics in `dev-board`. Other examples include `sensor`, `osc`, `ntc` and `tvs-esd`. Reuse a matching type directory. File a cross-family application note once under its technical subject and link to that copy wherever it applies.
+2. Use `docs/<type>/<filename>` for a single document, including a datasheet that covers a whole family. When a second distinct, complementary document belongs to the same manufacturer's series, group the files at `docs/<type>/<manufacturer>_<series>/<filename>`. Use a consistent lowercase manufacturer name and the official spelling of the series or board. Revisions of one publication count as one document for this decision.
 3. Prefer the filename from the manufacturer's direct download when it identifies the part, subject or official document number (`esd321.pdf`, `slvaex9b.pdf`). Normalize spaces to hyphens. For an opaque hash or a generic name such as `datasheet.pdf`, use `<manufacturer>_<series-or-part>[-<document-type>].<ext>`, for example `jy-electronics_TT0401TBX.pdf`. Use the same naming pattern for files you name in one folder. Preserve meaningful official identifiers. When names collide, distinguish different publications by part or document ID, and retained revisions by their printed revision or date.
 4. Apply the layout as references are added. When promoting a file into a family folder, or during a requested archive migration, update the links to every moved file and verify that they still open at the cited page. Leave unrelated legacy files for a separate migration.
 
-These paths illustrate a single MCU datasheet, two family folders and a shared ESD guide.
+Examples from the project root
 
 ```text
-mcu/stm32wb05kz.pdf
-development-board/st_NUCLEO-WB05KZ/DB_nucleo-wb05kz.pdf
-development-board/st_NUCLEO-WB05KZ/mb2032-wb05-b03-schematic.pdf
-sensor/sensirion_SHT4x/HT_DS_Datasheet_SHT4x_V7.3.pdf
-sensor/sensirion_SHT4x/HT_AN_Heater_Decontamination_SHT4x.pdf
-tvs-esd/jy-electronics_TT0401TBX.pdf
-tvs-esd/slvaex9b.pdf
+docs/mcu/stm32wb05kz.pdf
+docs/dev-board/st_NUCLEO-WB05KZ/DB_nucleo-wb05kz.pdf
+docs/dev-board/st_NUCLEO-WB05KZ/mb2032-wb05-b03-schematic.pdf
+docs/sensor/sensirion_SHT4x/HT_DS_Datasheet_SHT4x_V7.3.pdf
+docs/sensor/sensirion_SHT4x/HT_AN_Heater_Decontamination_SHT4x.pdf
+docs/tvs-esd/jy-electronics_TT0401TBX.pdf
+docs/tvs-esd/slvaex9b.pdf
 ```
 
 In the design or selection record, cite the manufacturer, document revision or date, original download URL and a relative link to the archived file. Identify the decisive page, table, figure or section alongside the claim (for example, TT0401TBX Rev A1, p. 3, the two ±8 kV contact-discharge waveforms). If a distributor hosts the manufacturer's PDF, identify the publisher and the actual download source. Keep dated price and stock observations in the selection record alongside the storefront link.

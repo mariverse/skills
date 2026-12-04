@@ -2,8 +2,9 @@
 name: embedded-developer
 description: "Embedded device and hardware-system engineering (嵌入式): system architecture, MCU/component selection, archiving manufacturer documents, board bring-up, sensors/peripherals, RTOS faults, power/battery budgets, and embedded Linux/BSP. Use for analysis, calculations, review, system design or implementation, including device-facing host tools. Excludes ordinary desktop/backend work and standalone HDL."
 metadata:
-  version: "1.7.0"
+  version: "1.7.1"
   changelog: |-
+    1.7.1 - File manufacturer documents directly under docs by device type, using short names such as dev-board.
     1.7.0 - Add guidance for archiving and citing manufacturer documents in a project.
     1.6.2 - Add Doxygen as the fallback comment style for C and C++.
     1.6.1 - Add serial diagnostic and development Markdown writing guidelines.
