@@ -2,8 +2,9 @@
 name: embedded-developer
 description: "Embedded device and hardware-system engineering (嵌入式): system architecture, MCU/component selection, archiving manufacturer documents, board bring-up, sensors/peripherals, RTOS faults, power/battery budgets, and embedded Linux/BSP. Use for analysis, calculations, review, system design or implementation, including device-facing host tools. Excludes ordinary desktop/backend work and standalone HDL."
 metadata:
-  version: "1.7.3"
+  version: "1.7.4"
   changelog: |-
+    1.7.4 - Keep established series document sets together within device categories.
     1.7.3 - Prefer broad archive categories for small collections.
     1.7.2 - Keep datasheets, application notes, manuals and errata together by device type.
     1.7.1 - File manufacturer documents directly under docs by device type, using short names such as dev-board.

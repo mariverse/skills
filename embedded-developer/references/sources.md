@@ -1,6 +1,7 @@
 ---
-version: "1.1.3"
+version: "1.1.4"
 changelog:
+  - "1.1.4 - Preserve series document sets when choosing broader device categories."
   - "1.1.3 - Use broad categories for small collections, with power as the shared category for regulators and converters."
   - "1.1.2 - Group manufacturer documents by device type regardless of document kind."
   - "1.1.1 - Put device types directly under docs and use dev-board for development boards."
@@ -23,7 +24,7 @@ Use the project's `docs/` directory as the default archive root. Reuse an archiv
 1. File by the device type the document covers. Keep datasheets, application notes, manuals and errata together in that type's directory. For example, ST's AN2834 on ADCs built into STM32 MCUs belongs in `docs/mcu/`. File development board schematics in `docs/dev-board/`. Reuse matching type directories and use short, readable lowercase names with hyphens between words.
 
    Choose category granularity to suit the collection. For a small collection of power-management documents, file LDO and DC-DC references together in `docs/power/`. Introduce more specific categories when they make a larger collection easier to browse. Apply the same rule to other related device types.
-2. Use `docs/<type>/<filename>` for standalone documents and notes that apply across series of that device type. When two or more distinct documents cover the same manufacturer's series or board, group them at `docs/<type>/<manufacturer>_<series>/<filename>`, regardless of document kind. Use a consistent lowercase manufacturer name and the official spelling of the series or board. Revisions of one publication count as one document for this decision. Keep one copy and link to it wherever it applies.
+2. Keep established series or board document sets intact at `docs/<type>/<manufacturer>_<series>/<filename>` even when the parent category is broad. Put the datasheet, application notes, manuals and errata for that set together. Include shared manufacturer notes that support the series in the set where they are used, and link to that copy from other series. Use `docs/<type>/<filename>` for standalone documents and general guides without a natural series home. Use a consistent lowercase manufacturer name and the official spelling of the series or board. Revisions of one publication count as one document when deciding whether to create a series folder.
 3. Prefer the filename from the manufacturer's direct download when it identifies the part, subject or official document number (`esd321.pdf`, `slvaex9b.pdf`). Normalize spaces to hyphens. For an opaque hash or a generic name such as `datasheet.pdf`, use `<manufacturer>_<series-or-part>[-<document-type>].<ext>`, for example `jy-electronics_TT0401TBX.pdf`. Use the same naming pattern for files you name in one folder. Preserve meaningful official identifiers. When names collide, distinguish different publications by part or document ID, and retained revisions by their printed revision or date.
 4. Apply the layout as references are added. When promoting a file into a family folder, or during a requested archive migration, update the links to every moved file and verify that they still open at the cited page. Leave unrelated legacy files for a separate migration.
 
